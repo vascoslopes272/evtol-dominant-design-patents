@@ -33,6 +33,14 @@ def is_public(root) -> bool:
     return root is not None and (Path(root) / "03_patents" / "32_master_labels.xlsx").exists() and (Path(root) / "04_aircraft" / "42_aircraft.csv").exists()
 
 
+def _src(root: Path, rel: str) -> Path | None:
+    """Path of a file of the dataset, or of the same file in the unpublished sibling folder ``<root>_NOT_PUBLISHED``; None if neither exists."""
+    for base in (Path(root), Path(root).with_name(Path(root).name + "_NOT_PUBLISHED")):
+        if (base / rel).exists():
+            return base / rel
+    return None
+
+
 def _rd(root: Path, rel: str) -> pd.DataFrame:
     return pd.read_csv(root / rel, dtype=str, keep_default_na=False, low_memory=False)
 
@@ -107,16 +115,21 @@ def _tables(root: Path, dst: Path):
     _out(_codes(_ids(pl)), dst / "05_secondary" / "vfs" / "patent_links.csv")
     dy = pd.DataFrame({"slug_key": da.slug_key, "list_name": da.list_name, "company": da.company, "status": da.status, "evtol_class": da.evtol_class, "dev_year": da.year_final, "url": da.url})
     _out(dy, dst / "05_secondary" / "vfs" / "aircraft_dev_year.csv")
-    shutil.copy2(root / (V + "directory_pages.jsonl"), dst / "05_secondary" / "vfs" / "pages.jsonl")
+    pages = _src(root, V + "directory_pages.jsonl")  # not in the public dataset; the checks that read it are skipped without it
+    if pages is not None:
+        shutil.copy2(pages, dst / "05_secondary" / "vfs" / "pages.jsonl")
     (dst / "05_secondary" / "vfs" / "readers").mkdir(parents=True, exist_ok=True)
     shutil.copy2(root / (V + "directory_year_sentences.csv"), dst / "05_secondary" / "vfs" / "readers" / "evidence_ids.csv")
     # ---- external series (the yaml points here) ----
     e = dst / "external"
-    cur = _rd(root, A + "aam_index_current.csv")
-    _out(cur, e / "aam_reality_index" / "ari_may2026.csv")
-    _out(_rd(root, A + "aam_index_history.csv"), e / "aam_reality_index" / "ari_history.csv")
-    fund = cur[pd.to_numeric(cur["funding_musd"], errors="coerce").notna()][["oem", "funding_musd"]]
-    _out(fund, e / "aam_reality_index" / "ari_funding_may2026.csv")
+    cur_p, his_p = _src(root, A + "aam_index_current.csv"), _src(root, A + "aam_index_history.csv")  # not in the public dataset
+    if cur_p is not None:
+        cur = pd.read_csv(cur_p, dtype=str, keep_default_na=False, low_memory=False)
+        _out(cur, e / "aam_reality_index" / "ari_may2026.csv")
+        fund = cur[pd.to_numeric(cur["funding_musd"], errors="coerce").notna()][["oem", "funding_musd"]]
+        _out(fund, e / "aam_reality_index" / "ari_funding_may2026.csv")
+    if his_p is not None:
+        _out(pd.read_csv(his_p, dtype=str, keep_default_na=False, low_memory=False), e / "aam_reality_index" / "ari_history.csv")
     cm = _rd(root, A + "aam_index_company_map.csv")
     _out(cm[["oem", "company_canonical", "note"]], e / "aam_reality_index" / "ari_company_map.csv")
     bl = _rd(root, C + "aviation_patent_baselines.csv")

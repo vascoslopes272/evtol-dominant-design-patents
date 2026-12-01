@@ -158,3 +158,6 @@ tables:                     # 10
   la_dd_levels: {doc: 8, subq: "3.2", out: q3, title: "dominant-design verdict per condition and archetype set", reference_tables: [la_dd_levels]}
   la_driver_verdicts: {doc: 9, subq: "3.4", out: q3, title: "traces that move and their drivers", reference_tables: [la_driver_verdicts]}
   cannot_answer: {doc: 10, subq: "closing", out: q5, title: "what the dataset cannot answer (written table, two computed numbers: sm_pw_n, trl_above_s)", reference_tables: []}
+
+# Not in the public dataset (AAM terms); present only if the unpublished folder sits next to the dataset
+optional_inputs: [ari_scores, ari_history, ari_funding]

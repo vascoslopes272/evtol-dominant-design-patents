@@ -875,6 +875,11 @@ def ari_load(cfg) -> tuple:
     Ported from: la_tables.py:_load_ari"""
     from viz import script_inputs
     cmap = script_inputs.company_map(cfg) if script_inputs.enabled(cfg) else None
+    for k in ("ari_scores", "ari_history"):
+        if not cfg.path(k).exists():
+            raise FileNotFoundError(f"The AAM Reality Index scores are not part of the public dataset ({cfg.path(k).name}). "
+                                    "The outputs that need them (patent clock vs market clock, funding figure, index-firm tables) cannot be rebuilt "
+                                    "without the index files, which are SMG Consulting's and are not redistributed.")
     return (pd.read_csv(cfg.path("ari_scores"), keep_default_na=False),
             pd.read_csv(cfg.path("ari_history")),
             cmap if cmap is not None else pd.read_csv(cfg.path("ari_firm_map"), keep_default_na=False))

@@ -28,7 +28,8 @@ from matplotlib.lines import Line2D
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "2_analysis" / "src"))
 sys.path.insert(0, str(REPO / "2_analysis" / "notebooks"))
-OUT = REPO / "results" / "2_analysis" / "paper_figures"
+OUT = REPO / "results" / "2_analysis" / "paper_figures_full_names"       # names written out in full (period, level and family names); the older folder paper_figures is kept
+SUPP = OUT / "supplementary"
 FF = REPO / "results" / "2_analysis" / "family_F"
 CSV = REPO / "results" / "2_analysis" / "freeze" / "csv"
 TEST2 = Path("EVTOL_DATASET")  # replaced below once the environment is read
@@ -50,7 +51,9 @@ EDGE_GREY = "#6E6E6E"
 GRID = "#EBEBEB"
 REF = "#555555"
 MAIN_W = "w15"
-LEVELS = {"5a": ("A0", "fig5a_balance_L1.pdf"), "5b": ("A1t", "fig5b_balance_L2.pdf"), "5c": ("A0c", "fig5c_balance_L3.pdf")}
+LEVELS = {"5a": ("A0", "fig5a_balance_architecture.pdf"), "5b": ("A1t", "fig5b_balance_architecture_wings_tilt.pdf"),
+          "5c": ("A0c", "fig5c_balance_architecture_propulsor_number.pdf")}
+LEVEL_NAME = {"A0": "architecture", "A1t": "architecture, wings and tilt", "A0c": "architecture, propulsor number"}      # panel titles in the three-panel figure
 
 LOG = []          # what did not fit, for the README
 LABEL4 = {"HB": "Hoverbike"}          # Fig 4: HB (hoverbike / personal flying device) is not defined in the paper, so the label spells it out
@@ -103,7 +106,7 @@ def finish(fig, name: str, extra_ok_texts=()):
                 LOG.append(f"{name}: x tick labels touch ({a.x1:.0f} > {b.x0:.0f} px at 72 dpi)")
                 break
     fig.savefig(OUT / name, format="pdf")
-    fig.savefig(OUT / (Path(name).stem + ".png"), format="png", dpi=300)
+    fig.savefig(OUT / Path(name).with_suffix(".png"), format="png", dpi=300)
     plt.close(fig)
 
 
@@ -114,7 +117,7 @@ def cohort_axis(ax, ns=None):
     else:
         ax.set_xticklabels([f"{c}\nn {int(n)}" for c, n in zip(COHORTS, ns)], linespacing=1.15)
     ax.set_xlim(-0.5, 4.5)
-    ax.set_xlabel("priority-year cohort")
+    ax.set_xlabel("priority-year period")
     ax.grid(axis="y", color=GRID, linewidth=0.5)
     ax.set_axisbelow(True)
 
@@ -312,21 +315,21 @@ def disparity_panel(dis, level, name):
     bot = float(np.nanmin(pd.concat([a[["ΔQ permutation low", "ΔQ"]], p[["ΔQ permutation low", "ΔQ"]]]).to_numpy()))
     pad = 0.06 * (top - bot)
     ax.set_ylim(bot - pad, top + pad)
-    ax.set_ylabel("ΔQ against the two earliest cohorts")
+    ax.set_ylabel("ΔQ against the two earliest periods")
     cohort_axis(ax)
     finish(fig, name)
     pd.concat([a.assign(base="all designs"), p.assign(base="actively protected")]).to_csv(OUT / name.replace(".pdf", ".csv"), index=False)
 
 
 def balance_three(bal, name="fig5abc_balance_three_levels.pdf", width_mm=183.0):
-    """The three balance panels (A, A·W·T, A·U) side by side in one figure of two-column width; the same graph, ticks and 7 pt text as
+    """The three balance panels (architecture; wings and tilt; propulsor number) side by side in one figure of two-column width; the same graph, ticks and 7 pt text as
     the single panels. Written in addition to fig5a/b/c (each of those stays a separate 85 x 65 mm file)."""
     fig = plt.figure(figsize=(width_mm / 25.4, H_IN))
     cell = 1 / 3
-    names = {"A0": "A", "A1t": "A·W·T", "A0c": "A·U"}
     for k, level in enumerate(("A0", "A1t", "A0c")):
-        ax = fig.add_axes([k * cell + 0.052, 0.215, cell - 0.075, 0.665])
+        ax = fig.add_axes([k * cell + 0.052, 0.215, cell - 0.075, 0.615])
         balance_axes(ax, bal, level, "Effective number of configurations, ²D", zoom="tight" if level in ("A0", "A1t") else True, legend=False)
+        ax.set_title(LEVEL_NAME[level], fontsize=FS, loc="left", pad=3)
         ax.set_xticklabels(["≤11", "12–15", "16–19", "20–23", "24–26*"])      # shorter labels: the panels are narrower than a single column
     fig.legend(handles=legend_handles(), loc="upper center", bbox_to_anchor=(0.5, 0.995), ncol=6, frameon=False, handlelength=2.0,
                columnspacing=1.2, handletextpad=0.5, fontsize=FS)
@@ -358,7 +361,7 @@ def disparity_thesis_reading(dis, name="fig5d_disparity.pdf"):
     bot = float(np.nanmin(pd.concat([a[["ΔQ permutation low", "ΔQ"]], p[["ΔQ"]]]).to_numpy()))
     pad = 0.06 * (top - bot)
     ax.set_ylim(bot - pad, top + pad)
-    ax.set_ylabel("ΔQ against the two earliest cohorts")
+    ax.set_ylabel("ΔQ against the two earliest periods")
     cohort_axis(ax)
     LOG.append("fig5d: every protected point (all five cohorts) is read against the ALL-DESIGNS baseline (mean Q of the two earliest cohorts of all designs, "
                f"{float(a['Q of the earliest windows'].iloc[0]):.4f}) and the all-designs permutation band, as in Table 4. 2020-23 is the Table 4 value "
@@ -401,7 +404,7 @@ def fig7(ctx, bal, dis):
     ax.set_xticklabels([str(y) if (y - yrs[0]) % 2 == 0 else "" for y in yrs])
     ax.set_ylim(0, 75)
     ax.set_yticks([0, 20, 40, 60])
-    ax.set_ylabel("share of designs in F (%)")
+    ax.set_ylabel("share of designs in the fixed lift family (%)")
     ax.set_xlabel("priority year")
     ax.grid(axis="y", color=GRID, linewidth=0.5)
     ax.set_axisbelow(True)
@@ -414,9 +417,9 @@ def fig7(ctx, bal, dis):
     LOG.append("fig7a: red ring = protected designs in a pair of consecutive priority years above 50 % (years " + ", ".join(map(str, met_p)) + "). "
                + ("The all-designs series does not meet the condition (no two consecutive years above 50 %), so it has no ring." if not met_a else
                   "CHECK: the all-designs series also meets the condition in " + ", ".join(map(str, met_a)) + "."))
-    finish(fig, "fig7a_F_share.pdf")
-    f[["priority year", "F share", "F share in force"]].to_csv(OUT / "fig7a_F_share.csv", index=False)
-    balance_panel(bal, "family_b", "fig7b_F_balance.pdf", "Effective number of configurations, ²D", legend=True, legend_loc="lower center")
+    finish(fig, "fig7a_fixed_lift_family_share.pdf")
+    f[["priority year", "F share", "F share in force"]].to_csv(OUT / "fig7a_fixed_lift_family_share.csv", index=False)
+    balance_panel(bal, "family_b", "fig7b_fixed_lift_family_balance.pdf", "Effective number of configurations, ²D", legend=True, legend_loc="lower center")
 
 
 def fig7c(dataset_root: Path):
@@ -459,7 +462,7 @@ def fig7c(dataset_root: Path):
     assert not missing, f"fig7c: no paper label for {missing}"
     ax_d.set_yticklabels([DIM_LABELS[d] for d in t["dimension"]])
     ax_d.set_ylim(-0.7, n - 0.3)
-    ax_d.set_xlabel("ΔQ inside F, architecture weight 0")
+    ax_d.set_xlabel("ΔQ inside the fixed lift family, architecture weight 0")
     for a_ in (ax_c, ax_d):
         a_.axvline(0, color=REF, linewidth=0.5, zorder=1)
         a_.grid(axis="x", color=GRID, linewidth=0.5)
@@ -475,9 +478,9 @@ def fig7c(dataset_root: Path):
                "(test2_summary.csv), bottom panel = per dimension (test2_explore_per_dimension.csv); circle 2016-19, square 2020-23, grey tick = lower band edge. "
                + ("It shows no convergence inside F: both cohorts (and every dimension) sit above the lower band edge." if above else
                   "CHECK: some point is not above the lower band edge."))
-    finish(fig, "fig7c_exploratory_check_dQ_inside_F.pdf")
-    t.assign(**{"figure label": t["dimension"].map(DIM_LABELS)}).to_csv(OUT / "fig7c_exploratory_check_dQ_inside_F.csv", index=False)
-    sm[["baseline (architecture 0): dQ", "baseline: band edge"]].to_csv(OUT / "fig7c_exploratory_check_dQ_inside_F_by_cohort.csv")
+    finish(fig, "supplementary/figS_exploratory_check_dQ_inside_fixed_lift_family.pdf")
+    t.assign(**{"figure label": t["dimension"].map(DIM_LABELS)}).to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_lift_family.csv", index=False)
+    sm[["baseline (architecture 0): dQ", "baseline: band edge"]].to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_lift_family_by_period.csv")
     return True
 
 
@@ -586,6 +589,7 @@ def main():
     ap.add_argument("--only", nargs="*", default=None, choices=["fig4", "fig5", "fig6", "fig7"])
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
+    SUPP.mkdir(parents=True, exist_ok=True)
     from viz import config, thesis
     cfg = config.load()
     ctx = thesis.context(cfg)

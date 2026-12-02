@@ -10,122 +10,76 @@
 
 
 
-#### `patseer_1639_2026-06-08.xlsx` (14.6 MB)
+#### `patseer_1639_2026-06-08.xlsx` (764.4 KB)
 
-The PatSeer export of that query, as it came.
+The PatSeer export of that query: bibliographic data, family, legal status and citation counts of each family. The patent texts (abstract, description, claims) and the PatSeer scores and classifications are not included. Source: PatSeer (Gridlogics).
 
 **One row per:** patent family
 
 **Depends on:** `query_thesis.txt`
 
-Sheet “Sheet1”, 1 639 rows · 102 columns
+Sheet “Sheet1”, 1 639 rows · 58 columns
 
 | column | example | filled |
 |---|---|---|
 | `Record Number` | US2022267016A1 | 100 % |
 | `Title` | ELECTRICALLY POWERED ROTARY-WING AIRCRAFT | 100 % |
-| `Abstract` | An electrically powered rotary-wing aircraft with a first predetermin… | 100 % |
-| `Description of Drawings` |   BRIEF DESCRIPTION OF THE DRAWINGS  [0038]    Preferred embodiments … | 100 % |
 | `CPC` | H02J2105/32; H02J7/80; B64D27/34; B64D27/31; B64D31/16; B64D27/357; B… | 100 % |
-| `PDF Link` | PDF Link | 100 % |
+| `PDF Link` | PDF Link | 99 % |
 | `Record Type` | Application | 100 % |
 | `Publication/Issue Date` | 2022-08-25 00:00:00 | 100 % |
 | `Filing/Application Date` | 2022-02-16 00:00:00 | 100 % |
 | `Estimated Expiry Date` | 2042-02-21 00:00:00 | 100 % |
 | `EFAM Earliest Priority Date` | 2021-02-25 00:00:00 | 100 % |
 | `EFAM Earliest Publication Date` | 2022-08-25 00:00:00 | 100 % |
-| `Priority Details` | EP21400005A (25-Feb-2021) | 100 % |
 | `Priority Dates (All)` | 25-Feb-2021 | 100 % |
 | `Application No.` | US202217673595A | 100 % |
 | `Priority Country Code` | EP | 100 % |
 | `Priority Year` | 2021 | 100 % |
-| `Register Legal Status` | Patented Case | 100 % |
-| `Register Legal Status Date` | 17-Apr-2024 | 100 % |
-| `Summary of Invention` | None | 100 % |
-| `Designated States` | None | 100 % |
-| `Active in Designated States` | None | 100 % |
-| `Field of search` | None | 100 % |
-| `Industry` | OTHER TRANSPORT EQUIPMENT, MOTOR VEHICLES | 100 % |
-| `Tech Domain` | MECHANICAL ENGINEERING | 100 % |
-| `Tech Sub Domain` | TRANSPORT | 100 % |
-| `Description` |  CROSS-REFERENCE TO RELATED APPLICATIONS  [0001]    This application … | 100 % |
-| `Claims` |  What is claimed is:1.      1. An electrically powered rotary-wing ai… | 100 % |
+| `Register Legal Status` | Patented Case | 57 % |
+| `Register Legal Status Date` | 17-Apr-2024 | 57 % |
 | `Number Of Claims` | 13 | 100 % |
 | `No. of Independent Claims` | 1 | 100 % |
-| `Independent Claims` |  1.  1. An electrically powered rotary-wing aircraft comprising: a fi… | 100 % |
-| `First Claim` |  1.  1. An electrically powered rotary-wing aircraft comprising: a fi… | 100 % |
-| `Advantages of Invention` | None | 100 % |
 | `No. of Assignees` | 1 | 100 % |
 | `Assignee` | AIRBUS HELICOPTERS DEUTSCHLAND GMBH (DE) | 100 % |
 | `Assignee Original` | AIRBUS HELICOPTERS DEUTSCHLAND GMBH (DE) | 100 % |
-| `Assignee Country` | DE | 100 % |
+| `Assignee Country` | DE | 97 % |
 | `Current Assignee` | AIRBUS URBAN MOBILITY GMBH  ( DE ) | 100 % |
 | `Current Owner` | AIRBUS URBAN MOBILITY GMBH | 100 % |
-| `Inventors` | LANZENDOERFER SILVIO  (DE); PREISSER GERO  (DE); GEISS MICHAEL  (DE) | 100 % |
+| `Inventors` | LANZENDOERFER SILVIO  (DE); PREISSER GERO  (DE); GEISS MICHAEL  (DE) | 98 % |
 | `No. of Inventors` | 3 | 100 % |
-| `IPC Original (ICO)` | None | 100 % |
-| `US Class (UC)` | None | 100 % |
-| `Simple Family Members` | US11975852B2 / US2022267016A1  EP4049930A1 / EP4049930B1 | 100 % |
+| `IPC Original (ICO)` | B64C39/00 | 3 % |
+| `Simple Family Members` | US11975852B2 / US2022267016A1  EP4049930A1 / EP4049930B1 | 93 % |
 | `Simple Family ID` | 75223306 | 100 % |
-| `Simple Family Publication Dates` | 07-May-2024 / 25-Aug-2022  31-Aug-2022 / 06-Dec-2023 | 100 % |
+| `Simple Family Publication Dates` | 07-May-2024 / 25-Aug-2022  31-Aug-2022 / 06-Dec-2023 | 93 % |
 | `SFAM All countries` | US, EP | 100 % |
 | `Family Legal Status(Dead/Alive)` | ALIVE | 100 % |
 | `No. of Simple Family Members` | 4 | 100 % |
 | `Backward Citation Count` | 5 | 100 % |
-| `Backward Citations` | US2020298728A1, US11530033B2, US2020010187A1, US2020269975A1, US20202… | 100 % |
-| `Backward Citations with Details` | US2020298728A1 / Examiner(20200924)/ 103 112 101 102- CTFR CTNF , US1… | 100 % |
 | `No. of Forward Citations (Individual)` | 2 | 100 % |
 | `No. of Forward Citations (All Simple Family Members)` | 4 | 100 % |
 | `No. of Forward Citing Families` | 3 | 100 % |
-| `Forward Citations` | US2023312120A1, US11964771B2, US12441464B1, US12583598B1 | 100 % |
-| `Forward Citations with Details` | US2023312120 / Examiner, US11964771 / Examiner, US12441464 / Examiner… | 100 % |
 | `No.of non self citations(forward citation)` | 3 | 100 % |
 | `No.of non self citations(backward citation)` | 5 | 100 % |
 | `No. of References` | 2 | 100 % |
-| `References` | European Search Report for European Application No. EP 21400005.1, Co… | 100 % |
 | `Legal Status Current` | ACTIVE - GRANTED | 100 % |
-| `INPADOC Legal Status` | US / 2024 / 20240417 / None / STCF / INFORMATION ON STATUS: PATENT GR… | 100 % |
 | `Legal Status (Dead/Alive)` | ALIVE | 100 % |
-| `Current Maintenance Status (US)` | None | 100 % |
-| `US Reassignment History
-(Execution date;Conveyance;Assignor;Assignee;Rec Date;Related Exec.Date)` | 12-Dec-2019 ASSIGNMENT OF ASSIGNORS INTEREST (SEE DOCUMENT FOR DETAIL… | 100 % |
-| `US Maintenance History
-(Event Date;Maintenance Details;Small Entity)` | None | 100 % |
 | `Region` | AMERICAS | 100 % |
 | `Publication Country` | US | 100 % |
 | `Application No. Original` | US17673595 | 100 % |
 | `Priority Date (Record)` | 2021-02-25 00:00:00 | 100 % |
-| `PCT Application Number` | None | 100 % |
-| `PCT Application Date` | None | 100 % |
-| `PCT Publication Number` | None | 100 % |
-| `PCT Publication Date` | None | 100 % |
+| `PCT Application Number` | WO2019IL051433 | 13 % |
+| `PCT Application Date` | 30-Dec-2019 | 13 % |
+| `PCT Publication Number` | WO2020141513A2 | 9 % |
+| `PCT Publication Date` | 24-Nov-2022 | 1 % |
 | `SFAM Earliest Priority date` | 2021-02-25 00:00:00 | 100 % |
 | `SFAM Earliest Publication Date` | 2022-08-25 00:00:00 | 100 % |
-| `Assignee City` | DONAUWORTH | 100 % |
-| `Inventor Country` |  DE-3 | 100 % |
-| `First Named Inventor` | LANZENDOERFER SILVIO  ( DE ) | 100 % |
+| `Assignee City` | DONAUWORTH | 69 % |
+| `Inventor Country` |  DE-3 | 81 % |
+| `First Named Inventor` | LANZENDOERFER SILVIO  ( DE ) | 98 % |
 | `Applicant` | AIRBUS HELICOPTERS DEUTSCHLAND GMBH (DONAUWORTH) | 100 % |
 | `Assignee Type` | FIRM | 100 % |
-| `SEP Standard Details` | None | 100 % |
-| `SEP Technologies` | None | 100 % |
-| `Is SEP` | No | 100 % |
-| `Is Litigated` | No | 100 % |
-| `Is Opposed` | No | 100 % |
-| `360° Quality` | 19.63 | 100 % |
-| `Legal Quality` | 16 | 100 % |
-| `Citation Quality` | 20.89 | 100 % |
-| `Intrensic Quality` | 19.19 | 100 % |
-| `Market Quality` | 20.5 | 100 % |
-| `Generality` | 0.75 | 100 % |
-| `Originality` | 0.75 | 100 % |
-| `Related Documents` | None | 100 % |
-| `Extended Family Members` | US11975852B2 / US2022267016A1 EP4049930A1 / EP4049930B1 | 100 % |
-| `Extended Family Publication Dates` | 07-May-2024 / 25-Aug-2022  31-Aug-2022 / 06-Dec-2023 | 100 % |
-| `Extended Family ID` | 75223306 | 100 % |
-| `EFAM All countries` | US, EP | 100 % |
 | `No. of Extended Family Members` | 4 | 100 % |
-| `IPC All Versions (IC)` | B64D27/24; B60L50/60; B64C27/22; B64C27/68 | 100 % |
-| `CPC Main Group (CPCG)` | H02J2105; H02J7; B64D27; B64D31; B64C27; B60L50; B60L2200; H02J1; B64… | 100 % |
 
 #### `query_thesis.txt` (1.0 KB)
 
@@ -170,112 +124,13 @@ The ten queries joined with OR.
 
 **Depends on:** file 22
 
-#### `24_search_patseer_export.xlsx` (21.3 MB)
-
-The PatSeer export of all ten searches, as it came, without repeated families.
-
-**One row per:** patent family
-
-**Depends on:** file 23
-
-Sheet “Sheet1”, 2 679 rows · 84 columns
-
-| column | example | filled |
-|---|---|---|
-| `Record Number` | US2018057155A1 | 100 % |
-| `Record Type` | Application | 100 % |
-| `Publication/Issue Date` | 2018-03-01 00:00:00 | 100 % |
-| `Filing/Application Date` | 2016-08-26 00:00:00 | 100 % |
-| `Estimated Expiry Date` | 2036-09-29 00:00:00 | 100 % |
-| `EFAM Earliest Priority Date` | 2016-08-26 00:00:00 | 100 % |
-| `EFAM Earliest Publication Date` | 2018-03-01 00:00:00 | 100 % |
-| `Priority Details` | US201615249077A (26-Aug-2016) | 100 % |
-| `Priority Dates (All)` | 26-Aug-2016 | 100 % |
-| `Application No.` | US201615249077A | 100 % |
-| `Priority Country Code` | US | 100 % |
-| `Priority Year` | 2016 | 100 % |
-| `Register Legal Status` | Patented Case | 20 % |
-| `Register Legal Status Date` | 12-Sep-2018 | 19 % |
-| `Summary of Invention` | It is, therefore, an object of the present invention to provide a mul… | 71 % |
-| `Designated States` | AL, AT, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, I… | 5 % |
-| `Active in Designated States` | AL, DE, FR, GB, LI, MK, MT, BA, ME | 4 % |
-| `Field of search` | 244234, 244237 | 1 % |
-| `Industry` | OTHER TRANSPORT EQUIPMENT | 97 % |
-| `Tech Domain` | MECHANICAL ENGINEERING | 97 % |
-| `Tech Sub Domain` | TRANSPORT | 97 % |
-| `Title` | MULTICOPTER WITH WIDE SPAN ROTOR CONFIGURATION | 100 % |
-| `Abstract` | A multicopter aircraft with a wide span rotor configuration is disclo… | 97 % |
-| `Description` |  BACKGROUND OF THE INVENTION  [0001]    Small scale, lightweight, and… | 98 % |
-| `Description of Drawings` |   BRIEF DESCRIPTION OF THE DRAWINGS  [0002]    Various embodiments of… | 83 % |
-| `Claims` |  What is claimed is: 1.      1. A multicopter comprising:  a fuselage… | 98 % |
-| `Number Of Claims` | 20 | 100 % |
-| `No. of Independent Claims` | 1 | 100 % |
-| `Independent Claims` |  1.  1. A multicopter comprising: a fuselage and a plurality of rotor… | 98 % |
-| `First Claim` |  1.  1. A multicopter comprising: a fuselage and a plurality of rotor… | 98 % |
-| `Advantages of Invention` | Optionally, in this embodiment, the technical advantages of high stor… | 49 % |
-| `No. of Assignees` | 1 | 100 % |
-| `Assignee` | KITTY HAWK CORP (US) | 100 % |
-| `Assignee Original` | KITTY HAWK CORP (US) | 100 % |
-| `Assignee Country` | US | 97 % |
-| `Current Assignee` | ZEEAERO INC  | 100 % |
-| `Current Owner` | ZEEAERO INC | 100 % |
-| `Inventors` | REICHERT TODD  (US); ROBERTSON CAMERON  (US) | 99 % |
-| `No. of Inventors` | 2 | 100 % |
-| `IPC Original (ICO)` | B64C39/02; B64D47/08; H04N7/14; B64C27/08; G03B17/56 | 2 % |
-| `US Class (UC)` | 244/006 | 3 % |
-| `CPC` | B64C25/54; B64C27/08; B64D11/0689; B64D27/34; B64C35/00; B64C29/0025;… | 75 % |
-| `FI` | B64C27/08, B64F1/22, B64F5/40 | 1 % |
-| `IPC All Versions (IC)` | B64C27/08; B64C25/54; B64D11/06 | 99 % |
-| `Simple Family Members` | US10086931B2 / US2018057155A1  US10870485B2 / US2018370622A1 | 99 % |
-| `Simple Family ID` | 61241550 | 100 % |
-| `Extended Family ID` | 61241550 | 100 % |
-| `Simple Family Publication Dates` | 02-Oct-2018 / 01-Mar-2018  22-Dec-2020 / 27-Dec-2018 | 99 % |
-| `SFAM All countries` | US | 100 % |
-| `Family Legal Status(Dead/Alive)` | ALIVE | 100 % |
-| `No. of Simple Family Members` | 4 | 100 % |
-| `Backward Citation Count` | 65 | 100 % |
-| `Backward Citations` | US3507466A, US4799629A, US9321529B1, US9457900B1, US9821906B1, US9856… | 60 % |
-| `Backward Citations with Details` | US3507466A / Examiner(19700421)/ 103 102- CTNF , US4799629A / Examine… | 60 % |
-| `No. of Forward Citations (Individual)` | 65 | 100 % |
-| `No. of Forward Citations (All Simple Family Members)` | 83 | 100 % |
-| `No. of Forward Citing Families` | 58 | 100 % |
-| `Forward Citations` | US2018370622A1, US10252796B2, US11136115B2, US12524022B2, US11649043B… | 50 % |
-| `Forward Citations with Details` | US2018370622 / Examiner, US10252796 / Examiner, US11136115 / Examiner… | 50 % |
-| `No.of non self citations(forward citation)` | 44 | 100 % |
-| `No.of non self citations(backward citation)` | 60 | 100 % |
-| `No. of References` | 0 | 100 % |
-| `References` | International Search Report for European Application No. PCT/EP2016/0… | 24 % |
-| `Legal Status Current` | ACTIVE - GRANTED | 100 % |
-| `INPADOC Legal Status` | US / 2026 / 20260319 / + / MAFP / MAINTENANCE FEE PAYMENT / free form… | 95 % |
-| `Legal Status (Dead/Alive)` | ALIVE | 100 % |
-| `Current Maintenance Status (US)` | Active | 7 % |
-| `US Reassignment History
-(Execution date;Conveyance;Assignor;Assignee;Rec Date;Related Exec.Date)` | 19-May-2023 RELEASE OF SECURITY INTEREST ONE AERO, LLC KITTY HAWK COR… | 22 % |
-| `US Maintenance History
-(Event Date;Maintenance Details;Small Entity)` | 09-Apr-2020 SMAL -  Yes 02-Apr-2020 BIG. -  Yes | 3 % |
-| `PDF Link` | PDF Link | 99 % |
-| `SFAM Earliest Publication Date` | 2018-03-01 00:00:00 | 100 % |
-| `Publication Country` | US | 100 % |
-| `Priority Date (Record)` | 2016-08-26 00:00:00 | 100 % |
-| `Application No. Original` | US15249077 | 100 % |
-| `Examiner` | Green Richard R.; Gmoser William L | 20 % |
-| `Attorney` | VAN PELT YI & JAMES LLP; VAN PELT YI JAMES LLP | 87 % |
-| `Attorney Address` | SHENZHEN XXX INTELLECTUAL PROPERTY AGENCY (GENERAL PARTNERSHIP) | 64 % |
-| `PCT Application Number` | WO2016EP081574 | 4 % |
-| `PCT Application Date` | 16-Dec-2016 | 4 % |
-| `PCT Publication Number` | WO2017108634A1 | 3 % |
-| `PCT Publication Date` | 09-Jul-1998 | 2 % |
-| `Region` | AMERICAS | 100 % |
-| `Related Documents` | US202519251754A (APD: 20250626) is Continuation in-part of : CN202313… | 21 % |
-| `SFAM Earliest Priority date` | 2016-08-26 00:00:00 | 100 % |
-
 #### `25_search_hits_per_aircraft.csv` (1.6 KB)
 
 How many families each search returned for each census aircraft.
 
 **One row per:** aircraft and search
 
-**Depends on:** files 21, 24, 27
+**Depends on:** files 21, 23, 27
 
 35 rows · 4 columns
 
@@ -387,7 +242,7 @@ The author's answers on the review pages, in order of step (column `step`).
 
 **One row per:** answer
 
-**Depends on:** files 21, 24, 25 and the design ids of file 45
+**Depends on:** files 21, 25 and the design ids of file 45
 
 231 rows · 6 columns
 
@@ -407,7 +262,7 @@ Which clause of the query leaves out each family: winged programmes that were mi
 
 **One row per:** patent family
 
-**Depends on:** file 24, files 27 and 29 (the families checked are those matched to a census aircraft). The query clauses are rules written by hand, and the multicopter sheet uses the author's reading of the pool of file 24, which is not published as a file
+**Depends on:** file 23, files 27 and 29 (the families checked are those matched to a census aircraft). The query clauses are rules written by hand, and the multicopter sheet uses the author's reading of the pool of file 24, which is not published as a file
 
 Sheet “winged_missed”, 14 rows · 18 columns
 
@@ -1427,14 +1282,6 @@ The evtol.news directory, one row per aircraft page: the page data (title, compa
 | `trl7` | 0 | 100 % |
 | `trl7_sentence` | Aerofugia announced on June 12, 2024 that the AE200 technology demons… | 2 % |
 
-##### `directory_pages.jsonl` (7.1 MB)
-
-The text of every directory page as collected.
-
-**One row per:** directory page
-
-**Depends on:** the public pages of evtol.news
-
 ##### `directory_patent_links.csv` (20.1 KB)
 
 Which aircraft of the dataset correspond to which directory pages, and how the match was made (`match`).
@@ -1486,11 +1333,7 @@ The pages the author reviewed to check the script rules: for the domain flag and
 
 ##### `directory_year_sentences.csv` (4.1 MB)
 
-Every sentence of the pages that contains a year, split from the pages by a script. The development year rule reads them.
 
-**One row per:** sentence
-
-**Depends on:** `directory_pages.jsonl`
 
 14 148 rows · 7 columns
 
@@ -1526,80 +1369,6 @@ Which dataset company each index company is (`company_canonical`), the match the
 | `company_canonical` | Guangzhou Ehang Intelligent Technology | 60 % |
 | `note` | not in the patent corpus | 30 % |
 | `domain_flag` | out: not VTOL (EL-9, blown-lift STOL) | 9 % |
-
-##### `aam_index_current.csv` (3.0 KB)
-
-The AAM Reality Index as published in May 2026: score, trend, funding, use case, vehicle, first flight and entry into service.
-
-**One row per:** company of the index
-
-**Depends on:** the published index
-
-24 rows · 13 columns
-
-| column | example | filled |
-|---|---|---|
-| `oem` | Ehang (NASDAQ: EH) | 100 % |
-| `trend` | ↔︎ | 100 % |
-| `ari` | 8.45 | 100 % |
-| `funding_musd` | 262.0 | 100 % |
-| `use_case` | Tourism,EMS,Firefighting,Air Taxi | 100 % |
-| `vehicle_type` | Multicopter/ Lift + Cruise | 100 % |
-| `propulsion` | Electric | 100 % |
-| `operation` | Autonomous | 100 % |
-| `vehicles` | EH216-S/F / VT-35 | 100 % |
-| `first_flight` | 2018 / 2025 | 100 % |
-| `eis` | 2025 / - | 100 % |
-| `cert_regulator` | CAAC | 100 % |
-| `country` | China | 100 % |
-
-##### `aam_index_history.csv` (4.9 KB)
-
-The score of each company at each published edition, from December 2020.
-
-**One row per:** company of the index
-
-**Depends on:** the published index
-
-43 rows · 35 columns
-
-| column | example | filled |
-|---|---|---|
-| `oem` | EHANG | 100 % |
-| `December 2020` | 7.9 | 33 % |
-| `February 2021` | 7.9 | 37 % |
-| `May 2021` | 7.4 | 37 % |
-| `June 2021` | 7.4 | 42 % |
-| `July 2021` | 7.4 | 47 % |
-| `August 2021` | 7.4 | 47 % |
-| `October 2021` | 7.4 | 49 % |
-| `December 2021` | 7.2 | 56 % |
-| `February 2022` | 7.4 | 56 % |
-| `March 2022` | 7.4 | 56 % |
-| `April 2022` | 7.4 | 58 % |
-| `June 2022` | 7.4 | 56 % |
-| `August 2022` | 7.4 | 58 % |
-| `October 2022` | 7.4 | 60 % |
-| `December 2022` | 8.1 | 63 % |
-| `February 2023` | 8.1 | 63 % |
-| `April 2023` | 8.1 | 65 % |
-| `June 2023` | 8.1 | 65 % |
-| `August 2023` | 8.1 | 65 % |
-| `November 2023` | 8.0 | 65 % |
-| `December 2023` | 8.0 | 65 % |
-| `March 2024` | 8.0 | 65 % |
-| `April 2024` | 8.5 | 63 % |
-| `June 2024` | 8.5 | 65 % |
-| `August 2024` | 8.5 | 65 % |
-| `October 2024` | 8.5 | 65 % |
-| `December 2024` | 8.5 | 63 % |
-| `February 2025` | 8.5 | 60 % |
-| `April 2025` | 8.5 | 60 % |
-| `June 2025` | 8.5 | 60 % |
-| `October 2025` | 8.5 | 58 % |
-| `December 2025` | 8.5 | 56 % |
-| `February 2026` | 8.5 | 58 % |
-| `May 2026` | 8.45 | 56 % |
 
 #### `06_external/63_context_series/`
 

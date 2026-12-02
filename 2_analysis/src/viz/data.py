@@ -234,6 +234,11 @@ class Dataset:
             tags = pd.Series([own.get(t, tg) if t else tg for t, tg in zip(target, tags)], index=m.index)
         m["similar_tag"] = tags.map(lambda t: next((g for g in GATE_TAGS if g in t), None))
         m["is_representative"] = approved & m["similar_tag"].isna()
+        # the public dataset marks the primary aircraft it does not analyse with is_design False (two designs whose architecture
+        # could not be coded: characterised in the wizard, left out of every analysis); the older tables have no such column
+        if "is_design" in m.columns:
+            not_analysed = primary & ~m["is_design"].astype(str).eq("True")
+            m.loc[not_analysed, "is_representative"] = False
         patent_rep = m.groupby("patent_id")["is_representative"].transform("any")
         m["patent_representative"] = patent_rep
         # a wizard-approved patent none of whose aircraft survives gets the tag as its reason

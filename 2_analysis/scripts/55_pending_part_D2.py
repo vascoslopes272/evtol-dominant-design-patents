@@ -78,7 +78,7 @@ def main():
         "is_approved == True over all 1 639 families (every family judged by the author; no sample)")
     nd = int(v["topType"].notna().sum())
     add("families that carry an approved aircraft, share of designs-bearing patents", int(v["patent_id"].nunique()), n_all,
-        "ctx.v", "unique primary patents behind the 621 designs over 1 639 families")
+        "ctx.v", "unique primary patents behind the 619 designs over 1 639 families")
     ac = gs["aircraft_outcome"].value_counts()
     cap_a, out_a = int(ac.get("captured", 0)), int(ac.get("outside, patent found", 0))
     pg = gs.drop_duplicates("programme")[["programme", "programme_outcome"]]

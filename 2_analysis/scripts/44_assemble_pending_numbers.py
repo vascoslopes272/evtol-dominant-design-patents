@@ -30,7 +30,7 @@ PARTS = [("A. Coding-noise run and weight draws (items 1-4)", "pending_part_A.md
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    text = ["# Pending numbers of paper P1", "", "Dataset `eVTOL_dataset` (621 designs), thesis seed 42. Every value has its script and file in the part where it appears. "
+    text = ["# Pending numbers of paper P1", "", "Dataset `eVTOL_dataset` (619 designs), thesis seed 42. Every value has its script and file in the part where it appears. "
             "Nothing is interpreted. The status of every request and the places where the files disagree with the paper are in the first section.", "",
             "## 0. Status of every request", "", (REPO / "docs" / "request_trace.md").read_text(encoding="utf-8"), ""]
     for title, f in PARTS:

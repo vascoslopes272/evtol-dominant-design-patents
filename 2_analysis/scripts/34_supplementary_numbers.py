@@ -1,4 +1,4 @@
-"""Numbers for the supplementary material of paper P1 (S1-S4 and the pending main-text numbers), recomputed on the 621 designs.
+"""Numbers for the supplementary material of paper P1 (S1-S4 and the pending main-text numbers), recomputed on the 619 designs.
 
     EVTOL_DATASET=<path to eVTOL_dataset> PYTHONPATH=2_analysis/src python 2_analysis/scripts/34_supplementary_numbers.py
 
@@ -183,7 +183,7 @@ def main():
             ("organisations with one design", int((nm == 1).sum()), "same; the 130 of the paper (thesis_q2.py single_n)"),
             ("designs of named organisations (companies + universities)", int(v["named"].sum()), "ctx.v.named; 397 company + 43 university designs in thesis_q2.py"),
             ("largest organisation and its designs", f"{nm.sort_values(ascending=False).index[0]}: {int(nm.max())}", "same"),
-            ("distinct raw 'assignee' strings over all 621 designs (not the paper's count)", int(len(per)), "ctx.v.assignee, includes individuals and spelling variants of one firm")]
+            ("distinct raw 'assignee' strings over all 619 designs (not the paper's count)", int(len(per)), "ctx.v.assignee, includes individuals and spelling variants of one firm")]
     pid = set(v["patent_id"].astype(str))
     key = "Record Number"
     ex2 = exp.copy()
@@ -200,7 +200,7 @@ def main():
     inv_all = inv_set(ex2)
     inv_des = inv_set(ex2[ex2["_pid"].isin(pid)])
     fun += [("distinct inventor names, all 1 639 export rows", len(inv_all), "export column Inventors split on ';' or '|', lower-cased, whitespace collapsed; no disambiguation of people"),
-            ("distinct inventor names, rows of the primary patents of the 621 designs", len(inv_des), "same, rows whose Record Number is a primary patent of ctx.v"),
+            ("distinct inventor names, rows of the primary patents of the 619 designs", len(inv_des), "same, rows whose Record Number is a primary patent of ctx.v"),
             ("export rows matched to primary patents of the designs", int(ex2["_pid"].isin(pid).sum()), "Record Number in ctx.v.patent_id")]
     fu = save("C8a_funnel.csv", pd.DataFrame(fun, columns=["step or count", "value", "definition / source"]))
     for _, r in fu.iterrows():

@@ -190,7 +190,7 @@ def _numbers(cfg, ctx, R: Path):
     n6 = q6.numbers(ctx)
     core = d6["core"]
     L = ["# NUMBERS_II — Analysis II (design space)\n",
-         "Written by notebook 22_design_space (`viz/thesis_latex_part2.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/`. "
+         "Written by notebook 22_design_space (`viz/thesis_latex_part2.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/`. "
          "Levels are A (architecture), A·W·T (architecture, wings, tilt), A·U (architecture, propulsor units); the propulsor bands are 1–3, 4, 5–6, 7–8 and 9+. "
          "The one design recorded with 0 propulsors (GB202302720D0_ua1, its count never entered under an M2 override) is left out of U.\n",
          "## Configurations that hold half of each cohort's designs, at A·U (`q6_half_of_cohort`, which leaves the text)\n",

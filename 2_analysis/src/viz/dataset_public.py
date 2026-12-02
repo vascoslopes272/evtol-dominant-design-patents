@@ -76,7 +76,7 @@ def _tables(root: Path, dst: Path):
     d["thesis_names"] = ""
     _out(_codes_dict(d), dst / "02_patents" / "data_dictionary.csv")
     # ---- 03_aircraft ----
-    a = _rd(root, "04_aircraft/42_aircraft.csv").drop(columns=["is_design"], errors="ignore")
+    a = _rd(root, "04_aircraft/42_aircraft.csv")      # keeps is_design: the analysis reads it (viz/data.py, designs that are not analysed)
     a = _ids(a.rename(columns={"ad": "ua", "points_to_ad": "points_to_ua"}))
     a = _codes(a)
     if "main_figure" in a.columns:

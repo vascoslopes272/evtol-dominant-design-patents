@@ -39,7 +39,7 @@ RESULTS = Path(os.environ.get("WS_RESULTS", DATASET_ROOT / "07_results" / "72_we
 THESIS_CODE = Path(os.environ.get("WS_THESIS_CODE", ANALYSIS / "src"))   # the packages viz and lib of the analysis
 DATASETS = {
     # the public dataset: 2_analysis/20_config.yaml reads it from EVTOL_DATASET
-    "v1": {"yaml": ANALYSIS / "20_config.yaml", "words": "the public dataset (621 designs)"},
+    "v1": {"yaml": ANALYSIS / "20_config.yaml", "words": "the public dataset (619 designs)"},
     # the frozen thesis table is not part of the public dataset: point WS_THESIS_YAML at its config to run the baseline check
     "thesis": {"yaml": Path(os.environ.get("WS_THESIS_YAML", ANALYSIS / "20_config.yaml")), "words": "the frozen thesis table (baseline check)"},
 }

@@ -58,12 +58,12 @@ rows = []
 for c in ["Boom count", "Vertical Position", "Longitudinal Position", "Planform", "Tilt share", "Tractor/Pusher Arrangement"]:
     s = f15[c].dropna()
     vc = s.value_counts()
-    rows.append({"dimension": c, "designs answering (of 621)": len(s), "options": len(vc), "most common": str(vc.index[0]), "its designs": int(vc.iloc[0]),
+    rows.append({"dimension": c, "designs answering (of 619)": len(s), "options": len(vc), "most common": str(vc.index[0]), "its designs": int(vc.iloc[0]),
                  "top share": round(vc.iloc[0] / len(s), 4), "below 80 %": bool(vc.iloc[0] / len(s) < 0.8)})
     if c == "Vertical Position":
         s2 = s[s != "Unknown"]
         vc2 = s2.value_counts()
-        rows.append({"dimension": "Vertical Position, 'Unknown' left out", "designs answering (of 621)": len(s2), "options": len(vc2), "most common": vc2.index[0],
+        rows.append({"dimension": "Vertical Position, 'Unknown' left out", "designs answering (of 619)": len(s2), "options": len(vc2), "most common": vc2.index[0],
                      "its designs": int(vc2.iloc[0]), "top share": round(vc2.iloc[0] / len(s2), 4), "below 80 %": bool(vc2.iloc[0] / len(s2) < 0.8)})
 t4 = pd.DataFrame(rows)
 t4.to_csv(OUT / "R56_4_5_dimensions.csv", index=False)

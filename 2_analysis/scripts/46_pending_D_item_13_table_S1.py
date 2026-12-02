@@ -60,7 +60,7 @@ def main():
     for _, r in t6.iterrows():
         ent, how = LINK[r["name"]]
         rows.append({"list": "design-space table (11)", "dimension": r["name"], "field": r["field"],
-                     "designs answering": int(r["answered"]), "answer rate (of 621 designs)": r["answered"] / N,
+                     "designs answering": int(r["answered"]), "answer rate (of 619 designs)": r["answered"] / N,
                      "answer rate (of 619 designs with an architecture)": r["answered"] / N_arch if True else np.nan,
                      "options": int(r["answers"]), "share of the most common option (unrounded, among answering)": None,
                      "share as printed (2 dp, selected_fields)": r["top_share"],
@@ -88,7 +88,7 @@ def main():
         system, field, how, kind, w = inv[d]
         rows.append({"list": "15-dimension distance", "dimension": d, "system": system, "codebook field": field, "compared as": how,
                      "weight in the distance (FORM15)": w, "designs answering (of the 619 with an architecture)": int(len(s)),
-                     "answer rate (of 621 designs)": len(s) / N, "answer rate (of 619 designs with an architecture)": len(s) / len(f15),
+                     "answer rate (of 619 designs)": len(s) / N, "answer rate (of 619 designs with an architecture)": len(s) / len(f15),
                      "distinct values": int(vc.size), "most common value": vc.index[0],
                      "share of the most common value (among answering)": float(vc.iloc[0] / len(s)),
                      "varies (leading value under 80 %)": bool(vc.iloc[0] / len(s) < RULE),

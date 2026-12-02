@@ -527,7 +527,7 @@ def numbers_md(ctx) -> str:
     qd = q_decomposition(ctx)
     ms = membership_tables(ctx)["summary"]
     L = ["# NUMBERS_VI — form-defined families (Task 6, exploratory)\n",
-         "Written by notebook 27_form_families (`viz/thesis_form_families.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/` "
+         "Written by notebook 27_form_families (`viz/thesis_form_families.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/` "
          "(`q8_form_variables.csv`, `q8_families_membership.csv`, `q8_families_premise.csv`, `q8_families_q_decomposition.csv`, `q8_families_condition1.csv`, "
          "`q8_families_condition2.csv`, `q8_families_condition3.csv`, `q8_families_verdict.csv`).\n",
          "Exploratory, after Task 1, on the w15 weighting only. Nothing here changes F or any number of the dissertation. "

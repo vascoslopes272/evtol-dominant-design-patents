@@ -158,7 +158,7 @@ def _numbers(cfg, ctx, R: Path):
     keys6 = sorted(set(re.findall(r"\{([a-z0-9_]+)\}", next(r["text"] for r in tx6.RESULTS if r["sub"] == "B"))))
     n6 = q6.numbers(ctx)
     L = ["# NUMBERS_III — Analysis III (dominant design)\n",
-         "Written by notebook 23_dominant_design (`viz/thesis_latex_part3.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/`.\n",
+         "Written by notebook 23_dominant_design (`viz/thesis_latex_part3.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/`.\n",
          "## (a) III.1, cohort shares of Tilt Propulsor and Lift + Cruise\n", "Source: `q6_architecture_shares_by_cohort.csv` (share of the cohort's designs).\n", tables_md(tpl), "",
          "## III.1, Spearman rho of share on priority year (2008–2023)\n", "Source: `q6_share_trend_spearman.csv`.\n", tables_md(rho), "",
          "## (b) III.4, VT on the five directory categories, actively protected designs\n",

@@ -159,7 +159,7 @@ def main():
         a1 = m.loc[rows_, "topType"].astype(str).to_numpy()
         ch = a0 != a1
         lc.append({"replica": i, "architecture labels changed": int(ch.sum()), "designs perturbed (rows)": len(rows_),
-                   "designs with an architecture": int(has_arch.sum()), "share of 621 designs": ch.sum() / len(rows_),
+                   "designs with an architecture": int(has_arch.sum()), "share of 619 designs": ch.sum() / len(rows_),
                    "share of the 619 with an architecture": ch[has_arch].sum() / has_arch.sum(), "codes changed": log["codes changed"],
                    "designs changed (any code)": log["designs changed"], "designs redrawn at least once": log["designs redrawn"],
                    "designs kept after 20 redraws": log["designs kept after 20 redraws"]})
@@ -169,7 +169,7 @@ def main():
     j = reps.set_index("replica")["architecture labels changed"]
     chk = lc.set_index("replica")["architecture labels changed"].reindex(j.index)
     VALUES.extend([
-        {"id": "E12.mean_share_621", "value": lc["share of 621 designs"].mean(), "script": "36_robustness_numbers.py (perturb.Perturber.replica, seed 20261118, rate 0.15)",
+        {"id": "E12.mean_share_621", "value": lc["share of 619 designs"].mean(), "script": "36_robustness_numbers.py (perturb.Perturber.replica, seed 20261118, rate 0.15)",
          "file": "E12_label_change_per_replica.csv", "definition": "mean over replicas 0-99 of (designs whose architecture code topType differs from the original) / 621"},
         {"id": "E12.mean_share_619", "value": lc["share of the 619 with an architecture"].mean(), "script": "36_robustness_numbers.py",
          "file": "E12_label_change_per_replica.csv", "definition": "same, over the 619 designs that have an architecture"},

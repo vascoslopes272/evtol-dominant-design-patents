@@ -152,7 +152,7 @@ def _numbers(ctx, R: Path):
     med = _medians(ctx)
     lk = d["links"]
     L = ["# NUMBERS_IV — Analysis IV (evolution of the design space)\n",
-         "Written by notebook 24_evolution_of_the_design_space (`viz/thesis_latex_part4.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/`.\n",
+         "Written by notebook 24_evolution_of_the_design_space (`viz/thesis_latex_part4.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/`.\n",
          "## IV.1 Layout shares per cohort (share of the architecture's designs; count/architecture total)\n",
          "Source: `q6_leading_layout_by_architecture.csv`. The first two cohorts hold few designs.\n", tables_md(lay), "",
          "## IV.1 and IV.2 Traces per architecture and cohort\n", "Source: `q6_architecture_traces_by_cohort.csv` (frame `dw` of `viz/thesis_q6.py`).\n", tables_md(traces), "",

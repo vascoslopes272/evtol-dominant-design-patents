@@ -93,7 +93,7 @@ def main():
     add("7a. Distance dimensions (the 15 used for disparity) and designs answering", dist, f"Dimensions answered for at least 500 designs: {int((dist['answered'] >= 500).sum())} of {len(dist)}.")
     add("7b. Dimensions of the design-space table and designs answering", sel, f"Answered for at least 500 designs: {int((sel['answered'] >= 500).sum())} of {len(sel)}.")
 
-    (OUT / "paper_numbers.md").write_text("# Numbers for paper item 4\n\nDataset: eVTOL_dataset (621 designs, 619 with an architecture), thesis seed 42.\n\n" + "\n".join(parts), encoding="utf-8")
+    (OUT / "paper_numbers.md").write_text("# Numbers for paper item 4\n\nDataset: eVTOL_dataset (619 designs), thesis seed 42.\n\n" + "\n".join(parts), encoding="utf-8")
     print((OUT / "paper_numbers.md").read_text()[:6000])
 
 

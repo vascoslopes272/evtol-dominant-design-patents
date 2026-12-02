@@ -38,6 +38,6 @@ Asia-Pacific,propulsive units,4,4,2,4,0.5,8,34,0.2353,24,91,0.2637,129,-0.055,0.
 Asia-Pacific,propulsive units,5-6,5-6,1,4,0.25,4,34,0.1176,13,91,0.1429,129,-0.026,0.7677,1.0
 Asia-Pacific,propulsive units,7-8,7-8,0,4,0.0,8,34,0.2353,14,91,0.1538,129,0.029,0.7468,1.0
 Asia-Pacific,propulsive units,9+,9+,0,4,0.0,4,34,0.1176,28,91,0.3077,129,0.155,0.0798,1.0
-Asia-Pacific,tilting unit,True,yes,2,4,0.5,18,35,0.5143,42,91,0.4615,130,-0.044,0.6207,1.0
-Asia-Pacific,tilting unit,False,no,2,4,0.5,17,35,0.4857,49,91,0.5385,130,0.044,0.6207,1.0
+Asia-Pacific,tilting unit,True,yes,2,4,0.5,18,34,0.5294,42,91,0.4615,129,-0.051,0.5625,1.0
+Asia-Pacific,tilting unit,False,no,2,4,0.5,16,34,0.4706,49,91,0.5385,129,0.051,0.5625,1.0
 Asia-Pacific,family F,True,yes,0,6,0.0,16,36,0.4444,42,92,0.4565,134,0.133,0.1255,1.0

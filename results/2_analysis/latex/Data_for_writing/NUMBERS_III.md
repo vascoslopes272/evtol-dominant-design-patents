@@ -1,6 +1,6 @@
 # NUMBERS_III — Analysis III (dominant design)
 
-Written by notebook 23_dominant_design (`viz/thesis_latex_part3.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/`.
+Written by notebook 23_dominant_design (`viz/thesis_latex_part3.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/`.
 
 ## (a) III.1, cohort shares of Tilt Propulsor and Lift + Cruise
 
@@ -10,7 +10,7 @@ Source: `q6_architecture_shares_by_cohort.csv` (share of the cohort's designs).
 |:---------|----------:|:-----------------|:----------------|
 | <= 2011  |        59 | 33.9 %           | 22.0 %          |
 | 2012-15  |        57 | 35.1 %           | 15.8 %          |
-| 2016-19  |       213 | 23.9 %           | 22.5 %          |
+| 2016-19  |       211 | 24.2 %           | 22.7 %          |
 | 2020-23  |       237 | 20.7 %           | 31.6 %          |
 | 2024–26* |        55 | 21.8 %           | 27.3 %          |
 
@@ -97,7 +97,7 @@ Source: `q7_verdict_detail.csv`. Condition 1: the largest share of a read year (
 
 ## Weights table (condition 3, the reported weighting w15: 15 dimensions of the codebook, each of the four systems weighing 1, 4 in all)
 
-Source: `q7_condition3_weights.csv`; 15 dimensions, 619 designs (2 without an architecture recorded are left out). Eleven dimensions are compared as options (0 same, 1 different); three are ordered and compared by rank difference over a fixed range: boom count (0 when no boom, 1, 2, 3 to 4, 5 or more; / 4), wing count (0 when no wing, 1, 2, 3; / 3) and the band of propulsors (1 to 3, 4, 5 to 6, 7 to 8, 9 or more; / 4, the bands of A·U); the tilt share is the share 0 to 1 of the design's propulsors whose thrust turns between hover and cruise (a propulsor that pivots on its mount, sits on a tilting wing, a tilting empennage or a tilting boom, or a Tilt Body design, which turns whole), compared by absolute difference; the mount locations are the set of stations carrying propulsors among fuselage, wing, boom and empennage, compared by Jaccard distance (the share of the stations used by either design that only one of them uses). The three wing dimensions read wing 1 (the primary wing of codebook R5-03, which is wing 1 in every design: the author checked the designs whose role reading pointed to wing 2); enclosure and tractor/pusher arrangement read the set with the most propulsors (first listed on a tie); a dimension that does not apply or that an override hides is blank and left out of the pair's average, and the propulsion dimensions are blank for designs with no propulsor card (Hoverbike, Personal Flying Vehicle).
+Source: `q7_condition3_weights.csv`; 15 dimensions, 619 designs (0 without an architecture recorded are left out). Eleven dimensions are compared as options (0 same, 1 different); three are ordered and compared by rank difference over a fixed range: boom count (0 when no boom, 1, 2, 3 to 4, 5 or more; / 4), wing count (0 when no wing, 1, 2, 3; / 3) and the band of propulsors (1 to 3, 4, 5 to 6, 7 to 8, 9 or more; / 4, the bands of A·U); the tilt share is the share 0 to 1 of the design's propulsors whose thrust turns between hover and cruise (a propulsor that pivots on its mount, sits on a tilting wing, a tilting empennage or a tilting boom, or a Tilt Body design, which turns whole), compared by absolute difference; the mount locations are the set of stations carrying propulsors among fuselage, wing, boom and empennage, compared by Jaccard distance (the share of the stations used by either design that only one of them uses). The three wing dimensions read wing 1 (the primary wing of codebook R5-03, which is wing 1 in every design: the author checked the designs whose role reading pointed to wing 2); enclosure and tractor/pusher arrangement read the set with the most propulsors (first listed on a tie); a dimension that does not apply or that an override hides is blank and left out of the pair's average, and the propulsion dimensions are blank for designs with no propulsor card (Hoverbike, Personal Flying Vehicle).
 
 | system          | dimension                  | codebook field                                                           | compared as                                                                                     |   weight |
 |:----------------|:---------------------------|:-------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------|---------:|
@@ -197,7 +197,7 @@ Source: `q6_architecture_shares_by_cohort.csv` (`designs`), `q7_condition3_cohes
 |:---------|-----------------------------------------------:|----------------------------------------:|------------------------------------:|--------------------------------------:|------------------:|
 | <= 2011  |                                             59 |                                      59 |                                  59 |                                    59 |                 0 |
 | 2012-15  |                                             57 |                                      57 |                                  57 |                                    57 |                 0 |
-| 2016-19  |                                            213 |                                     211 |                                 211 |                                   211 |                 2 |
+| 2016-19  |                                            211 |                                     211 |                                 211 |                                   211 |                 0 |
 | 2020-23  |                                            237 |                                     237 |                                 236 |                                   236 |                 0 |
 | 2024–26* |                                             55 |                                      55 |                                  55 |                                    54 |                 0 |
 
@@ -324,7 +324,7 @@ Written by notebook 29_dominant_design_without_one_assignee (`viz/followup_iii1.
 |:------------------|:-------------------|:-------------------------|
 | <= 2011           | 20 of 59 (33.9 %)  | 18 of 57 (31.6 %)        |
 | 2012-15           | 20 of 57 (35.1 %)  | 18 of 55 (32.7 %)        |
-| 2016-19           | 51 of 213 (23.9 %) | 34 of 180 (18.9 %)       |
+| 2016-19           | 51 of 211 (24.2 %) | 34 of 178 (19.1 %)       |
 | 2020-23           | 49 of 237 (20.7 %) | 44 of 215 (20.5 %)       |
 | 2024-26 (partial) | 12 of 55 (21.8 %)  | 11 of 54 (20.4 %)        |
 
@@ -363,4 +363,4 @@ With all assignees, for comparison:
 
 ### 5. Answer
 
-The decrease of Tilt Propulsor from the 2016-19 cohort to 2020-23 does not hold without Bell / Textron: its share goes up by 1.6 points (18.9 % to 20.5 %), against a decrease of 3.2 points with all assignees. Its trend over 2008-2023 is no longer detected (rho -0.538, Holm p 0.221) and over 2016-2023 not detected (rho -0.048, Holm p 1.000); no other architecture's trend is detected after the removal, over either span.
+The decrease of Tilt Propulsor from the 2016-19 cohort to 2020-23 does not hold without Bell / Textron: its share goes up by 1.4 points (19.1 % to 20.5 %), against a decrease of 3.5 points with all assignees. Its trend over 2008-2023 is no longer detected (rho -0.538, Holm p 0.221) and over 2016-2023 not detected (rho -0.048, Holm p 1.000); no other architecture's trend is detected after the removal, over either span.

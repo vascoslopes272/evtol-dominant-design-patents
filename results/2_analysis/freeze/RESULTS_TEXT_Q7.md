@@ -34,7 +34,7 @@ On granted and live patents alone F holds 53 % and 59 % of the same two years. O
 
 [fig:q7_region_family_share] shows the three regions reaching F in like measure. In 2020-23 F holds 48 % of North America's aircraft. Europe holds 57 % and Asia-Pacific 46 %. No regional difference in F is detected in any window from 2012, the smallest p being 0.13. North America is the one region whose F share rises detectably, ρ +0.20 with p 0.004.
 
-The tilting lean is North America's and not only its largest assignee's. Without Bell / Textron 60 % of North America's aircraft still tilt (p 0.027), more than in Europe or Asia-Pacific ([fig:q7_region_lean_without_largest_filer]). Two assignees of one region are no more alike than two of different regions, 0.48 against 0.52 ([fig:q7_region_firm_proximity]).
+The tilting lean is North America's and not only its largest assignee's. Without Bell / Textron 60 % of North America's aircraft still tilt (p 0.029), more than in Europe or Asia-Pacific ([fig:q7_region_lean_without_largest_filer]). Two assignees of one region are no more alike than two of different regions, 0.48 against 0.52 ([fig:q7_region_firm_proximity]).
 
 Among the index assignees that disclose funding, 67 % of the aircraft sit in F when each assignee is weighted by its funding, against 39 % of the whole corpus. With 10 assignees behind it this is an indication only.
 
@@ -45,6 +45,6 @@ The sector shows a shared morphology that cuts across two architectures, Lift + 
 ## Appendix captions
 
 - `q7_verdict_table`: On all designs no set meets the three conditions in one period: F meets balance and form in 2020-23 and misses counts by one design; on the actively protected designs, read alone, F meets counts and balance and misses form. At A·W·T the three largest configurations hold 47 % of 2020-23, an era of ferment.
-- `q7_region_lean_without_largest_filer`: North America's tilting lean outlives Bell / Textron, with 60 % of its aircraft still tilting without the assignee (p 0.027).
+- `q7_region_lean_without_largest_filer`: North America's tilting lean outlives Bell / Textron, with 60 % of its aircraft still tilting without the assignee (p 0.029).
 - `q7_region_firm_proximity`: Two assignees of one region are no more alike than two of different regions, 0.48 against 0.52. Europe's assignees are the least alike.
 - `q7_cannot_answer`: [hl]The labelled dataset answers eight stakeholder questions only in part or not at all. Mission, size, certification and claim scope are not labels, so they need another study.[/hl]

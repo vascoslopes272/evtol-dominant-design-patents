@@ -15,16 +15,16 @@ propulsive-unit band,2016-19,all filers,191,0.3511,1.0
 propulsive-unit band,2016-19,without Bell / Textron,159,0.4495,1.0
 propulsive-unit band,2020-23,all filers,226,0.0036,0.054
 propulsive-unit band,2020-23,without Bell / Textron,204,0.0394,0.591
-any tilting unit,all years,all filers,576,0.0,0.0
-any tilting unit,all years,without Bell / Textron,517,0.027,0.486
+any tilting unit,all years,all filers,575,0.0,0.0
+any tilting unit,all years,without Bell / Textron,516,0.0294,0.5292
 any tilting unit,2012-15,all filers,53,0.5485,1.0
 any tilting unit,2012-15,without Bell / Textron,51,0.6309,1.0
-any tilting unit,2016-19,all filers,192,0.0472,0.5192
-any tilting unit,2016-19,without Bell / Textron,160,0.4351,1.0
+any tilting unit,2016-19,all filers,191,0.0487,0.5357
+any tilting unit,2016-19,without Bell / Textron,159,0.4024,1.0
 any tilting unit,2020-23,all filers,226,0.0003,0.0057
-any tilting unit,2020-23,without Bell / Textron,204,0.0296,0.5032
+any tilting unit,2020-23,without Bell / Textron,204,0.0296,0.5292
 Tilt Rotor,all years,all filers,605,0.0006,0.0102
-Tilt Rotor,all years,without Bell / Textron,545,0.0317,0.5072
+Tilt Rotor,all years,without Bell / Textron,545,0.0317,0.5292
 Tilt Rotor,2012-15,all filers,57,0.9931,1.0
 Tilt Rotor,2012-15,without Bell / Textron,55,0.9558,1.0
 Tilt Rotor,2016-19,all filers,204,0.1025,0.9225

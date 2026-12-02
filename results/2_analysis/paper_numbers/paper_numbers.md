@@ -1,6 +1,6 @@
 # Numbers for paper item 4
 
-Dataset: eVTOL_dataset (621 designs, 619 with an architecture), thesis seed 42.
+Dataset: eVTOL_dataset (619 designs), thesis seed 42.
 
 ## 1. Three largest architectures per cohort
 
@@ -10,7 +10,7 @@ Architecture codes as the dataset names them (TR = TP, TB = TF in the compat lay
 |:------------------|----------:|:-------------------------------|:-------------------|
 | <= 2011           |        59 | TR 33.9%, SLC 22.0%, MR 15.2%  | 71.2%              |
 | 2012-15           |        57 | TR 35.1%, CVT 17.5%, SLC 15.8% | 68.4%              |
-| 2016-19           |       213 | TR 23.9%, SLC 22.5%, CVT 13.2% | 59.6%              |
+| 2016-19           |       211 | TR 24.2%, SLC 22.8%, CVT 13.3% | 60.2%              |
 | 2020-23           |       237 | SLC 31.6%, CVT 22.4%, TR 20.7% | 74.7%              |
 | 2024-26 (partial) |        55 | SLC 27.3%, TR 21.8%, CVT 18.2% | 67.3%              |
 
@@ -172,7 +172,7 @@ From the design table (aircraft_id, assignee as recorded). The patent-level view
 
 |   assignees (designs) |   with one design | largest assignee                 |   its designs |   its share of designs |   designs |
 |----------------------:|------------------:|:---------------------------------|--------------:|-----------------------:|----------:|
-|                   368 |               277 | BELL HELICOPTER TEXTRON INC (US) |            23 |                  0.037 |       621 |
+|                   368 |               277 | BELL HELICOPTER TEXTRON INC (US) |            23 |                  0.037 |       619 |
 
 ## 5b. Without Bell / Textron
 
@@ -182,12 +182,12 @@ From the design table (aircraft_id, assignee as recorded). The patent-level view
 |:-------------------------------------------|:------------------|-----------------:|:-----------------------|----------:|----------:|:-------------------|:-------------------------|--------------------:|----------------:|--------------:|---------------------:|----------------:|--------------:|---------------------:|
 | 2 Tilt Propulsor share per cohort          | <= 2011           |               20 | all assignees          |        59 |      33.9 | 20 of 59 (33.9 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2012-15           |               20 | all assignees          |        57 |      35.1 | 20 of 57 (35.1 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
-| 2 Tilt Propulsor share per cohort          | 2016-19           |               51 | all assignees          |       213 |      23.9 | 51 of 213 (23.9 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
+| 2 Tilt Propulsor share per cohort          | 2016-19           |               51 | all assignees          |       211 |      24.2 | 51 of 211 (24.2 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2020-23           |               49 | all assignees          |       237 |      20.7 | 49 of 237 (20.7 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2024-26 (partial) |               12 | all assignees          |        55 |      21.8 | 12 of 55 (21.8 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | <= 2011           |               18 | without Bell / Textron |        57 |      31.6 | 18 of 57 (31.6 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2012-15           |               18 | without Bell / Textron |        55 |      32.7 | 18 of 55 (32.7 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
-| 2 Tilt Propulsor share per cohort          | 2016-19           |               34 | without Bell / Textron |       180 |      18.9 | 34 of 180 (18.9 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
+| 2 Tilt Propulsor share per cohort          | 2016-19           |               34 | without Bell / Textron |       178 |      19.1 | 34 of 178 (19.1 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2020-23           |               44 | without Bell / Textron |       215 |      20.5 | 44 of 215 (20.5 %) | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 2 Tilt Propulsor share per cohort          | 2024-26 (partial) |               11 | without Bell / Textron |        54 |      20.4 | 11 of 54 (20.4 %)  | nan                      |                 nan |         nan     |       nan     |              nan     |         nan     |       nan     |              nan     |
 | 3-4 Spearman rho of share on priority year | nan               |              nan | all assignees          |       nan |     nan   | nan                | Lift + Cruise            |                 142 |           0.443 |         0.085 |                0.427 |           0.515 |         0.192 |                1     |
@@ -255,14 +255,14 @@ Answered for at least 500 designs: 11 of 11.
 
 | dimension                                    |   answered |
 |:---------------------------------------------|-----------:|
-| number of wings (winged designs)             |        542 |
-| tail type                                    |        594 |
-| fuselage motion hover to cruise              |        596 |
-| wing configuration                           |        537 |
-| landing-gear type                            |        596 |
-| left-right symmetry                          |        621 |
-| fuselage shape                               |        597 |
-| booms present                                |        621 |
+| number of wings (winged designs)             |        540 |
+| tail type                                    |        593 |
+| fuselage motion hover to cruise              |        595 |
+| wing configuration                           |        536 |
+| landing-gear type                            |        595 |
+| left-right symmetry                          |        619 |
+| fuselage shape                               |        596 |
+| booms present                                |        619 |
 | propulsor units per aircraft (band)          |        589 |
 | places carrying propulsor units per aircraft |        589 |
 | propulsor enclosure (any ducted)             |        589 |

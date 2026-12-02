@@ -1,7 +1,7 @@
 series,years,n,model,parameters k,SSE (log scale),AIC,BIC,AICc,ΔAIC,ΔBIC,lowest AIC,lowest BIC,wins clearly
-eVTOL architecture patents,2005–2022,18,"(a) two lines, free level step",6,0.8209,-43.58,-38.24,-35.94,0.0,0.0,True,True,True
-eVTOL architecture patents,2005–2022,18,(b) two lines meeting at the break (slope change only),5,1.964,-29.88,-25.43,-24.88,13.7,12.81,False,False,False
-eVTOL architecture patents,2005–2022,18,(c) logistic S-curve,4,2.4389,-27.98,-24.42,-24.9,15.6,13.82,False,False,False
+eVTOL architecture patents,2005–2022,18,"(a) two lines, free level step",6,0.8115,-43.79,-38.44,-36.15,0.0,0.0,True,True,True
+eVTOL architecture patents,2005–2022,18,(b) two lines meeting at the break (slope change only),5,1.9416,-30.08,-25.63,-25.08,13.7,12.81,False,False,False
+eVTOL architecture patents,2005–2022,18,(c) logistic S-curve,4,2.4154,-28.15,-24.59,-25.08,15.63,13.85,False,False,False
 aeronautics (CPC B64),2005–2022,18,"(a) two lines, free level step",6,0.1838,-70.52,-65.17,-62.88,0.0,0.0,True,True,True
 aeronautics (CPC B64),2005–2022,18,(b) two lines meeting at the break (slope change only),5,0.6144,-50.79,-46.34,-45.79,19.72,18.83,False,False,False
 aeronautics (CPC B64),2005–2022,18,(c) logistic S-curve,4,0.8881,-46.16,-42.6,-43.09,24.35,22.57,False,False,False
@@ -11,9 +11,9 @@ transport and operations (CPC section B),2005–2022,18,(c) logistic S-curve,4,0
 all patents,2005–2022,18,"(a) two lines, free level step",6,0.0545,-92.39,-87.04,-84.75,0.0,0.0,True,True,False
 all patents,2005–2022,18,(b) two lines meeting at the break (slope change only),5,0.0772,-88.13,-83.67,-83.13,4.26,3.37,False,False,False
 all patents,2005–2022,18,(c) logistic S-curve,4,0.1059,-84.44,-80.88,-81.36,7.95,6.16,False,False,False
-eVTOL architecture patents,2005–2023,19,"(a) two lines, free level step",6,0.9034,-45.88,-40.21,-38.88,0.0,0.0,True,True,True
-eVTOL architecture patents,2005–2023,19,(b) two lines meeting at the break (slope change only),5,2.2686,-30.38,-25.66,-25.76,15.5,14.55,False,False,False
-eVTOL architecture patents,2005–2023,19,(c) logistic S-curve,4,2.7914,-28.44,-24.66,-25.58,17.43,15.55,False,False,False
+eVTOL architecture patents,2005–2023,19,"(a) two lines, free level step",6,0.8939,-46.07,-40.41,-39.07,0.0,0.0,True,True,True
+eVTOL architecture patents,2005–2023,19,(b) two lines meeting at the break (slope change only),5,2.2495,-30.54,-25.82,-25.93,15.53,14.59,False,False,False
+eVTOL architecture patents,2005–2023,19,(c) logistic S-curve,4,2.7667,-28.61,-24.83,-25.75,17.47,15.58,False,False,False
 aeronautics (CPC B64),2005–2023,19,"(a) two lines, free level step",6,0.1841,-76.1,-70.43,-69.1,0.0,0.0,True,True,True
 aeronautics (CPC B64),2005–2023,19,(b) two lines meeting at the break (slope change only),5,0.618,-55.09,-50.37,-50.47,21.01,20.06,False,False,False
 aeronautics (CPC B64),2005–2023,19,(c) logistic S-curve,4,0.9642,-48.64,-44.86,-45.78,27.46,25.57,False,False,False

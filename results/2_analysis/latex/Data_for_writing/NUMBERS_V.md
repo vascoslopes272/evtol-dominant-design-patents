@@ -1,22 +1,22 @@
 # NUMBERS_V: Analysis V (assignees and regions)
 
-Source tags: `CSV` = Data_for_writing/csv/<name>.csv; `nb53` = notebooks/25_assignees_and_regions.ipynb (`viz/analysis_v.py:numbers_for_text`); `q2.numbers`, `q3.numbers`, `q7.numbers` = `viz/thesis_q2.py`, `thesis_q3.py`, `thesis_q7.py` numbers(ctx). Every value was recomputed from the frames when this file was written. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture).
+Source tags: `CSV` = Data_for_writing/csv/<name>.csv; `nb53` = notebooks/25_assignees_and_regions.ipynb (`viz/analysis_v.py:numbers_for_text`); `q2.numbers`, `q3.numbers`, `q7.numbers` = `viz/thesis_q2.py`, `thesis_q3.py`, `thesis_q7.py` numbers(ctx). Every value was recomputed from the frames when this file was written. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture.
 
 ## (a) The largest assignees
 
 Source: `viz.thesis_q2._frames(ctx)['sizes']` and `['cov']` (the data of `q2_largest_filers_share`, CSV `q2_largest_filers_share.csv`).
 
-- The 4 largest assignees (Bell / Textron 60, Airbus 21, Kitty Hawk 11, Shenfeng Aviation 10 designs) hold 102 designs: 16.4 % of the 621 designs and 23.2 % of the 440 designs of named assignees.
-- Named assignees: 198 ("named organisations"); together 440 designs, 70.9 % of the 621; individual inventors hold the rest (181 designs).
-- Assignees with exactly one design: 130 of 198 (65.7 %), 130 designs (20.9 % of all designs).
+- The 4 largest assignees (Bell / Textron 60, Airbus 21, Kitty Hawk 11, Leonardo 9 designs) hold 101 designs: 16.3 % of the 619 designs and 23.1 % of the 438 designs of named assignees.
+- Named assignees: 198 ("named organisations"); together 438 designs, 70.8 % of the 619; individual inventors hold the rest (181 designs).
+- Assignees with exactly one design: 130 of 198 (65.7 %), 130 designs (21.0 % of all designs).
 - Bands:
 
 | aircraft per assignee | assignees | aircraft | share of the analysis set | cumulative assignees | cumulative aircraft |
 |---|---|---|---|---|---|
-| 10 or more | 4 | 102 | 0.164 | 4 | 102 |
-| 5-9 | 12 | 80 | 0.129 | 16 | 182 |
-| 2-4 | 52 | 128 | 0.206 | 68 | 310 |
-| 1 | 130 | 130 | 0.209 | 198 | 440 |
+| 10 or more | 3 | 92 | 0.149 | 3 | 92 |
+| 5-9 | 13 | 88 | 0.142 | 16 | 180 |
+| 2-4 | 52 | 128 | 0.207 | 68 | 308 |
+| 1 | 130 | 130 | 0.21 | 198 | 438 |
 
 ## (b) Entry lag: Europe and Asia-Pacific against North America
 
@@ -49,7 +49,7 @@ Source: `viz.thesis_q3._frames(ctx)['off']` (all years to the last complete year
 | 2016 to 2023 | Tilt Wing | Europe | 8 | 3.5 | +1.0 to +5.0 | yes |  |
 | 2016 to 2023 | Tilt Wing | Asia-Pacific | 11 | 3.0 | +0.0 to +4.0 | no | lower bound +0.0 (rounded to 1 decimal) |
 | 2016 to 2023 | all architectures | Europe | 127 | 0.0 | none (all-architecture row) | no interval |  |
-| 2016 to 2023 | all architectures | Asia-Pacific | 130 | 1.0 | none (all-architecture row) | no interval |  |
+| 2016 to 2023 | all architectures | Asia-Pacific | 128 | 1.0 | none (all-architecture row) | no interval |  |
 
 **Check of your expectation.** Over all years only Asia-Pacific excludes zero: Lift + Cruise (+1.0 to +4.0), Tilt Propulsor (+1.0 to +4.5), Tilt Wing (+1.0 to +5.0) and Multicopter (+1.5 to +16.0). Confirmed. No Europe interval excludes zero over all years; Lift + Cruise Europe (+0.0 to +4.0) only touches it. Combined vectored thrust, Hoverbike and Tilt Frame include zero in both regions (Hoverbike and Tilt Frame have 5 to 8 designs in a region and are not drawn). **On 2016 onward the picture changes**: only Tilt Wing in Europe excludes zero (+1.0 to +5.0). Lift + Cruise, Tilt Propulsor and Tilt Wing in Asia-Pacific have a lower bound of +0.0, so they touch zero; Multicopter and combined vectored thrust include it. The all-architectures rows (2016 onward) carry no interval.
 
@@ -59,9 +59,9 @@ Source: `viz.thesis_q3._frames(ctx)['off']` (all years to the last complete year
 
 | cohort | designs | North America | Europe | Asia-Pacific | others | sum of the three |
 |---|---|---|---|---|---|---|
-| all years | 621 | 40.1 % | 27.7 % | 30.0 % | 2.3 % | 97.7 % |
+| all years | 619 | 40.2 % | 27.8 % | 29.7 % | 2.3 % | 97.7 % |
 | 2012-15 | 57 | 49.1 % | 40.4 % | 10.5 % | 0.0 % | 100.0 % |
-| 2016-19 | 213 | 48.8 % | 30.0 % | 17.8 % | 3.3 % | 96.7 % |
+| 2016-19 | 211 | 49.3 % | 30.3 % | 17.1 % | 3.3 % | 96.7 % |
 | 2020-23 | 237 | 32.5 % | 26.6 % | 38.8 % | 2.1 % | 97.9 % |
 | 2024-26 (partial) | 55 | 9.1 % | 20.0 % | 70.9 % | 0.0 % | 100.0 % |
 
@@ -79,19 +79,19 @@ An entrant is an assignee whose earliest cohort in the dataset is this cohort: t
 
 ### North America tilting share without its largest assignee (nb53; `viz.thesis_q7._data(ctx)['ln']`, `['ts']`)
 
-- Largest assignee left out: Bell / Textron; tilting share 66.8 % with, 60.3 % without; chi-square p < 0.001 with all assignees, 0.027 without.
+- Largest assignee left out: Bell / Textron; tilting share 66.8 % with, 60.3 % without; chi-square p < 0.001 with all assignees, 0.029 without.
 
 ### Analysis V.1 and V.2 (`q2.numbers`)
 
 | key | value |
 |---|---|
-| `n_aircraft` | 621 |
-| `n_rep` | 876 |
+| `n_aircraft` | 619 |
+| `n_rep` | 874 |
 | `w1619` | 2016-19 |
 | `w2023` | 2020-23 |
 | `w1215` | 2012-15 |
 | `co_share` | 64 % |
-| `co_n` | 397 |
+| `co_n` | 395 |
 | `uni_share` | 7 % |
 | `uni_n` | 43 |
 | `ind_share` | 29 % |
@@ -102,12 +102,12 @@ An entrant is an assignee whose earliest cohort in the dataset is this cohort: t
 | `ind_w4` | 24 % |
 | `org_n` | 198 |
 | `org_share` | 71 % |
-| `org_aircraft` | 440 |
-| `top_n` | 4 |
-| `top_aircraft` | 102 |
-| `top_share` | 16 % |
-| `next_n` | 12 |
-| `next_aircraft` | 80 |
+| `org_aircraft` | 438 |
+| `top_n` | 3 |
+| `top_aircraft` | 92 |
+| `top_share` | 15 % |
+| `next_n` | 13 |
+| `next_aircraft` | 88 |
 | `single_n` | 130 |
 | `single_share_of_orgs` | 66 % |
 | `rated_n` | 22 |
@@ -151,22 +151,22 @@ An entrant is an assignee whose earliest cohort in the dataset is this cohort: t
 | `lev2_win` | 2012-15 |
 | `lev2_win_n` | 57 |
 | `test_min` | 20 |
-| `first_1619` | 99 |
-| `named_1619` | 156 |
+| `first_1619` | 97 |
+| `named_1619` | 154 |
 | `first_2023` | 117 |
 | `named_2023` | 181 |
 | `first_share_1619` | 63 % |
 | `first_share_2023` | 65 % |
-| `p_1619` | 0.015 |
+| `p_1619` | 0.018 |
 | `p_2023` | 0.010 |
-| `p_wo_1619` | 0.59 |
+| `p_wo_1619` | 0.62 |
 | `p_wo_2023` | 0.17 |
 | `big_1619` | Bell / Textron |
 | `big_ret_1619` | 33 |
 | `ret_1619` | 57 |
 | `ret_tr_1619` | 35 % |
 | `new_tr_1619` | 13 % |
-| `new_slc_1619` | 32 % |
+| `new_slc_1619` | 33 % |
 | `ret_slc_1619` | 14 % |
 | `tw_ent_1619` | 7 |
 | `ent_1619` | 58 |
@@ -178,7 +178,7 @@ An entrant is an assignee whose earliest cohort in the dataset is this cohort: t
 | `tw_air_2023` | 8 % |
 | `tw_fisher_p` | 0.51 |
 | `tw_air_n_1619` | 21 |
-| `air_n_1619` | 213 |
+| `air_n_1619` | 211 |
 | `tw_air_n_2023` | 19 |
 | `air_n_2023` | 237 |
 | `tw_fisher_p_1619` | 0.63 |
@@ -200,30 +200,30 @@ Source: `viz.frames.tw_entry_tests` on `viz.thesis_q2._frames(ctx)['twe']` (`lib
 
 | cohort | entrants with Tilt Wing | other entrants | Tilt Wing aircraft | other aircraft | p against all the window's aircraft |
 |---|---|---|---|---|---|
-| 2016-19 | 7 | 51 | 21 | 192 | 0.629 |
+| 2016-19 | 7 | 51 | 21 | 190 | 0.631 |
 | 2020-23 | 9 | 72 | 19 | 218 | 0.374 |
 
 **(2) Entrants against the cohort's other aircraft** (keys `tw_fisher_rest_p_1619`, `tw_fisher_rest_p_2023`): the same rows against the cohort's aircraft without the entrants' first designs (disjoint sets). These are the "0.46 and 0.22" of the Results text.
 
 | cohort | entrants with Tilt Wing | other entrants | other aircraft with Tilt Wing | other aircraft without | p against the window's other aircraft |
 |---|---|---|---|---|---|
-| 2016-19 | 7 | 51 | 14 | 141 | 0.606 |
+| 2016-19 | 7 | 51 | 14 | 139 | 0.607 |
 | 2020-23 | 9 | 72 | 10 | 146 | 0.216 |
 
-**(3) `tw_fisher_p` = 0.51** is a third test, between cohorts and without entrants: Tilt Wing's share of the aircraft in 2020-23 (19 of 237) against 2016-19 (21 of 213), the test of the fall of the share named in the text.
+**(3) `tw_fisher_p` = 0.51** is a third test, between cohorts and without entrants: Tilt Wing's share of the aircraft in 2020-23 (19 of 237) against 2016-19 (21 of 211), the test of the fall of the share named in the text.
 
 ### Analysis V.3 (`q3.numbers`)
 
 | key | value |
 |---|---|
-| `all_n` | 621 |
-| `three_n` | 607 |
+| `all_n` | 619 |
+| `three_n` | 605 |
 | `three_share` | 98 % |
 | `other_n` | 14 |
 | `na_n` | 249 |
 | `eu_n` | 172 |
-| `ap_n` | 186 |
-| `rep_n` | 876 |
+| `ap_n` | 184 |
+| `rep_n` | 874 |
 | `thin_n` | 10 |
 | `trend_from` | 2012 |
 | `trend_to` | 2023 |
@@ -282,7 +282,7 @@ Source: `viz.frames.tw_entry_tests` on `viz.thesis_q2._frames(ctx)['twe']` (`lib
 | `ap_u9_1619` | 12 % |
 | `ap_u9_2023` | 31 % |
 | `ap_u9_p` | 0.08 |
-| `ap_tilt_1619` | 51 % |
+| `ap_tilt_1619` | 53 % |
 | `ap_tilt_2023` | 46 % |
 | `p_units_1215` | 0.87 |
 | `p_units_1619` | 0.35 |
@@ -297,7 +297,7 @@ Source: `viz.frames.tw_entry_tests` on `viz.thesis_q2._frames(ctx)['twe']` (`lib
 | `na_office` | United States |
 | `ap_office` | China |
 | `na_office_share` | 96 % |
-| `ap_office_share` | 50 % |
+| `ap_office_share` | 48 % |
 | `lag_classes_n` | 5 |
 | `lag_classes_all` | 7 |
 | `ap_delay_range` | 2-4 |
@@ -372,7 +372,7 @@ Source: `viz.frames.tw_entry_tests` on `viz.thesis_q2._frames(ctx)['twe']` (`lib
 | `r_eu_tilt` | 48 % |
 | `r_ap_tilt` | 48 % |
 | `r_na_tilt_wo` | 60 % |
-| `r_p_tilt_wo` | 0.027 |
+| `r_p_tilt_wo` | 0.029 |
 | `r_na_tp_wo` | 29 % |
 | `r_eu_tp` | 17 % |
 | `r_ap_tp` | 21 % |

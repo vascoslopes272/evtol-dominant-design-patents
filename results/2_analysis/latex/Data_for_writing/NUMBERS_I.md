@@ -1,6 +1,6 @@
 # NUMBERS_I — Analysis I (evidence base)
 
-Generated 2026-11-26 by notebook 21_evidence_base (`viz/latex_text.py:write_numbers_I`) from the current inputs (external inputs: `script`), 621 designs, snapshot 2026-06-08. Every value is computed when this file is written; the source column names the CSV or the code that holds it.
+Generated 2026-12-02 by notebook 21_evidence_base (`viz/latex_text.py:write_numbers_I`) from the current inputs (external inputs: `script`), 619 designs, snapshot 2026-06-08. Every value is computed when this file is written; the source column names the CSV or the code that holds it.
 
 ## 1. Growth
 
@@ -19,18 +19,18 @@ Generated 2026-11-26 by notebook 21_evidence_base (`viz/latex_text.py:write_numb
 
 | number | value | source |
 |---|---|---|
-| against aeronautics (CPC B64) | 1.34 (1.23 to 1.47) | csv/numbers_I_growth.csv; q1.numbers()['gr_fam_b64'], ['gr_fam_b64_ci'] |
+| against aeronautics (CPC B64) | 1.34 (1.23 to 1.46) | csv/numbers_I_growth.csv; q1.numbers()['gr_fam_b64'], ['gr_fam_b64_ci'] |
 | against transport and operations | 1.82 (1.63 to 1.98) | csv/numbers_I_growth.csv; q1.numbers()['gr_fam_secb'] |
-| against all patents | 3.05 (2.74 to 3.38) | csv/numbers_I_growth.csv; q1.numbers()['gr_fam_all'] |
-| against aeronautics with the fit ended at 2019 (sensitivity) | 1.28 (1.10 to 1.42) | q1.numbers()['gr_fam_b64_19'], ['gr_fam_b64_19_ci'] |
+| against all patents | 3.04 (2.74 to 3.38) | csv/numbers_I_growth.csv; q1.numbers()['gr_fam_all'] |
+| against aeronautics with the fit ended at 2019 (sensitivity) | 1.28 (1.10 to 1.41) | q1.numbers()['gr_fam_b64_19'], ['gr_fam_b64_19_ci'] |
 
 ### Turning point (two-segment log fit, residual bootstrap, 5 000 draws as set in lib/growth.py)
 
 | number | value | source |
 |---|---|---|
-| representative patents | 2016 (jump x3.45; chosen by 91 % of the resampled fits; 95 % range of the resampled year 2015 to 2018) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
-| unique aircraft | 2017 (jump x1.83; chosen by 23 % of the resampled fits; 95 % range of the resampled year 2010 to 2020) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
-| aircraft per 1 000 B64 | 2013 (jump x0.49; chosen by 18 % of the resampled fits; 95 % range of the resampled year 2009 to 2020) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
+| representative patents | 2016 (jump x3.43; chosen by 91 % of the resampled fits; 95 % range of the resampled year 2015 to 2018) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
+| unique aircraft | 2017 (jump x1.82; chosen by 22 % of the resampled fits; 95 % range of the resampled year 2010 to 2020) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
+| aircraft per 1 000 B64 | 2013 (jump x0.49; chosen by 19 % of the resampled fits; 95 % range of the resampled year 2009 to 2020) | csv/numbers_I_turning_points.csv; lib/growth.py:turning_point |
 
 ## 2. Active protection (every priority year; actively protected = any patent that shows the design is in force at the snapshot)
 
@@ -67,15 +67,15 @@ Share not actively protected per architecture (the nine plotted):
 | DS (Deflected Slipstream) | 4 designs, 25 % not actively protected | csv/numbers_I_active_protection_by_architecture.csv |
 | RC (Rotorcraft) | 9 designs, 44 % not actively protected | csv/numbers_I_active_protection_by_architecture.csv |
 | SRW (Stopped/Slowed Rotor Wing) | 8 designs, 38 % not actively protected | csv/numbers_I_active_protection_by_architecture.csv |
-| no architecture read | 2 designs (read for legal status, see the all-designs table below) | viz/frames.py:force_frame drops a design without an architecture |
-| designs not plotted, total | 23 of 621 (598 plotted) |  |
+| no architecture read | 0 designs (read for legal status, see the all-designs table below) | viz/frames.py:force_frame drops a design without an architecture |
+| designs not plotted, total | 21 of 619 (598 plotted) |  |
 
 ### The share if every design is read
 
 | number | value | source |
 |---|---|---|
-| designs with a legal status read | 621 | frames.aircraft_patents |
-| not actively protected | 190 of 621 = 30.6 % | frames.aircraft_patents |
+| designs with a legal status read | 619 | frames.aircraft_patents |
+| not actively protected | 188 of 619 = 30.4 % | frames.aircraft_patents |
 | (for comparison) the 619 designs with an architecture | 188 of 619 = 30.4 % | q1.numbers()['fa_share'], ['fa_n'] |
 
 Share not actively protected per priority-year cohort (the age effect):
@@ -145,13 +145,13 @@ Designs not actively protected, per priority year (no linked patent in force):
 | patent query hits (PatSeer, snapshot 2026-06-08) | 1639 | ds.counts['patents_acquired'] |
 | disapproved at labelling (no usable image, pure UAV, out of the domain, other) | 531 | difference |
 | after the patent triage T1: patents approved at labelling | 1108 | ds.counts['patents_wizard_approved'] |
-| approved patents whose every aircraft is 'but similar' (UAV or not electric), set aside | 232 | ds.counts['patents_gated_out'] |
-| representative patents (patent families) | 876 | ds.counts['patents_approved'] |
-| aircraft observations (a patent can show several aircraft) | 957 | ds.counts['approved_variants'] |
-| all designs (unique aircraft), on primary patents | 621 | len(ctx.v); primary patents 540 |
-| after the image triage T2: whole-aircraft figures approved | 1530 | ds.counts['approved_figures']; on 575 patents |
+| approved patents whose every aircraft is 'but similar' (UAV or not electric), set aside | 234 | ds.counts['patents_gated_out'] |
+| representative patents (patent families) | 874 | ds.counts['patents_approved'] |
+| aircraft observations (a patent can show several aircraft) | 955 | ds.counts['approved_variants'] |
+| all designs (unique aircraft), on primary patents | 619 | len(ctx.v); primary patents 538 |
+| after the image triage T2: whole-aircraft figures approved | 1526 | ds.counts['approved_figures']; on 573 patents |
 
-*T1 and T2:* T1 is the patent triage at labelling (1 108 approved, then the domain gate to 876 representative patents) and T2 is the figure approval (1 530 whole-aircraft figures on 575 patents). The 621 designs sit between them (a design needs approved figures).
+*T1 and T2:* T1 is the patent triage at labelling (1 108 approved, then the domain gate to 874 representative patents) and T2 is the figure approval (1 526 whole-aircraft figures on 573 patents). The 619 designs sit between them (a design needs approved figures).
 
 ### The VFS eVTOL directory and the company map
 
@@ -171,25 +171,25 @@ Designs not actively protected, per priority year (no linked patent in force):
 
 ### The funnel family: six tests, Holm-corrected
 
-Pearson chi-square of each group against the rest of the 621 designs (`frames.representativeness`); the Holm correction runs once over the six raw p (`lib.multiple.holm`). Source: `viz/thesis_q4.py:funnel_family`; CSV: `numbers_I_funnel_family_holm.csv`.
+Pearson chi-square of each group against the rest of the 619 designs (`frames.representativeness`); the Holm correction runs once over the six raw p (`lib.multiple.holm`). Source: `viz/thesis_q4.py:funnel_family`; CSV: `numbers_I_funnel_family_holm.csv`.
 
 | key | groups | attribute | p raw | p Holm |
 |---|---|---|---|---|
-| `flown_cohort_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (553) | priority-year cohort | 0.0372 | 0.180 |
-| `flown_class_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (553) | architecture (five directory categories) | 0.1594 | 0.478 |
-| `flown_region_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (553) | applicant region | 0.3341 | 0.478 |
-| `fari_cohort_p_holm` | designs of the flown index assignees (42) vs the rest (579) | priority-year cohort | 0.2021 | 0.478 |
-| `fari_class_p_holm` | designs of the flown index assignees (42) vs the rest (579) | architecture (five directory categories) | 0.0360 | 0.180 |
-| `fari_region_p_holm` | designs of the flown index assignees (42) vs the rest (579) | applicant region | 0.0014 | 0.008 |
+| `flown_cohort_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (551) | priority-year cohort | 0.0367 | 0.180 |
+| `flown_class_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (551) | architecture (five directory categories) | 0.1594 | 0.478 |
+| `flown_region_p_holm` | flown designs (TRL 5 or more) (68) vs the rest (551) | applicant region | 0.3532 | 0.478 |
+| `fari_cohort_p_holm` | designs of the flown index assignees (42) vs the rest (577) | priority-year cohort | 0.2055 | 0.478 |
+| `fari_class_p_holm` | designs of the flown index assignees (42) vs the rest (577) | architecture (five directory categories) | 0.0360 | 0.180 |
+| `fari_region_p_holm` | designs of the flown index assignees (42) vs the rest (577) | applicant region | 0.0013 | 0.008 |
 
 ### I.3, propulsors of the flown designs (Mann-Whitney)
 
-Source: `viz/flown_propulsors.py`. Flown = TRL 5 or more (`viz/thesis_q4.py:representativeness`); the rest = the other designs of the 621. Propulsor count = `units` of the analysis set, designs with a count above zero, as in `frames.representativeness`. Mann-Whitney U, two-sided (`scipy.stats.mannwhitneyu`; U of the flown designs). Holm: one correction over the six funnel tests above plus this one (seven raw p); the six Holm p above do not change with the seventh test. CSV: `numbers_I_flown_propulsors_mw.csv`.
+Source: `viz/flown_propulsors.py`. Flown = TRL 5 or more (`viz/thesis_q4.py:representativeness`); the rest = the other designs of the 619. Propulsor count = `units` of the analysis set, designs with a count above zero, as in `frames.representativeness`. Mann-Whitney U, two-sided (`scipy.stats.mannwhitneyu`; U of the flown designs). Holm: one correction over the six funnel tests above plus this one (seven raw p); the six Holm p above do not change with the seventh test. CSV: `numbers_I_flown_propulsors_mw.csv`.
 
 | group                         |   designs |   with a propulsor count |   median propulsors |
 |:------------------------------|----------:|-------------------------:|--------------------:|
 | flown designs (TRL 5 or more) |        68 |                       68 |                   8 |
-| the other designs             |       553 |                      521 |                   5 |
+| the other designs             |       551 |                      521 |                   5 |
 
 - median difference: +3 propulsors (flown minus the rest)
 - U = 24814
@@ -200,7 +200,7 @@ Source: `viz/flown_propulsors.py`. Flown = TRL 5 or more (`viz/thesis_q4.py:repr
 
 ### Flown designs (TRL 5 or more)
 
-- **Definition in the code** (`viz/thesis_q4.py:representativeness`): flown = `trl >= 5`, where `trl` is `frames.trl_frame(ds)`: the NASA TRL of each design from `0_labelling/inputs/trl/aircraft_trl.csv`, overridden, design by design, by the TRL of the rule-based scripts (the author's own reading where he reviewed the design) when `analysis.external_inputs` is `script` (`viz/script_inputs.py`, `review/script_outputs/TRL.csv`). A design without a TRL is TRL 2. TRL 3-4 (ground and wind-tunnel tests) is not flown; 0 of the 621 designs sit at TRL 3 or 4 under the script inputs.
+- **Definition in the code** (`viz/thesis_q4.py:representativeness`): flown = `trl >= 5`, where `trl` is `frames.trl_frame(ds)`: the NASA TRL of each design from `0_labelling/inputs/trl/aircraft_trl.csv`, overridden, design by design, by the TRL of the rule-based scripts (the author's own reading where he reviewed the design) when `analysis.external_inputs` is `script` (`viz/script_inputs.py`, `review/script_outputs/TRL.csv`). A design without a TRL is TRL 2. TRL 3-4 (ground and wind-tunnel tests) is not flown; 0 of the 619 designs sit at TRL 3 or 4 under the script inputs.
 - **Size:** the flown group has 68 designs.
 
 ### Flown index-firm group
@@ -211,13 +211,13 @@ Architecture groups of the flown index-firm test (flown index-firm designs again
 
 | directory category | flown index-firm designs | % of the flown index-firm designs | the rest | % of the rest | gap pp |
 |---|---|---|---|---|---|
-| VT | 17 | 40.5 | 349 | 60.3 | -19.8 |
-| LC | 20 | 47.6 | 148 | 25.6 | 22.1 |
+| VT | 17 | 40.5 | 349 | 60.5 | -20.0 |
+| LC | 20 | 47.6 | 148 | 25.6 | 22.0 |
 | WM | 3 | 7.1 | 44 | 7.6 | -0.5 |
 | HB | 2 | 4.8 | 27 | 4.7 | 0.1 |
 | ER | 0 | 0.0 | 9 | 1.6 | -1.6 |
 
-chi-square on this 2 x 5 table: p 0.036. The two designs without an architecture group are in the rest of the other attributes but not in this table (the five rows add to 42 and 577, not 42 and 579).
+chi-square on this 2 x 5 table: p 0.036. The two designs without an architecture group are in the rest of the other attributes but not in this table (the five rows add to 42 and 577, not 42 and 577).
 
 Index firms and whether their first flight counts as flown:
 
@@ -242,9 +242,9 @@ Index firms and whether their first flight counts as flown:
 
 | series | turning point | 95 % range of the resampled year | share of the fits choosing it | jump factor |
 |---|---|---|---|---|
-| representative patents | 2016 | 2015 to 2018 | 91 % | x3.45 |
-| unique aircraft | 2017 | 2010 to 2020 | 23 % | x1.83 |
-| aircraft per 1 000 B64 | 2013 | 2009 to 2020 | 18 % | x0.49 |
+| representative patents | 2016 | 2015 to 2018 | 91 % | x3.43 |
+| unique aircraft | 2017 | 2010 to 2020 | 22 % | x1.82 |
+| aircraft per 1 000 B64 | 2013 | 2009 to 2020 | 19 % | x0.49 |
 
 (`unique aircraft` = the designs series; `representative patents` = the patent-families series.)
 
@@ -266,7 +266,7 @@ Index firms and whether their first flight counts as flown:
 - firms with a first flight on record (a year up to the index release): n = 12; with the first patent before the flight: n = 9; median lead among those 3 years (range 1 to 7); median over all 12: 3.0 years.
 - 90th-percentile publication lag: 3 years (the largest of the three regions, `frames.publication_lag`). Median lead minus that lag: 0 years (`q5.numbers()['ff_visible']`), on the same n = 9 firms. The lag is subtracted as one number, from the median, not firm by firm.
 
-- Publication lag, 90th percentile in years (`frames.publication_lag`, 540 representative primary patents, snapshot 2026-06-08). It takes ALL priority years (1999-2026), with no filter for years complete at the snapshot; `frames.filings_per_year` feeds the same all-years lag to `lag_quantile`. (b) is the same on priority years 2016-2021 only. Both give 3 years in every region, so the choice of years does not change the figure.
+- Publication lag, 90th percentile in years (`frames.publication_lag`, 538 representative primary patents, snapshot 2026-06-08). It takes ALL priority years (1999-2026), with no filter for years complete at the snapshot; `frames.filings_per_year` feeds the same all-years lag to `lag_quantile`. (b) is the same on priority years 2016-2021 only. Both give 3 years in every region, so the choice of years does not change the figure.
 
 | key | all priority years | 2016-2021 only |
 |---|---|---|
@@ -275,23 +275,23 @@ Index firms and whether their first flight counts as flown:
 | `pub_lag_ap_allyears` / `pub_lag_ap_1621` (Asia-Pacific) | 3.0 | 3.0 |
 | `pub_lag_all_allyears` / `pub_lag_all_1621` (overall, all regions) | 3.0 | 3.0 |
 
-- Share of the aircraft already published at the snapshot (`lib.growth.visible_share`, lags of the designs of priority years 2016-21 per region, as `frames.region_years`; overall = all 354 designs, other regions included, as the lag-corrected total below):
+- Share of the aircraft already published at the snapshot (`lib.growth.visible_share`, lags of the designs of priority years 2016-21 per region, as `frames.region_years`; overall = all 352 designs, other regions included, as the lag-corrected total below):
 
 | key | 2022 | 2023 |
 |---|---|---|
 | `visible_{2022,2023}_na` (North America, n ref = 155) | 98.2 % | 91.7 % |
 | `visible_{2022,2023}_eu` (Europe, n ref = 99) | 98.3 % | 87.3 % |
-| `visible_{2022,2023}_ap` (Asia-Pacific, n ref = 91) | 99.4 % | 89.0 % |
-| `visible_{2022,2023}_all` (overall, n ref = 354) | 98.2 % | 88.9 % |
+| `visible_{2022,2023}_ap` (Asia-Pacific, n ref = 89) | 99.4 % | 88.7 % |
+| `visible_{2022,2023}_all` (overall, n ref = 352) | 98.2 % | 88.9 % |
 
 ## 5. What each figure plots
 
 | figure | what is plotted |
 |---|---|
-| q1_filings_per_year | 621 designs over the priority years 2005 (pooled with the earlier ones) to 2026; 619 have an architecture, 2 do not (grey segment); 876 patent families; cohort 2024-26 faded |
+| q1_filings_per_year | 619 designs over the priority years 2005 (pooled with the earlier ones) to 2026; 619 have an architecture, 0 do not (grey segment); 874 patent families; cohort 2024-26 faded |
 | q1_growth_rates | eVTOL architecture patent families, aeronautics, transport and operations, all patents; 2005-2023 fitted, 2024-26 shown and never fitted |
 | q4_patent_vs_market_clock | 14 index firms with a first patent here; first flight 13 firms, entry into service 10 firms |
-| q1_in_force_status | 598 designs of the nine architectures, by office; 23 not plotted (see section 2) |
+| q1_in_force_status | 598 designs of the nine architectures, by office; 21 not plotted (see section 2) |
 | q4_class_mix | patent dataset: <= 2011 59, 2012-15 57, 2016-19 211, 2020-23 237, 2024-26 (partial) 55; directory: <= 2011 45, 2012-15 90, 2016-19 307, 2020-23 271, 2024-26 (partial) 69 |
 | q5_funding_vs_aircraft | 10 firms with a disclosed amount; Spearman rho +0.58, p 0.08 (not printed in the figure) |
 
@@ -304,7 +304,7 @@ Placeholders of `viz/thesis_text_q1.py`, `thesis_text_q4.py` and `thesis_text_q5
 | key | value | where used | sentence | source |
 |---|---|---|---|---|
 | `ac_2015` | 21 | results A (Growth of the field) | In 2015 the dataset gains {ac_2015} unique aircraft. | viz/thesis_q1.py:numbers() |
-| `ac_2018` | 68 | results A (Growth of the field) | In 2018 it gains {ac_2018}, and the count holds near that level to the last complete year. | viz/thesis_q1.py:numbers() |
+| `ac_2018` | 66 | results A (Growth of the field) | In 2018 it gains {ac_2018}, and the count holds near that level to the last complete year. | viz/thesis_q1.py:numbers() |
 | `ap_2526` | 18 | results B (Entry by region) | Lag explains only the two latest years, whose {ap_2526} aircraft are all Asia-Pacific's. | viz/thesis_q1.py:numbers() |
 | `ap_delay_cvt` | −1 | results B (Entry by region) | On Combined Vectored Thrust (CVT) no delay is detected, {ap_delay_cvt} years with an interval of {ap_delay_cvt_ci} that takes in zero, because North A… | viz/thesis_q1.py:numbers() |
 | `ap_delay_cvt_ci` | −3 to +1 | results B (Entry by region) | On Combined Vectored Thrust (CVT) no delay is detected, {ap_delay_cvt} years with an interval of {ap_delay_cvt_ci} that takes in zero, because North A… | viz/thesis_q1.py:numbers() |
@@ -326,11 +326,11 @@ Placeholders of `viz/thesis_text_q1.py`, `thesis_text_q4.py` and `thesis_text_q5
 | `fo_n_us` | 363 | results B (Entry by region) | At the US office the share is {fo_us}, over {fo_n_us} designs. | viz/thesis_q1.py:numbers() |
 | `fo_p` | < 0.001 | results B (Entry by region) | The two differ with p {fo_p}. | viz/thesis_q1.py:numbers() |
 | `fo_us` | 23 % | results B (Entry by region) | At the US office the share is {fo_us}, over {fo_n_us} designs. | viz/thesis_q1.py:numbers() |
-| `gr_fam_all` | 3.05 | appendix q1_growth_rates_table | Against all patenting they grow {gr_fam_all} times as fast, and the unique aircraft double every {dbl_ac} years. | viz/thesis_q1.py:numbers() |
+| `gr_fam_all` | 3.04 | appendix q1_growth_rates_table | Against all patenting they grow {gr_fam_all} times as fast, and the unique aircraft double every {dbl_ac} years. | viz/thesis_q1.py:numbers() |
 | `gr_fam_b64` | 1.34 | results A (Growth of the field) | Counted in families, eVTOL grows {gr_fam_b64} times as fast as aeronautics ({gr_fam_b64_ci}). | viz/thesis_q1.py:numbers() |
 | `gr_fam_b64_19` | 1.28 | results A (Growth of the field) | The lead rests partly on the latest years, and with the fit ended at 2019 the ratio falls to {gr_fam_b64_19}. | viz/thesis_q1.py:numbers() |
-| `gr_fam_b64_19_ci` | 1.10 to 1.42 | results A (Growth of the field) | Its interval, {gr_fam_b64_19_ci}, still leaves eVTOL the faster series. | viz/thesis_q1.py:numbers() |
-| `gr_fam_b64_ci` | 1.23 to 1.47 | results A (Growth of the field) | Counted in families, eVTOL grows {gr_fam_b64} times as fast as aeronautics ({gr_fam_b64_ci}). | viz/thesis_q1.py:numbers() |
+| `gr_fam_b64_19_ci` | 1.10 to 1.41 | results A (Growth of the field) | Its interval, {gr_fam_b64_19_ci}, still leaves eVTOL the faster series. | viz/thesis_q1.py:numbers() |
+| `gr_fam_b64_ci` | 1.23 to 1.46 | results A (Growth of the field) | Counted in families, eVTOL grows {gr_fam_b64} times as fast as aeronautics ({gr_fam_b64_ci}). | viz/thesis_q1.py:numbers() |
 | `na_2021` | 32 | results B (Entry by region) | North America's count falls from {na_2021} to {na_2023} aircraft over the same two years. | viz/thesis_q1.py:numbers() |
 | `na_2023` | 10 | results B (Entry by region) | North America's count falls from {na_2021} to {na_2023} aircraft over the same two years. | viz/thesis_q1.py:numbers() |
 | `na_share_2021` | 44 % | results B (Entry by region) | Its share falls from {na_share_2021} to {na_share_2023} over those two years (). | viz/thesis_q1.py:numbers() |
@@ -365,7 +365,7 @@ Placeholders of `viz/thesis_text_q1.py`, `thesis_text_q4.py` and `thesis_text_q5
 | `lc_ds_first` | 22 % | results B (Is the mix representative) | Lift + Cruise rises in both, from {lc_ds_first} to {lc_ds_last} of the dataset's aircraft. | viz/thesis_q4.py:numbers() |
 | `lc_ds_last` | 33 % | results B (Is the mix representative) | Lift + Cruise rises in both, from {lc_ds_first} to {lc_ds_last} of the dataset's aircraft. | viz/thesis_q4.py:numbers() |
 | `mix_p` | < 0.001 | appendix q4_dataset_vs_directory_classes | All years together the two mixes differ (chi-square p {mix_p}), and Wingless carries the gap with an adjusted residual of {resid_low}. | viz/thesis_q4.py:numbers() |
-| `nc_gen` | 524 | appendix q4_name_coverage | {nc_named} aircraft carry a real product name and {nc_gen} a generated identifier; none of the generated ones could be matched to a public aircraft. | viz/thesis_q4.py:numbers() |
+| `nc_gen` | 522 | appendix q4_name_coverage | {nc_named} aircraft carry a real product name and {nc_gen} a generated identifier; none of the generated ones could be matched to a public aircraft. | viz/thesis_q4.py:numbers() |
 | `nc_named` | 97 | results A (Is the coding right) | Only a named aircraft can be checked at all, {nc_named} of {unique}, so these shares speak for the company-backed part of the dataset. | viz/thesis_q4.py:numbers() |
 | `pw_ci` | 0.83–0.94 | results A (Is the coding right) | That share, {pw_share}, has an interval of {pw_ci}. | viz/thesis_q4.py:numbers() |
 | `pw_img_pub` | 87 | results A (Is the coding right) | The drawing label gives the built aircraft's architecture class for {pw_img_pub} of the {pw_n} matched aircraft (). | viz/thesis_q4.py:numbers() |
@@ -376,7 +376,7 @@ Placeholders of `viz/thesis_text_q1.py`, `thesis_text_q4.py` and `thesis_text_q5
 | `resid_low` | −10.7 | results B (Is the mix representative) | All years together Wingless carries the gap between the two mixes (adjusted residual {resid_low}, ). | viz/thesis_q4.py:numbers() |
 | `trl_n` | 68 | answer | The aircraft public sources cover, the {trl_n} that got built and the {ari_n} of the index firms, are company-backed and carry more propulsor units, s… | viz/thesis_q4.py:numbers() |
 | `trl_share` | 11 % | appendix q4_trl_by_class | Only {trl_share} of the aircraft, {trl_n}, got past the paper stage of NASA TRL, and they come from the classes patented most, Lift + Cruise and Tilt … | viz/thesis_q4.py:numbers() |
-| `unique` | 621 | results A (Is the coding right) | Only a named aircraft can be checked at all, {nc_named} of {unique}, so these shares speak for the company-backed part of the dataset. | viz/thesis_q4.py:numbers() |
+| `unique` | 619 | results A (Is the coding right) | Only a named aircraft can be checked at all, {nc_named} of {unique}, so these shares speak for the company-backed part of the dataset. | viz/thesis_q4.py:numbers() |
 | `wm_domain` | 30 % | results B (Is the mix representative) | Restricting the directory to electric crewed pages leaves Wingless at {wm_domain}, so the domain gate does not explain the gap. | viz/thesis_q4.py:numbers() |
 
 ### Q5 funding and investment
@@ -401,7 +401,7 @@ Placeholders of `viz/thesis_text_q1.py`, `thesis_text_q4.py` and `thesis_text_q5
 | `rho_lead` | +0.40 | results B (Funding vs filing and output) | The lead from first patent to first flight does not shorten with money either, ρ {rho_lead} with p {p_lead} on the firms whose first flight has happen… | viz/thesis_q5.py:numbers() |
 | `top1` | Joby Aviation | results C (Concentration of funding) | The money is concentrated in {top1} and {top2}, where the patents are not. | viz/thesis_q5.py:numbers() |
 | `top2` | Beta Technologies | results C (Concentration of funding) | The money is concentrated in {top1} and {top2}, where the patents are not. | viz/thesis_q5.py:numbers() |
-| `top2_airshare` | 1.4 % | results C (Concentration of funding) | These two firms hold {top2_fundshare} of the funding the index firms disclose and {top2_airshare} of the aircraft of this labelled dataset. | viz/thesis_q5.py:numbers() |
+| `top2_airshare` | 1.5 % | results C (Concentration of funding) | These two firms hold {top2_fundshare} of the funding the index firms disclose and {top2_airshare} of the aircraft of this labelled dataset. | viz/thesis_q5.py:numbers() |
 | `top2_fundshare` | 56 % | results C (Concentration of funding) | These two firms hold {top2_fundshare} of the funding the index firms disclose and {top2_airshare} of the aircraft of this labelled dataset. | viz/thesis_q5.py:numbers() |
 
 ## I.1 growth models
@@ -410,9 +410,9 @@ Figure `q1_growth_rates` (and `q1_growth_rates_baselines`). ln count on priority
 
 | series | years | model | parameters k | SSE (log scale) | AIC | BIC | AICc | ΔAIC | ΔBIC | wins clearly |
 |---|---|---|---|---|---|---|---|---|---|---|
-| eVTOL architecture patents | 2005–2022 | (a) two lines, free level step | 6 | 0.8209 | -43.58 | -38.24 | -35.94 | 0.0 | 0.0 | True |
-| eVTOL architecture patents | 2005–2022 | (b) two lines meeting at the break (slope change only) | 5 | 1.964 | -29.88 | -25.43 | -24.88 | 13.7 | 12.81 | False |
-| eVTOL architecture patents | 2005–2022 | (c) logistic S-curve | 4 | 2.4389 | -27.98 | -24.42 | -24.9 | 15.6 | 13.82 | False |
+| eVTOL architecture patents | 2005–2022 | (a) two lines, free level step | 6 | 0.8115 | -43.79 | -38.44 | -36.15 | 0.0 | 0.0 | True |
+| eVTOL architecture patents | 2005–2022 | (b) two lines meeting at the break (slope change only) | 5 | 1.9416 | -30.08 | -25.63 | -25.08 | 13.7 | 12.81 | False |
+| eVTOL architecture patents | 2005–2022 | (c) logistic S-curve | 4 | 2.4154 | -28.15 | -24.59 | -25.08 | 15.63 | 13.85 | False |
 | aeronautics (CPC B64) | 2005–2022 | (a) two lines, free level step | 6 | 0.1838 | -70.52 | -65.17 | -62.88 | 0.0 | 0.0 | True |
 | aeronautics (CPC B64) | 2005–2022 | (b) two lines meeting at the break (slope change only) | 5 | 0.6144 | -50.79 | -46.34 | -45.79 | 19.72 | 18.83 | False |
 | aeronautics (CPC B64) | 2005–2022 | (c) logistic S-curve | 4 | 0.8881 | -46.16 | -42.6 | -43.09 | 24.35 | 22.57 | False |
@@ -422,9 +422,9 @@ Figure `q1_growth_rates` (and `q1_growth_rates_baselines`). ln count on priority
 | all patents | 2005–2022 | (a) two lines, free level step | 6 | 0.0545 | -92.39 | -87.04 | -84.75 | 0.0 | 0.0 | False |
 | all patents | 2005–2022 | (b) two lines meeting at the break (slope change only) | 5 | 0.0772 | -88.13 | -83.67 | -83.13 | 4.26 | 3.37 | False |
 | all patents | 2005–2022 | (c) logistic S-curve | 4 | 0.1059 | -84.44 | -80.88 | -81.36 | 7.95 | 6.16 | False |
-| eVTOL architecture patents | 2005–2023 | (a) two lines, free level step | 6 | 0.9034 | -45.88 | -40.21 | -38.88 | 0.0 | 0.0 | True |
-| eVTOL architecture patents | 2005–2023 | (b) two lines meeting at the break (slope change only) | 5 | 2.2686 | -30.38 | -25.66 | -25.76 | 15.5 | 14.55 | False |
-| eVTOL architecture patents | 2005–2023 | (c) logistic S-curve | 4 | 2.7914 | -28.44 | -24.66 | -25.58 | 17.43 | 15.55 | False |
+| eVTOL architecture patents | 2005–2023 | (a) two lines, free level step | 6 | 0.8939 | -46.07 | -40.41 | -39.07 | 0.0 | 0.0 | True |
+| eVTOL architecture patents | 2005–2023 | (b) two lines meeting at the break (slope change only) | 5 | 2.2495 | -30.54 | -25.82 | -25.93 | 15.53 | 14.59 | False |
+| eVTOL architecture patents | 2005–2023 | (c) logistic S-curve | 4 | 2.7667 | -28.61 | -24.83 | -25.75 | 17.47 | 15.58 | False |
 | aeronautics (CPC B64) | 2005–2023 | (a) two lines, free level step | 6 | 0.1841 | -76.1 | -70.43 | -69.1 | 0.0 | 0.0 | True |
 | aeronautics (CPC B64) | 2005–2023 | (b) two lines meeting at the break (slope change only) | 5 | 0.618 | -55.09 | -50.37 | -50.47 | 21.01 | 20.06 | False |
 | aeronautics (CPC B64) | 2005–2023 | (c) logistic S-curve | 4 | 0.9642 | -48.64 | -44.86 | -45.78 | 27.46 | 25.57 | False |
@@ -439,11 +439,11 @@ Breaks, slopes (per year, log scale) and the level step of model (a), with 95 % 
 
 | series | years | model | break year | break low | break high | share of draws at the break | pre slope | pre slope low | pre slope high | pre doubling (years) | post slope | post slope low | post slope high | level step (factor) | step low | step high |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| eVTOL architecture patents | 2005–2022 | (a) two lines, free level step | 2016.0 | 2016.0 | 2017.0 | 0.97 | 0.136 | 0.092 | 0.183 | 5.1 | 0.061 | -0.025 | 0.139 | 3.3 | 2.12 | 4.89 |
+| eVTOL architecture patents | 2005–2022 | (a) two lines, free level step | 2016.0 | 2016.0 | 2017.0 | 0.97 | 0.136 | 0.092 | 0.182 | 5.1 | 0.062 | -0.024 | 0.14 | 3.29 | 2.12 | 4.84 |
 | aeronautics (CPC B64) | 2005–2022 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 1.0 | 0.13 | 0.111 | 0.148 | 5.3 | 0.013 | -0.026 | 0.054 | 2.1 | 1.77 | 2.57 |
 | transport and operations (CPC section B) | 2005–2022 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 1.0 | 0.069 | 0.049 | 0.088 | 10.1 | 0.025 | -0.012 | 0.066 | 2.05 | 1.67 | 2.48 |
 | all patents | 2005–2022 | (a) two lines, free level step | 2016.0 | 2015.0 | 2019.0 | 0.852 | 0.062 | 0.051 | 0.074 | 11.1 | 0.027 | 0.001 | 0.053 | 1.2 | 1.06 | 1.33 |
-| eVTOL architecture patents | 2005–2023 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 0.979 | 0.136 | 0.097 | 0.182 | 5.1 | 0.03 | -0.037 | 0.091 | 3.52 | 2.39 | 5.26 |
+| eVTOL architecture patents | 2005–2023 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 0.979 | 0.136 | 0.097 | 0.182 | 5.1 | 0.03 | -0.035 | 0.091 | 3.5 | 2.37 | 5.2 |
 | aeronautics (CPC B64) | 2005–2023 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 1.0 | 0.13 | 0.112 | 0.148 | 5.3 | 0.011 | -0.016 | 0.036 | 2.11 | 1.76 | 2.5 |
 | transport and operations (CPC section B) | 2005–2023 | (a) two lines, free level step | 2016.0 | 2016.0 | 2016.0 | 0.999 | 0.069 | 0.048 | 0.089 | 10.1 | 0.02 | -0.013 | 0.051 | 2.07 | 1.73 | 2.49 |
 | all patents | 2005–2023 | (a) two lines, free level step | 2016.0 | 2015.0 | 2020.0 | 0.872 | 0.062 | 0.051 | 0.074 | 11.1 | 0.027 | 0.007 | 0.049 | 1.21 | 0.98 | 1.32 |
@@ -454,14 +454,14 @@ Figure `q1_growth_rates`. Turning point = break year of the two-segment fit of l
 
 | series | turning point (year) | share of resampled fits choosing it | 95 % range of resampled turning points |
 |---|---|---|---|
-| eVTOL architecture patent families | 2016 | 91.4% | 2015 to 2018 |
+| eVTOL architecture patent families | 2016 | 91.3% | 2015 to 2018 |
 | aeronautics (CPC B64) | 2016 | 99.8% | 2016 to 2016 |
 
 | series | years fitted | n years | b | b, 95 % low | b, 95 % high | doubling time (years) | doubling, low end (from b high) | doubling, high end (from b low) |
 |---|---|---|---|---|---|---|---|---|
-| eVTOL architecture patent families | 2005–2023 | 19 | 0.197 | 0.16 | 0.233 | 3.5 | 3.0 | 4.3 |
+| eVTOL architecture patent families | 2005–2023 | 19 | 0.196 | 0.16 | 0.233 | 3.5 | 3.0 | 4.3 |
 | eVTOL architecture patent families | 2005–2015 | 11 | 0.136 | 0.075 | 0.197 | 5.1 | 3.5 | 9.2 |
-| eVTOL architecture patent families | 2016–2023 | 8 | 0.03 | -0.036 | 0.096 | 23.3 | 7.3 | no doubling |
+| eVTOL architecture patent families | 2016–2023 | 8 | 0.03 | -0.034 | 0.095 | 22.8 | 7.3 | no doubling |
 | aeronautics (CPC B64) | 2005–2023 | 19 | 0.146 | 0.124 | 0.169 | 4.7 | 4.1 | 5.6 |
 | aeronautics (CPC B64) | 2005–2015 | 11 | 0.13 | 0.102 | 0.157 | 5.3 | 4.4 | 6.8 |
 | aeronautics (CPC B64) | 2016–2023 | 8 | 0.011 | -0.02 | 0.042 | 63.8 | 16.4 | no doubling |
@@ -556,9 +556,9 @@ The 598 designs of `q1_in_force_status` (the nine architectures of ten designs o
 | step | count |
 |---|---|
 | patent query hits (PatSeer, snapshot 2026-06-08) | 1 639 |
-| T1: patents approved at labelling (patent triage) | 1 108 (876 after the domain gate) |
-| T2: whole-aircraft figures approved (image triage), and the patents they sit on | 1 530 figures on 575 patents |
-| designs characterised | 621 (on 540 primary patents) |
+| T1: patents approved at labelling (patent triage) | 1 108 (874 after the domain gate) |
+| T2: whole-aircraft figures approved (image triage), and the patents they sit on | 1 526 figures on 573 patents |
+| designs characterised | 619 (on 538 primary patents) |
 | directory pages (VFS eVTOL directory) | 1 229 |
 | kept by the corrected domain rules | 871 |
 | pages matched to a design (and the designs they give) | 97 pages, 99 designs |
@@ -571,17 +571,17 @@ The 598 designs of `q1_in_force_status` (the nine architectures of ten designs o
 
 Source: `viz/followup_part1.py` (`frames.with_publication`, `lib.growth.visible_share`).
 
-Method: the correction of V.3 (`frames.region_years`, behind na_share_2023_corr) applied to the total instead of per region. Reference = the 354 designs of priority years 2016-21, whole years from priority to publication (0 y: 42, 1 y: 143, 2 y: 108, 3 y: 50, 4 y: 11). Snapshot 2026-06-08. Part visible for priority year y, with k = 2026 - y and f = day of year / 365: P(lag <= k - 1) + f * P(lag = k). Designs expected = designs counted / part visible. The check column sums the same correction run region by region on each region's own lags. CSV: `q1_filings_per_year_lag_corrected.csv`.
+Method: the correction of V.3 (`frames.region_years`, behind na_share_2023_corr) applied to the total instead of per region. Reference = the 352 designs of priority years 2016-21, whole years from priority to publication (0 y: 42, 1 y: 141, 2 y: 108, 3 y: 50, 4 y: 11). Snapshot 2026-06-08. Part visible for priority year y, with k = 2026 - y and f = day of year / 365: P(lag <= k - 1) + f * P(lag = k). Designs expected = designs counted / part visible. The check column sums the same correction run region by region on each region's own lags. CSV: `q1_filings_per_year_lag_corrected.csv`.
 
 |   priority year |   designs counted (raw) |   visible at the snapshot (%) |   estimated not yet published |   designs expected after correction |   check: sum of per-region corrections |
 |----------------:|------------------------:|------------------------------:|------------------------------:|------------------------------------:|---------------------------------------:|
 |            2016 |                      34 |                         100   |                           0   |                                34   |                                   34   |
 |            2017 |                      52 |                         100   |                           0   |                                52   |                                   52   |
-|            2018 |                      68 |                         100   |                           0   |                                68   |                                   68   |
+|            2018 |                      66 |                         100   |                           0   |                                66   |                                   66   |
 |            2019 |                      59 |                         100   |                           0   |                                59   |                                   59   |
 |            2020 |                      69 |                         100   |                           0   |                                69   |                                   69   |
 |            2021 |                      72 |                         100   |                           0   |                                72   |                                   72   |
 |            2022 |                      48 |                          98.2 |                           0.9 |                                48.9 |                                   48.7 |
-|            2023 |                      48 |                          88.9 |                           6   |                                54   |                                   55.6 |
+|            2023 |                      48 |                          88.9 |                           6   |                                54   |                                   55.7 |
 
 Reading: the decrease from 72 (2021) to 48 (2022) and 48 (2023), 33 % raw to 2022, survives the correction: 72.0 to 48.9 (2022) and 54.0 (2023), a decrease of 32 % and 25 %; the correction adds 0.9 designs to 2022 and 6.0 to 2023, against the 24 and 24 needed to close the gap.

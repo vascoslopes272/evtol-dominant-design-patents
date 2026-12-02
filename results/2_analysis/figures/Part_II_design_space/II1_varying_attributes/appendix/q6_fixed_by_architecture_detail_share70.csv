@@ -59,18 +59,6 @@ propulsor enclosure (any ducted),Stopped/Slowed Rotor Wing,7,None ducted,71 %
 propulsor enclosure (any ducted),Deflected Slipstream,4,Any ducted,75 %
 propulsor enclosure (any ducted),Hoverbike,0,,
 propulsor enclosure (any ducted),Personal Flying Vehicle,0,,
-fuselage shape,Lift + Cruise,160,Oval,66 %
-fuselage shape,Tilt Propulsor,152,Oval,59 %
-fuselage shape,Combined Vectored Thrust,106,Oval,68 %
-fuselage shape,Tilt Wing,54,Oval,72 %
-fuselage shape,Multicopter,47,Oval,49 %
-fuselage shape,Tilt Frame,25,Oval,84 %
-fuselage shape,Pitch-to-Cruise,25,Oval,68 %
-fuselage shape,Rotorcraft,9,Oval,100 %
-fuselage shape,Stopped/Slowed Rotor Wing,8,Oval,50 %
-fuselage shape,Deflected Slipstream,4,Oval,75 %
-fuselage shape,Hoverbike,3,Blended,67 %
-fuselage shape,Personal Flying Vehicle,3,Oval,33 %
 number of wings (winged designs),Lift + Cruise,154,1,65 %
 number of wings (winged designs),Tilt Propulsor,146,1,66 %
 number of wings (winged designs),Combined Vectored Thrust,103,1,70 %
@@ -83,6 +71,18 @@ number of wings (winged designs),Stopped/Slowed Rotor Wing,6,1,67 %
 number of wings (winged designs),Deflected Slipstream,4,1,75 %
 number of wings (winged designs),Hoverbike,17,1,94 %
 number of wings (winged designs),Personal Flying Vehicle,9,1,89 %
+fuselage shape,Lift + Cruise,160,Oval,66 %
+fuselage shape,Tilt Propulsor,152,Oval,59 %
+fuselage shape,Combined Vectored Thrust,106,Oval,68 %
+fuselage shape,Tilt Wing,54,Oval,72 %
+fuselage shape,Multicopter,47,Oval,49 %
+fuselage shape,Tilt Frame,25,Oval,84 %
+fuselage shape,Pitch-to-Cruise,25,Oval,68 %
+fuselage shape,Rotorcraft,9,Oval,100 %
+fuselage shape,Stopped/Slowed Rotor Wing,8,Oval,50 %
+fuselage shape,Deflected Slipstream,4,Oval,75 %
+fuselage shape,Hoverbike,3,Blended,67 %
+fuselage shape,Personal Flying Vehicle,3,Oval,33 %
 landing-gear type,Lift + Cruise,160,Unknown,72 %
 landing-gear type,Tilt Propulsor,152,Unknown,67 %
 landing-gear type,Combined Vectored Thrust,106,Unknown,77 %

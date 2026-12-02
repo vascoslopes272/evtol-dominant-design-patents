@@ -1,6 +1,6 @@
 # NUMBERS_II — Analysis II (design space)
 
-Written by notebook 22_design_space (`viz/thesis_latex_part2.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 621 designs (619 with an architecture). CSVs are in `Data_for_writing/csv/`. Levels are A (architecture), A·W·T (architecture, wings, tilt), A·U (architecture, propulsor units); the propulsor bands are 1–3, 4, 5–6, 7–8 and 9+. The one design recorded with 0 propulsors (GB202302720D0_ad1, its count never entered under an M2 override) is left out of U.
+Written by notebook 22_design_space (`viz/thesis_latex_part2.py`); every value is recomputed when the notebook runs. Dataset: the public eVTOL_dataset, 619 designs, each with an architecture. CSVs are in `Data_for_writing/csv/`. Levels are A (architecture), A·W·T (architecture, wings, tilt), A·U (architecture, propulsor units); the propulsor bands are 1–3, 4, 5–6, 7–8 and 9+. The one design recorded with 0 propulsors (GB202302720D0_ad1, its count never entered under an M2 override) is left out of U.
 
 ## Configurations that hold half of each cohort's designs, at A·U (`q6_half_of_cohort`, which leaves the text)
 
@@ -10,7 +10,7 @@ Source: `q6_half_of_cohort.csv`. The figure ranks the configurations by size wit
 |:---------------------|----------:|-------------------------------------------------------:|-------------------------------------------------------------------:|--------------------------------------:|
 | ≤2011                |        59 |                                                     57 |                                                                  5 |                                     8 |
 | 2012–15              |        57 |                                                     56 |                                                                  5 |                                     7 |
-| 2016–19              |       213 |                                                    200 |                                                                  9 |                                     9 |
+| 2016–19              |       211 |                                                    200 |                                                                  9 |                                     9 |
 | 2020–23              |       237 |                                                    224 |                                                                  7 |                                     7 |
 | 2024–26 (incomplete) |        55 |                                                     53 |                                                                  6 |                                    10 |
 
@@ -18,20 +18,20 @@ Source: `q6_half_of_cohort.csv`. The figure ranks the configurations by size wit
 
 Source: `q6_selected_fields.csv` (notebook 22_design_space, group II1).
 
-Three dimensions are read from the frames: booms present (`boomsPresent`, all 621 designs), propulsor enclosure (any ducted: `any_ducted` of `frames.propulsion_states`, on the 589 designs with a propulsor-unit answer, so the 0-propulsor design and HB / PFV are left out as in the two propulsor rows) and fuselage shape (`fusShape`, codebook base names; the table prints the four most common options and groups the rest as Other). They enter `q6_fixed_by_architecture` in the table's order, before number of wings.
+Three dimensions are read from the frames: booms present (`boomsPresent`, all 619 designs), propulsor enclosure (any ducted: `any_ducted` of `frames.propulsion_states`, on the 589 designs with a propulsor-unit answer, so the 0-propulsor design and HB / PFV are left out as in the two propulsor rows) and fuselage shape (`fusShape`, codebook base names; the table prints the four most common options and groups the rest as Other). They enter `q6_fixed_by_architecture` in the table's order, before number of wings.
 
 | dimension                                  |   designs answering |   options | top share   | most common options                                                          |
 |:-------------------------------------------|--------------------:|----------:|:------------|:-----------------------------------------------------------------------------|
 | propulsor units per design (band)          |                 589 |         5 | 23 %        | 1–3: 135 · 4: 124 · 5–6: 116 · 9+: 113 · 7–8: 101                            |
-| tail type                                  |                 594 |        13 | 29 %        | Tailless: 174 · Conventional: 72 · V-tail: 69 · Single fin: 59               |
+| tail type                                  |                 593 |        13 | 29 %        | Tailless: 174 · Conventional: 72 · V-tail: 69 · Single fin: 59               |
 | places carrying propulsor units per design |                 589 |         4 | 48 %        | 2: 284 · 1: 244 · 3: 58 · 4 or more: 3                                       |
-| booms present                              |                 621 |         2 | 54 %        | No booms: 333 · Booms: 288                                                   |
+| booms present                              |                 619 |         2 | 54 %        | No booms: 332 · Booms: 287                                                   |
 | propulsor enclosure (any ducted)           |                 589 |         2 | 63 %        | None ducted: 374 · Any ducted: 215                                           |
-| fuselage shape                             |                 597 |         5 | 64 %        | Oval: 385 · Circular: 114 · Rectangular: 52 · Blended: 36                    |
-| number of wings (winged designs)           |                 542 |         3 | 65 %        | 1: 354 · 2: 172 · 3: 16                                                      |
-| landing-gear type                          |                 596 |         3 | 68 %        | Unknown: 405 · Wheeled: 101 · Skids: 90                                      |
-| fuselage motion hover to cruise            |                 596 |         4 | 85 %        | Fixed: 504 · Whole-body pitch: 62 · Tail-sitter: 17 · Variable incidence: 13 |
-| wing configuration                         |                 537 |         6 | 87 %        | Standard: 468 · Other: 48 · Blended wing body: 15 · Lifting body: 4          |
+| number of wings (winged designs)           |                 540 |         3 | 65 %        | 1: 352 · 2: 172 · 3: 16                                                      |
+| fuselage shape                             |                 596 |         5 | 65 %        | Oval: 385 · Circular: 114 · Rectangular: 52 · Blended: 35                    |
+| landing-gear type                          |                 595 |         3 | 68 %        | Unknown: 404 · Wheeled: 101 · Skids: 90                                      |
+| fuselage motion hover to cruise            |                 595 |         4 | 85 %        | Fixed: 503 · Whole-body pitch: 62 · Tail-sitter: 17 · Variable incidence: 13 |
+| wing configuration                         |                 536 |         6 | 87 %        | Standard: 467 · Other: 48 · Blended wing body: 15 · Lifting body: 4          |
 
 ## Which dimensions the architecture fixes (`q6_fixed_by_architecture`)
 
@@ -46,8 +46,8 @@ For each dimension of the table above, on the designs that answer it and have an
 | places carrying propulsor units per design |                 589 |         0.26 | < 0.001 | < 0.001    | 1 of 7 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle              |
 | booms present                              |                 619 |         0.29 | < 0.001 | < 0.001    | 2 of 9 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream                                                  |
 | propulsor enclosure (any ducted)           |                 589 |         0.18 | 0.001   | 0.004      | 1 of 7 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle              |
+| number of wings (winged designs)           |                 540 |         0.17 | 0.004   | 0.009      | 1 of 7 read                     | Multicopter, Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Personal Flying Vehicle            |
 | fuselage shape                             |                 596 |         0.19 | < 0.001 | < 0.001    | 1 of 7 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle              |
-| number of wings (winged designs)           |                 540 |         0.17 | 0.003   | 0.009      | 1 of 7 read                     | Multicopter, Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Personal Flying Vehicle            |
 | landing-gear type                          |                 595 |         0.24 | < 0.001 | < 0.001    | 0 of 7 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle              |
 | fuselage motion hover to cruise            |                 595 |         0.72 | < 0.001 | < 0.001    | 5 of 7 read                     | Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle              |
 | wing configuration                         |                 536 |         0.32 | 0.003   | 0.009      | 5 of 6 read                     | Multicopter, Rotorcraft, Stopped/Slowed Rotor Wing, Deflected Slipstream, Hoverbike, Personal Flying Vehicle |
@@ -64,7 +64,7 @@ Source: `q7_levels_of_description.csv` (notebook 22_design_space, group II2). Th
 
 ## Table: Hill numbers of each level
 
-Source: `q7_hill_numbers_by_level.csv`; all years, 621 designs less those the level cannot name.
+Source: `q7_hill_numbers_by_level.csv`; all years, 619 designs less those the level cannot name.
 
 | level   |   designs |   ⁰D (configurations) |   ¹D |   ²D |
 |:--------|----------:|----------------------:|-----:|-----:|

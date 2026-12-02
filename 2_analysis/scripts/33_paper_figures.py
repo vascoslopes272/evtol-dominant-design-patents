@@ -51,9 +51,9 @@ EDGE_GREY = "#6E6E6E"
 GRID = "#EBEBEB"
 REF = "#555555"
 MAIN_W = "w15"
-LEVELS = {"5a": ("A0", "fig5a_balance_architecture.pdf"), "5b": ("A1t", "fig5b_balance_architecture_wings_tilt.pdf"),
+LEVELS = {"5a": ("A0", "fig5a_balance_architecture.pdf"), "5b": ("A1t", "fig5b_balance_architecture_wings_number_tilt.pdf"),
           "5c": ("A0c", "fig5c_balance_architecture_propulsor_number.pdf")}
-LEVEL_NAME = {"A0": "architecture", "A1t": "architecture, wings and tilt", "A0c": "architecture, propulsor number"}      # panel titles in the three-panel figure
+LEVEL_NAME = {"A0": "architecture", "A1t": "architecture, wings number and tilt", "A0c": "architecture, propulsor number"}      # panel titles in the three-panel figure
 
 LOG = []          # what did not fit, for the README
 LABEL4 = {"HB": "Hoverbike"}          # Fig 4: HB (hoverbike / personal flying device) is not defined in the paper, so the label spells it out

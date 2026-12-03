@@ -1159,15 +1159,15 @@ The technology readiness level (TRL) of each aircraft with everything behind it.
 | `company_status_evidence` | Hyundai Pausing Work on Supernal Air Taxi Program | 4 % |
 | `company_status_source` | https://www.flyingmag.com/hyundai-supernal-electric-air-taxi-pause/ | 4 % |
 
-#### `45_designs.csv` (58.6 KB)
+#### `45_designs.csv` (58.4 KB)
 
-The 621 analysed designs. Which aircraft are designs, and their architecture and company, come from the labels in file 32 (through file 42, column `is_design`). The final TRL and its source come from file 44. Priority year and firm are added from the patent records.
+The 619 analysed designs. Which aircraft are designs, and their architecture and company, come from the labels in file 32 (through file 42, column `is_design`). The final TRL and its source come from file 44. Priority year and firm are added from the patent records.
 
 **One row per:** design
 
 **Depends on:** file 42 (design ids, `architecture`, `company`, `is_design`), file 44 (`final_trl`, `trl_source`), file 31 (`priority_year`, `firm`)
 
-621 rows · 9 columns
+619 rows · 9 columns
 
 | column | example | filled |
 |---|---|---|
@@ -1477,69 +1477,72 @@ Context series, one file each: `aviation_patent_baselines.csv` (PatSeer families
 
 ##### `reliability_replicas.csv` (1.4 MB)
 
-The value of every result in each replica of the three runs, with the number of codes, designs and architecture labels changed in that replica and the number of values that had no allowed alternative.
+The value of every result in each replica of each run, with the number of codes, designs and architecture labels changed in that replica and the number of values that had no allowed alternative.
 
 **One row per:** replica
 
 **Depends on:** files 42 (perturbed), 41, 31 and 44 (kept as they are)
 
-1 000 rows · 231 columns
+1 000 rows · 234 columns
 
 | column | example | filled |
 |---|---|---|
 | `replica` | 0 | 100 % |
-| `codes changed` | 3388 | 100 % |
-| `designs changed` | 598 | 100 % |
-| `values with no allowed alternative` | 167 | 100 % |
-| `architecture labels changed` | 87 | 100 % |
-| `designs` | 621 | 100 % |
-| `seconds` | 262.4 | 100 % |
+| `codes changed` | 3368 | 100 % |
+| `designs changed` | 596 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 180 | 100 % |
+| `architecture labels changed` | 92 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 224.8 | 100 % |
 | `designs analysed` | 619 | 100 % |
-| `1 | top share | number of wings (winged designs)` | 0.6 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.62 | 100 % |
 | `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
-| `1 | top share | tail type` | 0.26 | 100 % |
+| `1 | top share | tail type` | 0.25 | 100 % |
 | `1 | varies (under 80 %) | tail type` | True | 100 % |
-| `1 | top share | fuselage motion hover to cruise` | 0.74 | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.73 | 100 % |
 | `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
-| `1 | top share | wing configuration` | 0.74 | 100 % |
+| `1 | top share | wing configuration` | 0.76 | 100 % |
 | `1 | varies (under 80 %) | wing configuration` | True | 100 % |
-| `1 | top share | landing-gear type` | 0.56 | 100 % |
+| `1 | top share | landing-gear type` | 0.58 | 100 % |
 | `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
-| `1 | top share | left-right symmetry` | 0.82 | 100 % |
+| `1 | top share | left-right symmetry` | 0.83 | 100 % |
 | `1 | varies (under 80 %) | left-right symmetry` | False | 100 % |
 | `1 | top share | fuselage shape` | 0.55 | 100 % |
 | `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
 | `1 | top share | booms present` | 0.54 | 100 % |
 | `1 | varies (under 80 %) | booms present` | True | 100 % |
-| `1 | top share | propulsor units per aircraft (band)` | 0.26 | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.25 | 100 % |
 | `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
-| `1 | top share | places carrying propulsor units per aircraft` | 0.45 | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.47 | 100 % |
 | `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
-| `1 | top share | propulsor enclosure (any ducted)` | 0.55 | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.53 | 100 % |
 | `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
 | `1 | dimensions that vary (count)` | 10 | 100 % |
 | `1 | dimensions read (count)` | 11 | 100 % |
 | `1 | dimensions that vary, landing gear left out (count)` | 9 | 100 % |
 | `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
-| `1 | wing configuration fixed at 80 % (winged architectures)` | 0 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 1 | 100 % |
 | `1 | wing configuration, winged architectures read` | 6 | 100 % |
 | `2 | configurations | A` | 12 | 100 % |
-| `2 | effective number 1D | A` | 8.6 | 100 % |
-| `2 | effective number 2D | A` | 7.0 | 100 % |
-| `2 | largest share | A` | 0.225 | 100 % |
-| `2 | configurations | A·W·T` | 55 | 100 % |
-| `2 | effective number 1D | A·W·T` | 27.2 | 100 % |
-| `2 | effective number 2D | A·W·T` | 18.8 | 100 % |
-| `2 | largest share | A·W·T` | 0.121 | 100 % |
-| `2 | configurations | A·U` | 49 | 100 % |
-| `2 | effective number 1D | A·U` | 31.5 | 100 % |
-| `2 | effective number 2D | A·U` | 23.9 | 100 % |
-| `2 | largest share | A·U` | 0.09 | 100 % |
+| `2 | effective number 1D | A` | 8.8 | 100 % |
+| `2 | effective number 2D | A` | 7.2 | 100 % |
+| `2 | largest share | A` | 0.218 | 100 % |
+| `2 | configurations | A·W·T` | 50 | 100 % |
+| `2 | effective number 1D | A·W·T` | 26.8 | 100 % |
+| `2 | effective number 2D | A·W·T` | 19.1 | 100 % |
+| `2 | largest share | A·W·T` | 0.12 | 100 % |
+| `2 | configurations | A·U` | 47 | 100 % |
+| `2 | effective number 1D | A·U` | 30.9 | 100 % |
+| `2 | effective number 2D | A·U` | 23.1 | 100 % |
+| `2 | largest share | A·U` | 0.093 | 100 % |
 | `3 | all designs | 1 share | A` | False | 100 % |
 | `3 | all designs | 1 share | A·W·T` | False | 100 % |
 | `3 | all designs | 1 share | A·U` | False | 100 % |
 | `4 | all designs | 1 share | F` | False | 100 % |
-| `3 | all designs | 2 balance | A` | False | 100 % |
+| `3 | all designs | 2 balance | A` | True | 100 % |
 | `3 | all designs | 2 balance | A·W·T` | False | 100 % |
 | `3 | all designs | 2 balance | A·U` | False | 100 % |
 | `4 | all designs | 2 balance | F` | True | 100 % |
@@ -1567,75 +1570,75 @@ The value of every result in each replica of the three runs, with the number of 
 | `3 | actively protected | all three | A·W·T` | False | 100 % |
 | `3 | actively protected | all three | A·U` | False | 100 % |
 | `4 | actively protected | all three | F` | False | 100 % |
-| `3 | all designs | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | all designs | 2D 2020-23 | A` | 5.73 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A` | 5.62 | 100 % |
-| `3 | all designs | dQ 2020-23 | A` | 0.0035 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A` | -0.0165 | 100 % |
-| `3 | all designs | largest share | A·W·T` | 0.2 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·W·T` | 13.36 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A·W·T` | 12.27 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·W·T` | 0.0047 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0152 | 100 % |
-| `3 | all designs | largest share | A·U` | 0.15 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·U` | 15.93 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A·U` | 14.45 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·U` | 0.0047 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0158 | 100 % |
-| `4 | all designs | F share 2020` | 0.377 | 100 % |
+| `3 | all designs | largest share | A` | 0.319 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 5.7 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 5.81 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | -0.0133 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0182 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.191 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 13.04 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 12.35 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0107 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0162 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.191 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.79 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 14.04 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | -0.0107 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0157 | 100 % |
+| `4 | all designs | F share 2020` | 0.391 | 100 % |
 | `4 | all designs | F above 50 % in 2020` | False | 100 % |
-| `4 | all designs | F share 2021` | 0.389 | 100 % |
+| `4 | all designs | F share 2021` | 0.41700000000000004 | 100 % |
 | `4 | all designs | F above 50 % in 2021` | False | 100 % |
-| `4 | all designs | largest share | F` | 0.396 | 100 % |
-| `4 | all designs | 2D 2020-23 | F` | 4.65 | 100 % |
-| `4 | all designs | 2D band low 2020-23 | F` | 4.69 | 100 % |
-| `4 | all designs | dQ 2020-23 | F` | 0.0035 | 100 % |
-| `4 | all designs | dQ band low 2020-23 | F` | -0.0165 | 100 % |
-| `3 | actively protected | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A` | 5.54 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A` | 5.57 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A` | -0.0016 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A` | -0.0184 | 100 % |
+| `4 | all designs | largest share | F` | 0.41700000000000004 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.53 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 4.87 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | -0.0133 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0182 | 100 % |
+| `3 | actively protected | largest share | A` | 0.35200000000000004 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 5.57 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 5.82 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | -0.0153 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0182 | 100 % |
 | `3 | actively protected | largest share | A·W·T` | 0.188 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·W·T` | 12.98 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 12.31 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0009 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0162 | 100 % |
-| `3 | actively protected | largest share | A·U` | 0.171 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·U` | 15.33 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·U` | 14.53 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·U` | -0.0009 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0164 | 100 % |
-| `4 | actively protected | F share 2020` | 0.37 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 13.47 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 12.45 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0132 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.018 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.16699999999999998 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.66 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 14.09 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | -0.0132 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0169 | 100 % |
+| `4 | actively protected | F share 2020` | 0.426 | 100 % |
 | `4 | actively protected | F above 50 % in 2020` | False | 100 % |
 | `4 | actively protected | F share 2021` | 0.424 | 100 % |
 | `4 | actively protected | F above 50 % in 2021` | False | 100 % |
-| `4 | actively protected | largest share | F` | 0.424 | 100 % |
-| `4 | actively protected | 2D 2020-23 | F` | 4.41 | 100 % |
-| `4 | actively protected | 2D band low 2020-23 | F` | 4.59 | 100 % |
-| `4 | actively protected | dQ 2020-23 | F` | -0.0016 | 100 % |
-| `4 | actively protected | dQ band low 2020-23 | F` | -0.0184 | 100 % |
+| `4 | actively protected | largest share | F` | 0.426 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 4.39 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 4.83 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | -0.0153 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0182 | 100 % |
 | `8 | F share 2020-23 | North America` | 0.3896 | 100 % |
-| `8 | F share 2020-23 | Europe` | 0.4286 | 100 % |
-| `8 | F share 2020-23 | Asia-Pacific` | 0.337 | 100 % |
-| `8 | region x F 2020-23, p | all assignees` | 0.5003 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.4444 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.3587 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.5608 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
-| `8 | region x F 2020-23, p | without the largest assignee` | 0.372 | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.4843 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
 | `8 | largest assignee left out` | Bell / Textron | 100 % |
-| `5 | rho | SLC` | 0.346 | 100 % |
+| `5 | rho | SLC` | 0.364 | 100 % |
 | `5 | p (Holm) | SLC` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
-| `5 | rho 2016-23 | SLC` | 0.595 | 100 % |
-| `5 | p 2016-23 (Holm) | SLC` | 1.0 | 100 % |
-| `5 | rho | TP` | -0.529 | 100 % |
-| `5 | p (Holm) | TP` | 0.2796160543161448 | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.802 | 100 % |
+| `5 | p 2016-23 (Holm) | SLC` | 0.14886650520609468 | 100 % |
+| `5 | rho | TP` | -0.511 | 100 % |
+| `5 | p (Holm) | TP` | 0.38920513858183214 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TP` | False | 100 % |
-| `5 | rho 2016-23 | TP` | -0.286 | 100 % |
+| `5 | rho 2016-23 | TP` | -0.238 | 100 % |
 | `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
 | `5 | rho | CVT` | 0.123 | 100 % |
 | `5 | p (Holm) | CVT` | 1.0 | 100 % |
@@ -1643,54 +1646,54 @@ The value of every result in each replica of the three runs, with the number of 
 | `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
 | `5 | rho 2016-23 | CVT` | 0.429 | 100 % |
 | `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
-| `5 | rho | TW` | 0.056 | 100 % |
+| `5 | rho | TW` | -0.3 | 100 % |
 | `5 | p (Holm) | TW` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
-| `5 | rho 2016-23 | TW` | -0.548 | 100 % |
-| `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
-| `5 | rho | MR` | 0.155 | 100 % |
+| `5 | rho 2016-23 | TW` | -0.595 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 0.9562384491103407 | 100 % |
+| `5 | rho | MR` | 0.108 | 100 % |
 | `5 | p (Holm) | MR` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
 | `5 | rho 2016-23 | MR` | -0.476 | 100 % |
 | `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
-| `5 | rho | TF` | -0.042 | 54 % |
-| `5 | p (Holm) | TF` | 1.0 | 54 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 54 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 54 % |
-| `5 | rho 2016-23 | TF` | -0.587 | 54 % |
-| `5 | p 2016-23 (Holm) | TF` | 1.0 | 54 % |
-| `5 | rho | PTC` | 0.587 | 50 % |
-| `5 | p (Holm) | PTC` | 0.1504207946814264 | 50 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 50 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 50 % |
-| `5 | rho 2016-23 | PTC` | 0.262 | 50 % |
-| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 50 % |
-| `5 | architectures tested` | SLC,TP,CVT,TW,HB,MR,PFV,PTC,TF | 100 % |
-| `6 | rho | propulsors on booms in CVT` | 0.24 | 100 % |
-| `6 | p (Holm) | propulsors on booms in CVT` | 0.0885266343121827 | 100 % |
+| `5 | rho | TF` | -0.103 | 55 % |
+| `5 | p (Holm) | TF` | 1.0 | 55 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 55 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 55 % |
+| `5 | rho 2016-23 | TF` | -0.491 | 55 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 55 % |
+| `5 | rho | PTC` | 0.371 | 48 % |
+| `5 | p (Holm) | PTC` | 1.0 | 48 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 48 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 48 % |
+| `5 | rho 2016-23 | PTC` | -0.252 | 48 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 48 % |
+| `5 | architectures tested` | SLC,TP,CVT,HB,TW,MR,PFV,DS,TF | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.23 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.11020073251739929 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
 | `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
-| `6 | rho | ducted in CVT` | -0.18 | 100 % |
-| `6 | p (Holm) | ducted in CVT` | 0.1973907112356449 | 100 % |
+| `6 | rho | ducted in CVT` | -0.1 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 0.7155068732636771 | 100 % |
 | `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
 | `6 | sign | ducted in CVT` | -1 | 100 % |
-| `6 | rho | propulsors in TP` | 0.28 | 100 % |
-| `6 | p (Holm) | propulsors in TP` | 0.0046584296989155 | 100 % |
+| `6 | rho | propulsors in TP` | 0.35 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 0.0001596677292855264 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
 | `6 | sign | propulsors in TP` | 1 | 100 % |
-| `6 | rho | propulsors in CVT` | 0.13 | 100 % |
-| `6 | p (Holm) | propulsors in CVT` | 0.4831424137433929 | 100 % |
-| `6 | significant (Holm p < 0.05) | propulsors in CVT` | False | 100 % |
+| `6 | rho | propulsors in CVT` | 0.25 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.046695270352150875 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | True | 100 % |
 | `6 | sign | propulsors in CVT` | 1 | 100 % |
-| `7 | p | 2016-19` | 0.010529885181661 | 100 % |
-| `7 | p without the largest assignee | 2016-19` | 0.7167577328124192 | 100 % |
+| `7 | p | 2016-19` | 0.019947011073874355 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.687469825621305 | 100 % |
 | `7 | differ (p < 0.05) | 2016-19` | True | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
 | `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
-| `7 | p | 2020-23` | 0.122447587869312 | 100 % |
-| `7 | p without the largest assignee | 2020-23` | 0.5214167785475357 | 100 % |
+| `7 | p | 2020-23` | 0.17209662836205736 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.602882289356927 | 100 % |
 | `7 | differ (p < 0.05) | 2020-23` | False | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
 | `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
@@ -1698,87 +1701,317 @@ The value of every result in each replica of the three runs, with the number of 
 | `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | SRW` | False | 1 % |
-| `5 | p (Holm) | DS` | 1.0 | 26 % |
+| `5 | p (Holm) | DS` | 0.866480164340293 | 26 % |
 | `5 | p (Holm) | HB` | 1.0 | 100 % |
 | `5 | p (Holm) | PFV` | 1.0 | 100 % |
-| `5 | p (Holm) | SRW` | 0.0087666694073544 | 1 % |
+| `5 | p (Holm) | SRW` | 1.0 | 1 % |
 | `5 | p 2016-23 (Holm) | DS` | 1.0 | 26 % |
 | `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
 | `5 | p 2016-23 (Holm) | PFV` | 1.0 | 100 % |
 | `5 | p 2016-23 (Holm) | SRW` | 1.0 | 1 % |
-| `5 | rho 2016-23 | DS` | 0.299 | 26 % |
-| `5 | rho 2016-23 | HB` | -0.563 | 100 % |
-| `5 | rho 2016-23 | PFV` | 0.167 | 100 % |
-| `5 | rho 2016-23 | SRW` | -0.167 | 1 % |
-| `5 | rho | DS` | 0.058 | 26 % |
-| `5 | rho | HB` | 0.097 | 100 % |
-| `5 | rho | PFV` | 0.142 | 100 % |
-| `5 | rho | SRW` | 0.743 | 1 % |
+| `5 | rho 2016-23 | DS` | 0.31 | 26 % |
+| `5 | rho 2016-23 | HB` | -0.419 | 100 % |
+| `5 | rho 2016-23 | PFV` | -0.024 | 100 % |
+| `5 | rho 2016-23 | SRW` | 0.072 | 1 % |
+| `5 | rho | DS` | 0.417 | 26 % |
+| `5 | rho | HB` | -0.028 | 100 % |
+| `5 | rho | PFV` | -0.094 | 100 % |
+| `5 | rho | SRW` | 0.399 | 1 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 26 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 100 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | True | 1 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | False | 1 % |
 
-##### `reliability_replicas_15pc_10000perms.csv` (176.7 KB)
+##### `reliability_replicas_05pc_10000perms.csv` (178.4 KB)
 
-The value of every result in each replica of the three runs, with the number of codes, designs and architecture labels changed in that replica and the number of values that had no allowed alternative.
 
-**One row per:** replica
 
-**Depends on:** files 42 (perturbed), 41, 31 and 44 (kept as they are)
-
-120 rows · 225 columns
+120 rows · 222 columns
 
 | column | example | filled |
 |---|---|---|
 | `replica` | 0 | 100 % |
-| `codes changed` | 3388 | 100 % |
-| `designs changed` | 598 | 100 % |
-| `values with no allowed alternative` | 167 | 100 % |
-| `architecture labels changed` | 87 | 100 % |
-| `designs` | 621 | 100 % |
-| `seconds` | 2318.0 | 100 % |
+| `codes changed` | 1109 | 100 % |
+| `designs changed` | 490 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 60 | 100 % |
+| `architecture labels changed` | 37 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 4419.0 | 100 % |
 | `designs analysed` | 619 | 100 % |
-| `1 | top share | number of wings (winged designs)` | 0.6 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.65 | 100 % |
 | `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
-| `1 | top share | tail type` | 0.26 | 100 % |
+| `1 | top share | tail type` | 0.29 | 100 % |
 | `1 | varies (under 80 %) | tail type` | True | 100 % |
-| `1 | top share | fuselage motion hover to cruise` | 0.74 | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.79 | 100 % |
 | `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
-| `1 | top share | wing configuration` | 0.74 | 100 % |
-| `1 | varies (under 80 %) | wing configuration` | True | 100 % |
-| `1 | top share | landing-gear type` | 0.56 | 100 % |
+| `1 | top share | wing configuration` | 0.83 | 100 % |
+| `1 | varies (under 80 %) | wing configuration` | False | 100 % |
+| `1 | top share | landing-gear type` | 0.64 | 100 % |
 | `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
-| `1 | top share | left-right symmetry` | 0.82 | 100 % |
+| `1 | top share | left-right symmetry` | 0.9 | 100 % |
 | `1 | varies (under 80 %) | left-right symmetry` | False | 100 % |
-| `1 | top share | fuselage shape` | 0.55 | 100 % |
+| `1 | top share | fuselage shape` | 0.62 | 100 % |
 | `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
 | `1 | top share | booms present` | 0.54 | 100 % |
 | `1 | varies (under 80 %) | booms present` | True | 100 % |
-| `1 | top share | propulsor units per aircraft (band)` | 0.26 | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.23 | 100 % |
 | `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
-| `1 | top share | places carrying propulsor units per aircraft` | 0.45 | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.48 | 100 % |
 | `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
-| `1 | top share | propulsor enclosure (any ducted)` | 0.55 | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.59 | 100 % |
+| `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
+| `1 | dimensions that vary (count)` | 9 | 100 % |
+| `1 | dimensions read (count)` | 11 | 100 % |
+| `1 | dimensions that vary, landing gear left out (count)` | 8 | 100 % |
+| `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 4 | 100 % |
+| `1 | wing configuration, winged architectures read` | 6 | 100 % |
+| `2 | configurations | A` | 12 | 100 % |
+| `2 | effective number 1D | A` | 8.3 | 100 % |
+| `2 | effective number 2D | A` | 6.5 | 100 % |
+| `2 | largest share | A` | 0.234 | 100 % |
+| `2 | configurations | A·W·T` | 51 | 100 % |
+| `2 | effective number 1D | A·W·T` | 22.3 | 100 % |
+| `2 | effective number 2D | A·W·T` | 14.6 | 100 % |
+| `2 | largest share | A·W·T` | 0.14 | 100 % |
+| `2 | configurations | A·U` | 47 | 100 % |
+| `2 | effective number 1D | A·U` | 32.5 | 100 % |
+| `2 | effective number 2D | A·U` | 25.6 | 100 % |
+| `2 | largest share | A·U` | 0.086 | 100 % |
+| `3 | all designs | 1 share | A` | False | 100 % |
+| `3 | all designs | 1 share | A·W·T` | False | 100 % |
+| `3 | all designs | 1 share | A·U` | False | 100 % |
+| `4 | all designs | 1 share | F` | False | 100 % |
+| `3 | all designs | 2 balance | A` | True | 100 % |
+| `3 | all designs | 2 balance | A·W·T` | False | 100 % |
+| `3 | all designs | 2 balance | A·U` | False | 100 % |
+| `4 | all designs | 2 balance | F` | True | 100 % |
+| `3 | all designs | 3 disparity | A` | False | 100 % |
+| `3 | all designs | 3 disparity | A·W·T` | False | 100 % |
+| `3 | all designs | 3 disparity | A·U` | False | 100 % |
+| `4 | all designs | 3 disparity | F` | False | 100 % |
+| `3 | all designs | all three | A` | False | 100 % |
+| `3 | all designs | all three | A·W·T` | False | 100 % |
+| `3 | all designs | all three | A·U` | False | 100 % |
+| `4 | all designs | all three | F` | False | 100 % |
+| `3 | actively protected | 1 share | A` | False | 100 % |
+| `3 | actively protected | 1 share | A·W·T` | False | 100 % |
+| `3 | actively protected | 1 share | A·U` | False | 100 % |
+| `4 | actively protected | 1 share | F` | False | 100 % |
+| `3 | actively protected | 2 balance | A` | True | 100 % |
+| `3 | actively protected | 2 balance | A·W·T` | True | 100 % |
+| `3 | actively protected | 2 balance | A·U` | True | 100 % |
+| `4 | actively protected | 2 balance | F` | True | 100 % |
+| `3 | actively protected | 3 disparity | A` | True | 100 % |
+| `3 | actively protected | 3 disparity | A·W·T` | True | 100 % |
+| `3 | actively protected | 3 disparity | A·U` | False | 100 % |
+| `4 | actively protected | 3 disparity | F` | True | 100 % |
+| `3 | actively protected | all three | A` | False | 100 % |
+| `3 | actively protected | all three | A·W·T` | False | 100 % |
+| `3 | actively protected | all three | A·U` | False | 100 % |
+| `4 | actively protected | all three | F` | False | 100 % |
+| `3 | all designs | largest share | A` | 0.319 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 5.06 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 5.32 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | -0.0148 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0191 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.23800000000000002 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 10.17 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 10.14 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0145 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.019 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.191 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.76 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 15.14 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | -0.0145 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0195 | 100 % |
+| `4 | all designs | F share 2020` | 0.449 | 100 % |
+| `4 | all designs | F above 50 % in 2020` | False | 100 % |
+| `4 | all designs | F share 2021` | 0.528 | 100 % |
+| `4 | all designs | F above 50 % in 2021` | True | 100 % |
+| `4 | all designs | largest share | F` | 0.528 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 3.63 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 4.14 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | -0.0148 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0191 | 100 % |
+| `3 | actively protected | largest share | A` | 0.373 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 4.88 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 5.14 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | -0.0209 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0208 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.233 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 9.96 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 10.29 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0212 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.021 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.209 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.01 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 15.03 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | -0.0212 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0213 | 100 % |
+| `4 | actively protected | F share 2020` | 0.48100000000000004 | 100 % |
+| `4 | actively protected | F above 50 % in 2020` | False | 100 % |
+| `4 | actively protected | F share 2021` | 0.5589999999999999 | 100 % |
+| `4 | actively protected | F above 50 % in 2021` | True | 100 % |
+| `4 | actively protected | largest share | F` | 0.5589999999999999 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 3.49 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 3.97 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | -0.0209 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0208 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.4805 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.5397 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.4022 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.2292 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.2213 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
+| `8 | largest assignee left out` | Bell / Textron | 100 % |
+| `5 | rho | SLC` | 0.374 | 100 % |
+| `5 | p (Holm) | SLC` | 0.8593200192424428 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.643 | 100 % |
+| `5 | p 2016-23 (Holm) | SLC` | 0.6844711281013854 | 100 % |
+| `5 | rho | TP` | -0.776 | 100 % |
+| `5 | p (Holm) | TP` | 0.0032956133085066393 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TP` | True | 100 % |
+| `5 | rho 2016-23 | TP` | -0.467 | 100 % |
+| `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
+| `5 | rho | CVT` | 0.383 | 100 % |
+| `5 | p (Holm) | CVT` | 0.8593200192424428 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | rho 2016-23 | CVT` | 0.548 | 100 % |
+| `5 | p 2016-23 (Holm) | CVT` | 0.9601538552333795 | 100 % |
+| `5 | rho | TW` | -0.256 | 100 % |
+| `5 | p (Holm) | TW` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | rho 2016-23 | TW` | -0.595 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 0.8367086429715481 | 100 % |
+| `5 | rho | MR` | 0.157 | 100 % |
+| `5 | p (Holm) | MR` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | rho 2016-23 | MR` | -0.467 | 100 % |
+| `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
+| `5 | rho | TF` | 0.052 | 97 % |
+| `5 | p (Holm) | TF` | 1.0 | 97 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 97 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 97 % |
+| `5 | rho 2016-23 | TF` | -0.429 | 97 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 97 % |
+| `5 | rho | PTC` | 0.474 | 92 % |
+| `5 | p (Holm) | PTC` | 0.44716955695540783 | 92 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 92 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 92 % |
+| `5 | rho 2016-23 | PTC` | 0.204 | 92 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 92 % |
+| `5 | architectures tested` | SLC,TP,CVT,TW,MR,HB,TF,PTC | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.2 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.16500585298150658 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
+| `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
+| `6 | rho | ducted in CVT` | -0.16 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 0.3483914286326696 | 100 % |
+| `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
+| `6 | sign | ducted in CVT` | -1 | 100 % |
+| `6 | rho | propulsors in TP` | 0.44 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 7.042384396029045e-07 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
+| `6 | sign | propulsors in TP` | 1 | 100 % |
+| `6 | rho | propulsors in CVT` | 0.21 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.07735258135566711 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | False | 100 % |
+| `6 | sign | propulsors in CVT` | 1 | 100 % |
+| `7 | p | 2016-19` | 0.0509738937395257 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.48423665089657697 | 100 % |
+| `7 | differ (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
+| `7 | p | 2020-23` | 0.029732088817222578 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.2920138702142832 | 100 % |
+| `7 | differ (p < 0.05) | 2020-23` | True | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 98 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 12 % |
+| `5 | p (Holm) | HB` | 1.0 | 98 % |
+| `5 | p (Holm) | PFV` | 0.013111684056751382 | 12 % |
+| `5 | p 2016-23 (Holm) | HB` | 1.0 | 98 % |
+| `5 | p 2016-23 (Holm) | PFV` | 1.0 | 12 % |
+| `5 | rho 2016-23 | HB` | -0.452 | 98 % |
+| `5 | rho 2016-23 | PFV` | 0.012 | 12 % |
+| `5 | rho | HB` | 0.224 | 98 % |
+| `5 | rho | PFV` | 0.721 | 12 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 98 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PFV` | True | 12 % |
+
+##### `reliability_replicas_10pc_10000perms.csv` (181.8 KB)
+
+
+
+120 rows · 228 columns
+
+| column | example | filled |
+|---|---|---|
+| `replica` | 0 | 100 % |
+| `codes changed` | 2259 | 100 % |
+| `designs changed` | 587 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 128 | 100 % |
+| `architecture labels changed` | 58 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 2347.5 | 100 % |
+| `designs analysed` | 619 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.64 | 100 % |
+| `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
+| `1 | top share | tail type` | 0.27 | 100 % |
+| `1 | varies (under 80 %) | tail type` | True | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.77 | 100 % |
+| `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
+| `1 | top share | wing configuration` | 0.79 | 100 % |
+| `1 | varies (under 80 %) | wing configuration` | True | 100 % |
+| `1 | top share | landing-gear type` | 0.61 | 100 % |
+| `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
+| `1 | top share | left-right symmetry` | 0.86 | 100 % |
+| `1 | varies (under 80 %) | left-right symmetry` | False | 100 % |
+| `1 | top share | fuselage shape` | 0.59 | 100 % |
+| `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
+| `1 | top share | booms present` | 0.54 | 100 % |
+| `1 | varies (under 80 %) | booms present` | True | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.23 | 100 % |
+| `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.47 | 100 % |
+| `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.5 | 100 % |
 | `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
 | `1 | dimensions that vary (count)` | 10 | 100 % |
 | `1 | dimensions read (count)` | 11 | 100 % |
 | `1 | dimensions that vary, landing gear left out (count)` | 9 | 100 % |
 | `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
-| `1 | wing configuration fixed at 80 % (winged architectures)` | 0 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 2 | 100 % |
 | `1 | wing configuration, winged architectures read` | 6 | 100 % |
 | `2 | configurations | A` | 12 | 100 % |
-| `2 | effective number 1D | A` | 8.6 | 100 % |
-| `2 | effective number 2D | A` | 7.0 | 100 % |
-| `2 | largest share | A` | 0.225 | 100 % |
-| `2 | configurations | A·W·T` | 55 | 100 % |
-| `2 | effective number 1D | A·W·T` | 27.2 | 100 % |
-| `2 | effective number 2D | A·W·T` | 18.8 | 100 % |
-| `2 | largest share | A·W·T` | 0.121 | 100 % |
-| `2 | configurations | A·U` | 49 | 100 % |
-| `2 | effective number 1D | A·U` | 31.5 | 100 % |
-| `2 | effective number 2D | A·U` | 23.9 | 100 % |
-| `2 | largest share | A·U` | 0.09 | 100 % |
+| `2 | effective number 1D | A` | 8.4 | 100 % |
+| `2 | effective number 2D | A` | 6.7 | 100 % |
+| `2 | largest share | A` | 0.237 | 100 % |
+| `2 | configurations | A·W·T` | 57 | 100 % |
+| `2 | effective number 1D | A·W·T` | 25.0 | 100 % |
+| `2 | effective number 2D | A·W·T` | 16.1 | 100 % |
+| `2 | largest share | A·W·T` | 0.127 | 100 % |
+| `2 | configurations | A·U` | 46 | 100 % |
+| `2 | effective number 1D | A·U` | 31.8 | 100 % |
+| `2 | effective number 2D | A·U` | 25.0 | 100 % |
+| `2 | largest share | A·U` | 0.085 | 100 % |
 | `3 | all designs | 1 share | A` | False | 100 % |
 | `3 | all designs | 1 share | A·W·T` | False | 100 % |
 | `3 | all designs | 1 share | A·U` | False | 100 % |
@@ -1788,8 +2021,8 @@ The value of every result in each replica of the three runs, with the number of 
 | `3 | all designs | 2 balance | A·U` | False | 100 % |
 | `4 | all designs | 2 balance | F` | True | 100 % |
 | `3 | all designs | 3 disparity | A` | False | 100 % |
-| `3 | all designs | 3 disparity | A·W·T` | False | 100 % |
-| `3 | all designs | 3 disparity | A·U` | False | 100 % |
+| `3 | all designs | 3 disparity | A·W·T` | True | 100 % |
+| `3 | all designs | 3 disparity | A·U` | True | 100 % |
 | `4 | all designs | 3 disparity | F` | False | 100 % |
 | `3 | all designs | all three | A` | False | 100 % |
 | `3 | all designs | all three | A·W·T` | False | 100 % |
@@ -1811,75 +2044,549 @@ The value of every result in each replica of the three runs, with the number of 
 | `3 | actively protected | all three | A·W·T` | False | 100 % |
 | `3 | actively protected | all three | A·U` | False | 100 % |
 | `4 | actively protected | all three | F` | False | 100 % |
-| `3 | all designs | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | all designs | 2D 2020-23 | A` | 5.73 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A` | 5.61 | 100 % |
-| `3 | all designs | dQ 2020-23 | A` | 0.0035 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A` | -0.0166 | 100 % |
-| `3 | all designs | largest share | A·W·T` | 0.2 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·W·T` | 13.36 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A·W·T` | 12.19 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·W·T` | 0.0047 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0166 | 100 % |
-| `3 | all designs | largest share | A·U` | 0.15 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·U` | 15.93 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A·U` | 14.45 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·U` | 0.0047 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0163 | 100 % |
-| `4 | all designs | F share 2020` | 0.377 | 100 % |
+| `3 | all designs | largest share | A` | 0.348 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 5.47 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 5.43 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | -0.0184 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0187 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.222 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 11.09 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 10.87 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0208 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.018 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.154 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.84 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 14.98 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | -0.0208 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.018 | 100 % |
+| `4 | all designs | F share 2020` | 0.449 | 100 % |
 | `4 | all designs | F above 50 % in 2020` | False | 100 % |
-| `4 | all designs | F share 2021` | 0.389 | 100 % |
-| `4 | all designs | F above 50 % in 2021` | False | 100 % |
-| `4 | all designs | largest share | F` | 0.396 | 100 % |
-| `4 | all designs | 2D 2020-23 | F` | 4.65 | 100 % |
-| `4 | all designs | 2D band low 2020-23 | F` | 4.66 | 100 % |
-| `4 | all designs | dQ 2020-23 | F` | 0.0035 | 100 % |
-| `4 | all designs | dQ band low 2020-23 | F` | -0.0166 | 100 % |
-| `3 | actively protected | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A` | 5.54 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A` | 5.53 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A` | -0.0016 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A` | -0.0178 | 100 % |
-| `3 | actively protected | largest share | A·W·T` | 0.188 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·W·T` | 12.98 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 12.34 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0009 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0182 | 100 % |
-| `3 | actively protected | largest share | A·U` | 0.171 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·U` | 15.33 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·U` | 14.45 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·U` | -0.0009 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0175 | 100 % |
-| `4 | actively protected | F share 2020` | 0.37 | 100 % |
+| `4 | all designs | F share 2021` | 0.528 | 100 % |
+| `4 | all designs | F above 50 % in 2021` | True | 100 % |
+| `4 | all designs | largest share | F` | 0.528 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.03 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 4.28 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | -0.0184 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0187 | 100 % |
+| `3 | actively protected | largest share | A` | 0.37 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 5.43 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 5.36 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | -0.0165 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0201 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.254 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 11.35 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 11.09 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0189 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0202 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.17 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.28 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 15.07 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | -0.0189 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0202 | 100 % |
+| `4 | actively protected | F share 2020` | 0.46299999999999997 | 100 % |
 | `4 | actively protected | F above 50 % in 2020` | False | 100 % |
-| `4 | actively protected | F share 2021` | 0.424 | 100 % |
-| `4 | actively protected | F above 50 % in 2021` | False | 100 % |
-| `4 | actively protected | largest share | F` | 0.424 | 100 % |
-| `4 | actively protected | 2D 2020-23 | F` | 4.41 | 100 % |
-| `4 | actively protected | 2D band low 2020-23 | F` | 4.57 | 100 % |
-| `4 | actively protected | dQ 2020-23 | F` | -0.0016 | 100 % |
-| `4 | actively protected | dQ band low 2020-23 | F` | -0.0178 | 100 % |
-| `8 | F share 2020-23 | North America` | 0.3896 | 100 % |
-| `8 | F share 2020-23 | Europe` | 0.4286 | 100 % |
-| `8 | F share 2020-23 | Asia-Pacific` | 0.337 | 100 % |
-| `8 | region x F 2020-23, p | all assignees` | 0.5003 | 100 % |
+| `4 | actively protected | F share 2021` | 0.542 | 100 % |
+| `4 | actively protected | F above 50 % in 2021` | True | 100 % |
+| `4 | actively protected | largest share | F` | 0.542 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 3.95 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 4.19 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | -0.0165 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0201 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.4026 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.5397 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.4022 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.1727 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
-| `8 | region x F 2020-23, p | without the largest assignee` | 0.372 | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.2309 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
 | `8 | largest assignee left out` | Bell / Textron | 100 % |
-| `5 | rho | SLC` | 0.346 | 100 % |
+| `5 | rho | SLC` | 0.347 | 100 % |
 | `5 | p (Holm) | SLC` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
-| `5 | rho 2016-23 | SLC` | 0.595 | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.443 | 100 % |
 | `5 | p 2016-23 (Holm) | SLC` | 1.0 | 100 % |
-| `5 | rho | TP` | -0.529 | 100 % |
-| `5 | p (Holm) | TP` | 0.2796160543161448 | 100 % |
+| `5 | rho | TP` | -0.839 | 100 % |
+| `5 | p (Holm) | TP` | 0.0004397882883079194 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TP` | True | 100 % |
+| `5 | rho 2016-23 | TP` | -0.595 | 100 % |
+| `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
+| `5 | rho | CVT` | 0.255 | 100 % |
+| `5 | p (Holm) | CVT` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | rho 2016-23 | CVT` | 0.476 | 100 % |
+| `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
+| `5 | rho | TW` | -0.102 | 100 % |
+| `5 | p (Holm) | TW` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | rho 2016-23 | TW` | -0.357 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
+| `5 | rho | MR` | 0.151 | 100 % |
+| `5 | p (Holm) | MR` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | rho 2016-23 | MR` | -0.515 | 100 % |
+| `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
+| `5 | rho | TF` | 0.023 | 82 % |
+| `5 | p (Holm) | TF` | 1.0 | 82 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 82 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 82 % |
+| `5 | rho 2016-23 | TF` | 0.0 | 82 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 82 % |
+| `5 | rho | PTC` | 0.483 | 80 % |
+| `5 | p (Holm) | PTC` | 0.4654668083517083 | 80 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 80 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 80 % |
+| `5 | rho 2016-23 | PTC` | 0.275 | 80 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 80 % |
+| `5 | architectures tested` | SLC,TP,CVT,TW,HB,MR,PFV,PTC,TF | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.24 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.06602576790485062 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
+| `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
+| `6 | rho | ducted in CVT` | -0.05 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 1.0 | 100 % |
+| `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
+| `6 | sign | ducted in CVT` | -1 | 100 % |
+| `6 | rho | propulsors in TP` | 0.39 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 2.5137290050465268e-05 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
+| `6 | sign | propulsors in TP` | 1 | 100 % |
+| `6 | rho | propulsors in CVT` | 0.32 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.0047623463050713195 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | True | 100 % |
+| `6 | sign | propulsors in CVT` | 1 | 100 % |
+| `7 | p | 2016-19` | 0.013341330026632741 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.8453599391175057 | 100 % |
+| `7 | differ (p < 0.05) | 2016-19` | True | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
+| `7 | p | 2020-23` | 0.05641176436641968 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.35886929149080415 | 100 % |
+| `7 | differ (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 2 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 89 % |
+| `5 | p (Holm) | DS` | 1.0 | 2 % |
+| `5 | p (Holm) | HB` | 1.0 | 100 % |
+| `5 | p (Holm) | PFV` | 0.484766748444727 | 89 % |
+| `5 | p 2016-23 (Holm) | DS` | 1.0 | 2 % |
+| `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
+| `5 | p 2016-23 (Holm) | PFV` | 1.0 | 89 % |
+| `5 | rho 2016-23 | DS` | 0.071 | 2 % |
+| `5 | rho 2016-23 | HB` | -0.515 | 100 % |
+| `5 | rho 2016-23 | PFV` | 0.381 | 89 % |
+| `5 | rho | DS` | 0.056 | 2 % |
+| `5 | rho | HB` | -0.052 | 100 % |
+| `5 | rho | PFV` | 0.465 | 89 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 2 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 89 % |
+
+##### `reliability_replicas_10pc_1000perms.csv` (181.7 KB)
+
+
+
+120 rows · 228 columns
+
+| column | example | filled |
+|---|---|---|
+| `replica` | 0 | 100 % |
+| `codes changed` | 2259 | 100 % |
+| `designs changed` | 587 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 128 | 100 % |
+| `architecture labels changed` | 58 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 252.7 | 100 % |
+| `designs analysed` | 619 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.64 | 100 % |
+| `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
+| `1 | top share | tail type` | 0.27 | 100 % |
+| `1 | varies (under 80 %) | tail type` | True | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.77 | 100 % |
+| `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
+| `1 | top share | wing configuration` | 0.79 | 100 % |
+| `1 | varies (under 80 %) | wing configuration` | True | 100 % |
+| `1 | top share | landing-gear type` | 0.61 | 100 % |
+| `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
+| `1 | top share | left-right symmetry` | 0.86 | 100 % |
+| `1 | varies (under 80 %) | left-right symmetry` | False | 100 % |
+| `1 | top share | fuselage shape` | 0.59 | 100 % |
+| `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
+| `1 | top share | booms present` | 0.54 | 100 % |
+| `1 | varies (under 80 %) | booms present` | True | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.23 | 100 % |
+| `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.47 | 100 % |
+| `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.5 | 100 % |
+| `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
+| `1 | dimensions that vary (count)` | 10 | 100 % |
+| `1 | dimensions read (count)` | 11 | 100 % |
+| `1 | dimensions that vary, landing gear left out (count)` | 9 | 100 % |
+| `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 2 | 100 % |
+| `1 | wing configuration, winged architectures read` | 6 | 100 % |
+| `2 | configurations | A` | 12 | 100 % |
+| `2 | effective number 1D | A` | 8.4 | 100 % |
+| `2 | effective number 2D | A` | 6.7 | 100 % |
+| `2 | largest share | A` | 0.237 | 100 % |
+| `2 | configurations | A·W·T` | 57 | 100 % |
+| `2 | effective number 1D | A·W·T` | 25.0 | 100 % |
+| `2 | effective number 2D | A·W·T` | 16.1 | 100 % |
+| `2 | largest share | A·W·T` | 0.127 | 100 % |
+| `2 | configurations | A·U` | 46 | 100 % |
+| `2 | effective number 1D | A·U` | 31.8 | 100 % |
+| `2 | effective number 2D | A·U` | 25.0 | 100 % |
+| `2 | largest share | A·U` | 0.085 | 100 % |
+| `3 | all designs | 1 share | A` | False | 100 % |
+| `3 | all designs | 1 share | A·W·T` | False | 100 % |
+| `3 | all designs | 1 share | A·U` | False | 100 % |
+| `4 | all designs | 1 share | F` | False | 100 % |
+| `3 | all designs | 2 balance | A` | False | 100 % |
+| `3 | all designs | 2 balance | A·W·T` | False | 100 % |
+| `3 | all designs | 2 balance | A·U` | False | 100 % |
+| `4 | all designs | 2 balance | F` | True | 100 % |
+| `3 | all designs | 3 disparity | A` | False | 100 % |
+| `3 | all designs | 3 disparity | A·W·T` | True | 100 % |
+| `3 | all designs | 3 disparity | A·U` | True | 100 % |
+| `4 | all designs | 3 disparity | F` | False | 100 % |
+| `3 | all designs | all three | A` | False | 100 % |
+| `3 | all designs | all three | A·W·T` | False | 100 % |
+| `3 | all designs | all three | A·U` | False | 100 % |
+| `4 | all designs | all three | F` | False | 100 % |
+| `3 | actively protected | 1 share | A` | False | 100 % |
+| `3 | actively protected | 1 share | A·W·T` | False | 100 % |
+| `3 | actively protected | 1 share | A·U` | False | 100 % |
+| `4 | actively protected | 1 share | F` | False | 100 % |
+| `3 | actively protected | 2 balance | A` | False | 100 % |
+| `3 | actively protected | 2 balance | A·W·T` | False | 100 % |
+| `3 | actively protected | 2 balance | A·U` | False | 100 % |
+| `4 | actively protected | 2 balance | F` | True | 100 % |
+| `3 | actively protected | 3 disparity | A` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·W·T` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·U` | False | 100 % |
+| `4 | actively protected | 3 disparity | F` | False | 100 % |
+| `3 | actively protected | all three | A` | False | 100 % |
+| `3 | actively protected | all three | A·W·T` | False | 100 % |
+| `3 | actively protected | all three | A·U` | False | 100 % |
+| `4 | actively protected | all three | F` | False | 100 % |
+| `3 | all designs | largest share | A` | 0.348 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 5.47 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 5.41 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | -0.0184 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0186 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.222 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 11.09 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 10.86 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0208 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0193 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.154 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.84 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 14.97 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | -0.0208 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0193 | 100 % |
+| `4 | all designs | F share 2020` | 0.449 | 100 % |
+| `4 | all designs | F above 50 % in 2020` | False | 100 % |
+| `4 | all designs | F share 2021` | 0.528 | 100 % |
+| `4 | all designs | F above 50 % in 2021` | True | 100 % |
+| `4 | all designs | largest share | F` | 0.528 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.03 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 4.28 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | -0.0184 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0186 | 100 % |
+| `3 | actively protected | largest share | A` | 0.37 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 5.43 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 5.34 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | -0.0165 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0195 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.254 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 11.35 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 11.15 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0189 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.02 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.17 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.28 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 15.06 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | -0.0189 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.02 | 100 % |
+| `4 | actively protected | F share 2020` | 0.46299999999999997 | 100 % |
+| `4 | actively protected | F above 50 % in 2020` | False | 100 % |
+| `4 | actively protected | F share 2021` | 0.542 | 100 % |
+| `4 | actively protected | F above 50 % in 2021` | True | 100 % |
+| `4 | actively protected | largest share | F` | 0.542 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 3.95 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 4.16 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | -0.0165 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0195 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.4026 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.5397 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.4022 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.1727 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.2309 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
+| `8 | largest assignee left out` | Bell / Textron | 100 % |
+| `5 | rho | SLC` | 0.347 | 100 % |
+| `5 | p (Holm) | SLC` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.443 | 100 % |
+| `5 | p 2016-23 (Holm) | SLC` | 1.0 | 100 % |
+| `5 | rho | TP` | -0.839 | 100 % |
+| `5 | p (Holm) | TP` | 0.0004397882883079194 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TP` | True | 100 % |
+| `5 | rho 2016-23 | TP` | -0.595 | 100 % |
+| `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
+| `5 | rho | CVT` | 0.255 | 100 % |
+| `5 | p (Holm) | CVT` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | rho 2016-23 | CVT` | 0.476 | 100 % |
+| `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
+| `5 | rho | TW` | -0.102 | 100 % |
+| `5 | p (Holm) | TW` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | rho 2016-23 | TW` | -0.357 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
+| `5 | rho | MR` | 0.151 | 100 % |
+| `5 | p (Holm) | MR` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | rho 2016-23 | MR` | -0.515 | 100 % |
+| `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
+| `5 | rho | TF` | 0.023 | 82 % |
+| `5 | p (Holm) | TF` | 1.0 | 82 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 82 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 82 % |
+| `5 | rho 2016-23 | TF` | 0.0 | 82 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 82 % |
+| `5 | rho | PTC` | 0.483 | 80 % |
+| `5 | p (Holm) | PTC` | 0.4654668083517083 | 80 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 80 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 80 % |
+| `5 | rho 2016-23 | PTC` | 0.275 | 80 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 80 % |
+| `5 | architectures tested` | SLC,TP,CVT,TW,HB,MR,PFV,PTC,TF | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.24 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.06602576790485062 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
+| `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
+| `6 | rho | ducted in CVT` | -0.05 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 1.0 | 100 % |
+| `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
+| `6 | sign | ducted in CVT` | -1 | 100 % |
+| `6 | rho | propulsors in TP` | 0.39 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 2.5137290050465268e-05 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
+| `6 | sign | propulsors in TP` | 1 | 100 % |
+| `6 | rho | propulsors in CVT` | 0.32 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.0047623463050713195 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | True | 100 % |
+| `6 | sign | propulsors in CVT` | 1 | 100 % |
+| `7 | p | 2016-19` | 0.013341330026632741 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.8453599391175057 | 100 % |
+| `7 | differ (p < 0.05) | 2016-19` | True | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
+| `7 | p | 2020-23` | 0.05641176436641968 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.35886929149080415 | 100 % |
+| `7 | differ (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 2 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 89 % |
+| `5 | p (Holm) | DS` | 1.0 | 2 % |
+| `5 | p (Holm) | HB` | 1.0 | 100 % |
+| `5 | p (Holm) | PFV` | 0.484766748444727 | 89 % |
+| `5 | p 2016-23 (Holm) | DS` | 1.0 | 2 % |
+| `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
+| `5 | p 2016-23 (Holm) | PFV` | 1.0 | 89 % |
+| `5 | rho 2016-23 | DS` | 0.071 | 2 % |
+| `5 | rho 2016-23 | HB` | -0.515 | 100 % |
+| `5 | rho 2016-23 | PFV` | 0.381 | 89 % |
+| `5 | rho | DS` | 0.056 | 2 % |
+| `5 | rho | HB` | -0.052 | 100 % |
+| `5 | rho | PFV` | 0.465 | 89 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 2 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 89 % |
+
+##### `reliability_replicas_15pc_10000perms.csv` (183.9 KB)
+
+
+
+120 rows · 234 columns
+
+| column | example | filled |
+|---|---|---|
+| `replica` | 0 | 100 % |
+| `codes changed` | 3368 | 100 % |
+| `designs changed` | 596 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 180 | 100 % |
+| `architecture labels changed` | 92 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 3782.0 | 100 % |
+| `designs analysed` | 619 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.62 | 100 % |
+| `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
+| `1 | top share | tail type` | 0.25 | 100 % |
+| `1 | varies (under 80 %) | tail type` | True | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.73 | 100 % |
+| `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
+| `1 | top share | wing configuration` | 0.76 | 100 % |
+| `1 | varies (under 80 %) | wing configuration` | True | 100 % |
+| `1 | top share | landing-gear type` | 0.58 | 100 % |
+| `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
+| `1 | top share | left-right symmetry` | 0.83 | 100 % |
+| `1 | varies (under 80 %) | left-right symmetry` | False | 100 % |
+| `1 | top share | fuselage shape` | 0.55 | 100 % |
+| `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
+| `1 | top share | booms present` | 0.54 | 100 % |
+| `1 | varies (under 80 %) | booms present` | True | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.25 | 100 % |
+| `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.47 | 100 % |
+| `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.53 | 100 % |
+| `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
+| `1 | dimensions that vary (count)` | 10 | 100 % |
+| `1 | dimensions read (count)` | 11 | 100 % |
+| `1 | dimensions that vary, landing gear left out (count)` | 9 | 100 % |
+| `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 1 | 100 % |
+| `1 | wing configuration, winged architectures read` | 6 | 100 % |
+| `2 | configurations | A` | 12 | 100 % |
+| `2 | effective number 1D | A` | 8.8 | 100 % |
+| `2 | effective number 2D | A` | 7.2 | 100 % |
+| `2 | largest share | A` | 0.218 | 100 % |
+| `2 | configurations | A·W·T` | 50 | 100 % |
+| `2 | effective number 1D | A·W·T` | 26.8 | 100 % |
+| `2 | effective number 2D | A·W·T` | 19.1 | 100 % |
+| `2 | largest share | A·W·T` | 0.12 | 100 % |
+| `2 | configurations | A·U` | 47 | 100 % |
+| `2 | effective number 1D | A·U` | 30.9 | 100 % |
+| `2 | effective number 2D | A·U` | 23.1 | 100 % |
+| `2 | largest share | A·U` | 0.093 | 100 % |
+| `3 | all designs | 1 share | A` | False | 100 % |
+| `3 | all designs | 1 share | A·W·T` | False | 100 % |
+| `3 | all designs | 1 share | A·U` | False | 100 % |
+| `4 | all designs | 1 share | F` | False | 100 % |
+| `3 | all designs | 2 balance | A` | True | 100 % |
+| `3 | all designs | 2 balance | A·W·T` | False | 100 % |
+| `3 | all designs | 2 balance | A·U` | False | 100 % |
+| `4 | all designs | 2 balance | F` | True | 100 % |
+| `3 | all designs | 3 disparity | A` | False | 100 % |
+| `3 | all designs | 3 disparity | A·W·T` | False | 100 % |
+| `3 | all designs | 3 disparity | A·U` | False | 100 % |
+| `4 | all designs | 3 disparity | F` | False | 100 % |
+| `3 | all designs | all three | A` | False | 100 % |
+| `3 | all designs | all three | A·W·T` | False | 100 % |
+| `3 | all designs | all three | A·U` | False | 100 % |
+| `4 | all designs | all three | F` | False | 100 % |
+| `3 | actively protected | 1 share | A` | False | 100 % |
+| `3 | actively protected | 1 share | A·W·T` | False | 100 % |
+| `3 | actively protected | 1 share | A·U` | False | 100 % |
+| `4 | actively protected | 1 share | F` | False | 100 % |
+| `3 | actively protected | 2 balance | A` | True | 100 % |
+| `3 | actively protected | 2 balance | A·W·T` | False | 100 % |
+| `3 | actively protected | 2 balance | A·U` | False | 100 % |
+| `4 | actively protected | 2 balance | F` | True | 100 % |
+| `3 | actively protected | 3 disparity | A` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·W·T` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·U` | False | 100 % |
+| `4 | actively protected | 3 disparity | F` | False | 100 % |
+| `3 | actively protected | all three | A` | False | 100 % |
+| `3 | actively protected | all three | A·W·T` | False | 100 % |
+| `3 | actively protected | all three | A·U` | False | 100 % |
+| `4 | actively protected | all three | F` | False | 100 % |
+| `3 | all designs | largest share | A` | 0.319 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 5.7 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 5.81 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | -0.0133 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0179 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.191 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 13.04 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 12.35 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0107 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0174 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.191 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.79 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 14.09 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | -0.0107 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0169 | 100 % |
+| `4 | all designs | F share 2020` | 0.391 | 100 % |
+| `4 | all designs | F above 50 % in 2020` | False | 100 % |
+| `4 | all designs | F share 2021` | 0.41700000000000004 | 100 % |
+| `4 | all designs | F above 50 % in 2021` | False | 100 % |
+| `4 | all designs | largest share | F` | 0.41700000000000004 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.53 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 4.86 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | -0.0133 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0179 | 100 % |
+| `3 | actively protected | largest share | A` | 0.35200000000000004 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 5.57 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 5.81 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | -0.0153 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0193 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.188 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 13.47 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 12.49 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0132 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0193 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.16699999999999998 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.66 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 14.05 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | -0.0132 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0186 | 100 % |
+| `4 | actively protected | F share 2020` | 0.426 | 100 % |
+| `4 | actively protected | F above 50 % in 2020` | False | 100 % |
+| `4 | actively protected | F share 2021` | 0.424 | 100 % |
+| `4 | actively protected | F above 50 % in 2021` | False | 100 % |
+| `4 | actively protected | largest share | F` | 0.426 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 4.39 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 4.85 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | -0.0153 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0193 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.3896 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.4444 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.3587 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.5608 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.4843 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
+| `8 | largest assignee left out` | Bell / Textron | 100 % |
+| `5 | rho | SLC` | 0.364 | 100 % |
+| `5 | p (Holm) | SLC` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.802 | 100 % |
+| `5 | p 2016-23 (Holm) | SLC` | 0.14886650520609468 | 100 % |
+| `5 | rho | TP` | -0.511 | 100 % |
+| `5 | p (Holm) | TP` | 0.38920513858183214 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TP` | False | 100 % |
-| `5 | rho 2016-23 | TP` | -0.286 | 100 % |
+| `5 | rho 2016-23 | TP` | -0.238 | 100 % |
 | `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
 | `5 | rho | CVT` | 0.123 | 100 % |
 | `5 | p (Holm) | CVT` | 1.0 | 100 % |
@@ -1887,109 +2594,114 @@ The value of every result in each replica of the three runs, with the number of 
 | `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
 | `5 | rho 2016-23 | CVT` | 0.429 | 100 % |
 | `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
-| `5 | rho | TW` | 0.056 | 100 % |
+| `5 | rho | TW` | -0.3 | 100 % |
 | `5 | p (Holm) | TW` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
-| `5 | rho 2016-23 | TW` | -0.548 | 100 % |
-| `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
-| `5 | rho | MR` | 0.155 | 100 % |
+| `5 | rho 2016-23 | TW` | -0.595 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 0.9562384491103407 | 100 % |
+| `5 | rho | MR` | 0.108 | 100 % |
 | `5 | p (Holm) | MR` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
 | `5 | rho 2016-23 | MR` | -0.476 | 100 % |
 | `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
-| `5 | rho | TF` | -0.042 | 51 % |
-| `5 | p (Holm) | TF` | 1.0 | 51 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 51 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 51 % |
-| `5 | rho 2016-23 | TF` | -0.587 | 51 % |
-| `5 | p 2016-23 (Holm) | TF` | 1.0 | 51 % |
-| `5 | rho | PTC` | 0.587 | 47 % |
-| `5 | p (Holm) | PTC` | 0.1504207946814264 | 47 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 47 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 47 % |
-| `5 | rho 2016-23 | PTC` | 0.262 | 47 % |
-| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 47 % |
-| `5 | architectures tested` | SLC,TP,CVT,TW,HB,MR,PFV,PTC,TF | 100 % |
-| `6 | rho | propulsors on booms in CVT` | 0.24 | 100 % |
-| `6 | p (Holm) | propulsors on booms in CVT` | 0.0885266343121827 | 100 % |
+| `5 | rho | TF` | -0.103 | 60 % |
+| `5 | p (Holm) | TF` | 1.0 | 60 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 60 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 60 % |
+| `5 | rho 2016-23 | TF` | -0.491 | 60 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 60 % |
+| `5 | rho | PTC` | 0.371 | 55 % |
+| `5 | p (Holm) | PTC` | 1.0 | 55 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 55 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 55 % |
+| `5 | rho 2016-23 | PTC` | -0.252 | 55 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 55 % |
+| `5 | architectures tested` | SLC,TP,CVT,HB,TW,MR,PFV,DS,TF | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.23 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.11020073251739929 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
 | `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
-| `6 | rho | ducted in CVT` | -0.18 | 100 % |
-| `6 | p (Holm) | ducted in CVT` | 0.1973907112356449 | 100 % |
+| `6 | rho | ducted in CVT` | -0.1 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 0.7155068732636771 | 100 % |
 | `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
 | `6 | sign | ducted in CVT` | -1 | 100 % |
-| `6 | rho | propulsors in TP` | 0.28 | 100 % |
-| `6 | p (Holm) | propulsors in TP` | 0.0046584296989155 | 100 % |
+| `6 | rho | propulsors in TP` | 0.35 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 0.0001596677292855264 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
 | `6 | sign | propulsors in TP` | 1 | 100 % |
-| `6 | rho | propulsors in CVT` | 0.13 | 100 % |
-| `6 | p (Holm) | propulsors in CVT` | 0.4831424137433929 | 100 % |
-| `6 | significant (Holm p < 0.05) | propulsors in CVT` | False | 100 % |
+| `6 | rho | propulsors in CVT` | 0.25 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.046695270352150875 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | True | 100 % |
 | `6 | sign | propulsors in CVT` | 1 | 100 % |
-| `7 | p | 2016-19` | 0.010529885181661 | 100 % |
-| `7 | p without the largest assignee | 2016-19` | 0.7167577328124192 | 100 % |
+| `7 | p | 2016-19` | 0.019947011073874355 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.687469825621305 | 100 % |
 | `7 | differ (p < 0.05) | 2016-19` | True | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
 | `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
-| `7 | p | 2020-23` | 0.122447587869312 | 100 % |
-| `7 | p without the largest assignee | 2020-23` | 0.5214167785475357 | 100 % |
+| `7 | p | 2020-23` | 0.17209662836205736 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.602882289356927 | 100 % |
 | `7 | differ (p < 0.05) | 2020-23` | False | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
 | `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 28 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 22 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 100 % |
-| `5 | p (Holm) | DS` | 1.0 | 28 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SRW` | False | 2 % |
+| `5 | p (Holm) | DS` | 0.866480164340293 | 22 % |
 | `5 | p (Holm) | HB` | 1.0 | 100 % |
 | `5 | p (Holm) | PFV` | 1.0 | 100 % |
-| `5 | p 2016-23 (Holm) | DS` | 1.0 | 28 % |
+| `5 | p (Holm) | SRW` | 1.0 | 2 % |
+| `5 | p 2016-23 (Holm) | DS` | 1.0 | 22 % |
 | `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
 | `5 | p 2016-23 (Holm) | PFV` | 1.0 | 100 % |
-| `5 | rho 2016-23 | DS` | 0.299 | 28 % |
-| `5 | rho 2016-23 | HB` | -0.563 | 100 % |
-| `5 | rho 2016-23 | PFV` | 0.167 | 100 % |
-| `5 | rho | DS` | 0.058 | 28 % |
-| `5 | rho | HB` | 0.097 | 100 % |
-| `5 | rho | PFV` | 0.142 | 100 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 28 % |
+| `5 | p 2016-23 (Holm) | SRW` | 1.0 | 2 % |
+| `5 | rho 2016-23 | DS` | 0.31 | 22 % |
+| `5 | rho 2016-23 | HB` | -0.419 | 100 % |
+| `5 | rho 2016-23 | PFV` | -0.024 | 100 % |
+| `5 | rho 2016-23 | SRW` | 0.072 | 2 % |
+| `5 | rho | DS` | 0.417 | 22 % |
+| `5 | rho | HB` | -0.028 | 100 % |
+| `5 | rho | PFV` | -0.094 | 100 % |
+| `5 | rho | SRW` | 0.399 | 2 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 22 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | False | 2 % |
 
-##### `reliability_replicas_20pc_10000perms.csv` (178.7 KB)
+##### `reliability_replicas_20pc_10000perms.csv` (184.6 KB)
 
-The value of every result in each replica of the three runs, with the number of codes, designs and architecture labels changed in that replica and the number of values that had no allowed alternative.
 
-**One row per:** replica
 
-**Depends on:** files 42 (perturbed), 41, 31 and 44 (kept as they are)
-
-120 rows · 231 columns
+120 rows · 234 columns
 
 | column | example | filled |
 |---|---|---|
 | `replica` | 0 | 100 % |
-| `codes changed` | 4460 | 100 % |
-| `designs changed` | 612 | 100 % |
-| `values with no allowed alternative` | 236 | 100 % |
-| `architecture labels changed` | 104 | 100 % |
-| `designs` | 621 | 100 % |
-| `seconds` | 2321.2 | 100 % |
+| `codes changed` | 4497 | 100 % |
+| `designs changed` | 607 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 215 | 100 % |
+| `architecture labels changed` | 116 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 2203.5 | 100 % |
 | `designs analysed` | 619 | 100 % |
 | `1 | top share | number of wings (winged designs)` | 0.58 | 100 % |
 | `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
-| `1 | top share | tail type` | 0.24 | 100 % |
+| `1 | top share | tail type` | 0.26 | 100 % |
 | `1 | varies (under 80 %) | tail type` | True | 100 % |
-| `1 | top share | fuselage motion hover to cruise` | 0.69 | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.7 | 100 % |
 | `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
-| `1 | top share | wing configuration` | 0.71 | 100 % |
+| `1 | top share | wing configuration` | 0.7 | 100 % |
 | `1 | varies (under 80 %) | wing configuration` | True | 100 % |
 | `1 | top share | landing-gear type` | 0.56 | 100 % |
 | `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
-| `1 | top share | left-right symmetry` | 0.78 | 100 % |
+| `1 | top share | left-right symmetry` | 0.76 | 100 % |
 | `1 | varies (under 80 %) | left-right symmetry` | True | 100 % |
-| `1 | top share | fuselage shape` | 0.54 | 100 % |
+| `1 | top share | fuselage shape` | 0.55 | 100 % |
 | `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
 | `1 | top share | booms present` | 0.54 | 100 % |
 | `1 | varies (under 80 %) | booms present` | True | 100 % |
@@ -2003,18 +2715,18 @@ The value of every result in each replica of the three runs, with the number of 
 | `1 | dimensions read (count)` | 11 | 100 % |
 | `1 | dimensions that vary, landing gear left out (count)` | 10 | 100 % |
 | `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
-| `1 | wing configuration fixed at 80 % (winged architectures)` | 0 | 100 % |
-| `1 | wing configuration, winged architectures read` | 6 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 1 | 100 % |
+| `1 | wing configuration, winged architectures read` | 7 | 100 % |
 | `2 | configurations | A` | 12 | 100 % |
-| `2 | effective number 1D | A` | 9.0 | 100 % |
-| `2 | effective number 2D | A` | 7.5 | 100 % |
-| `2 | largest share | A` | 0.21 | 100 % |
-| `2 | configurations | A·W·T` | 55 | 100 % |
-| `2 | effective number 1D | A·W·T` | 28.5 | 100 % |
-| `2 | effective number 2D | A·W·T` | 19.9 | 100 % |
-| `2 | largest share | A·W·T` | 0.114 | 100 % |
-| `2 | configurations | A·U` | 48 | 100 % |
-| `2 | effective number 1D | A·U` | 30.7 | 100 % |
+| `2 | effective number 1D | A` | 9.2 | 100 % |
+| `2 | effective number 2D | A` | 7.7 | 100 % |
+| `2 | largest share | A` | 0.202 | 100 % |
+| `2 | configurations | A·W·T` | 56 | 100 % |
+| `2 | effective number 1D | A·W·T` | 29.0 | 100 % |
+| `2 | effective number 2D | A·W·T` | 20.6 | 100 % |
+| `2 | largest share | A·W·T` | 0.104 | 100 % |
+| `2 | configurations | A·U` | 49 | 100 % |
+| `2 | effective number 1D | A·U` | 31.0 | 100 % |
 | `2 | effective number 2D | A·U` | 22.5 | 100 % |
 | `2 | largest share | A·U` | 0.089 | 100 % |
 | `3 | all designs | 1 share | A` | False | 100 % |
@@ -2049,87 +2761,87 @@ The value of every result in each replica of the three runs, with the number of 
 | `3 | actively protected | all three | A·W·T` | False | 100 % |
 | `3 | actively protected | all three | A·U` | False | 100 % |
 | `4 | actively protected | all three | F` | False | 100 % |
-| `3 | all designs | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | all designs | 2D 2020-23 | A` | 5.86 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A` | 5.99 | 100 % |
-| `3 | all designs | dQ 2020-23 | A` | -0.0048 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A` | -0.0148 | 100 % |
-| `3 | all designs | largest share | A·W·T` | 0.242 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·W·T` | 13.84 | 100 % |
-| `3 | all designs | 2D band low 2020-23 | A·W·T` | 12.71 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·W·T` | -0.0019 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0148 | 100 % |
-| `3 | all designs | largest share | A·U` | 0.158 | 100 % |
-| `3 | all designs | 2D 2020-23 | A·U` | 15.2 | 100 % |
+| `3 | all designs | largest share | A` | 0.304 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 6.07 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 6.17 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | 0.0034 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0144 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.235 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 13.96 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 13.06 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | 0.0059 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.0151 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.17600000000000002 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.66 | 100 % |
 | `3 | all designs | 2D band low 2020-23 | A·U` | 13.83 | 100 % |
-| `3 | all designs | dQ 2020-23 | A·U` | -0.0019 | 100 % |
-| `3 | all designs | dQ band low 2020-23 | A·U` | -0.015 | 100 % |
-| `4 | all designs | F share 2020` | 0.406 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | 0.0059 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0148 | 100 % |
+| `4 | all designs | F share 2020` | 0.377 | 100 % |
 | `4 | all designs | F above 50 % in 2020` | False | 100 % |
-| `4 | all designs | F share 2021` | 0.431 | 100 % |
+| `4 | all designs | F share 2021` | 0.444 | 100 % |
 | `4 | all designs | F above 50 % in 2021` | False | 100 % |
-| `4 | all designs | largest share | F` | 0.431 | 100 % |
-| `4 | all designs | 2D 2020-23 | F` | 4.75 | 100 % |
-| `4 | all designs | 2D band low 2020-23 | F` | 5.04 | 100 % |
-| `4 | all designs | dQ 2020-23 | F` | -0.0048 | 100 % |
-| `4 | all designs | dQ band low 2020-23 | F` | -0.0148 | 100 % |
-| `3 | actively protected | largest share | A` | 0.3329999999999999 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A` | 5.91 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A` | 6.05 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A` | -0.0034 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A` | -0.0165 | 100 % |
-| `3 | actively protected | largest share | A·W·T` | 0.175 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·W·T` | 14.32 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 13.08 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·W·T` | -0.0011 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0164 | 100 % |
-| `3 | actively protected | largest share | A·U` | 0.186 | 100 % |
-| `3 | actively protected | 2D 2020-23 | A·U` | 14.72 | 100 % |
-| `3 | actively protected | 2D band low 2020-23 | A·U` | 13.62 | 100 % |
-| `3 | actively protected | dQ 2020-23 | A·U` | -0.0011 | 100 % |
-| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0167 | 100 % |
-| `4 | actively protected | F share 2020` | 0.407 | 100 % |
+| `4 | all designs | largest share | F` | 0.444 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.99 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 5.23 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | 0.0034 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0144 | 100 % |
+| `3 | actively protected | largest share | A` | 0.322 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 6.04 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 6.13 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | 0.0035 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0159 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.172 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 14.39 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 13.22 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | 0.0056 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0169 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.188 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.05 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 13.49 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | 0.0056 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0159 | 100 % |
+| `4 | actively protected | F share 2020` | 0.389 | 100 % |
 | `4 | actively protected | F above 50 % in 2020` | False | 100 % |
-| `4 | actively protected | F share 2021` | 0.441 | 100 % |
+| `4 | actively protected | F share 2021` | 0.45799999999999996 | 100 % |
 | `4 | actively protected | F above 50 % in 2021` | False | 100 % |
-| `4 | actively protected | largest share | F` | 0.441 | 100 % |
-| `4 | actively protected | 2D 2020-23 | F` | 4.77 | 100 % |
-| `4 | actively protected | 2D band low 2020-23 | F` | 5.04 | 100 % |
-| `4 | actively protected | dQ 2020-23 | F` | -0.0034 | 100 % |
-| `4 | actively protected | dQ band low 2020-23 | F` | -0.0165 | 100 % |
-| `8 | F share 2020-23 | North America` | 0.3377 | 100 % |
-| `8 | F share 2020-23 | Europe` | 0.4603 | 100 % |
-| `8 | F share 2020-23 | Asia-Pacific` | 0.3696 | 100 % |
-| `8 | region x F 2020-23, p | all assignees` | 0.3116 | 100 % |
+| `4 | actively protected | largest share | F` | 0.45799999999999996 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 4.95 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 5.13 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | 0.0035 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0159 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.3506 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.4286 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.3478 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.537 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
-| `8 | region x F 2020-23, p | without the largest assignee` | 0.4494 | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.5963 | 100 % |
 | `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
 | `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
 | `8 | largest assignee left out` | Bell / Textron | 100 % |
-| `5 | rho | SLC` | 0.454 | 100 % |
-| `5 | p (Holm) | SLC` | 0.4626823503414608 | 100 % |
+| `5 | rho | SLC` | 0.529 | 100 % |
+| `5 | p (Holm) | SLC` | 0.2463631340431074 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
-| `5 | rho 2016-23 | SLC` | 0.429 | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.407 | 100 % |
 | `5 | p 2016-23 (Holm) | SLC` | 1.0 | 100 % |
-| `5 | rho | TP` | -0.788 | 100 % |
-| `5 | p (Holm) | TP` | 0.0023133274696732 | 100 % |
+| `5 | rho | TP` | -0.802 | 100 % |
+| `5 | p (Holm) | TP` | 0.0015002544794075307 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TP` | True | 100 % |
-| `5 | rho 2016-23 | TP` | -0.347 | 100 % |
+| `5 | rho 2016-23 | TP` | -0.252 | 100 % |
 | `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
-| `5 | rho | CVT` | 0.519 | 100 % |
-| `5 | p (Holm) | CVT` | 0.2772250511663884 | 100 % |
+| `5 | rho | CVT` | 0.516 | 100 % |
+| `5 | p (Holm) | CVT` | 0.2463631340431074 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | CVT` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
-| `5 | rho 2016-23 | CVT` | 0.524 | 100 % |
+| `5 | rho 2016-23 | CVT` | 0.357 | 100 % |
 | `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
-| `5 | rho | TW` | -0.112 | 100 % |
+| `5 | rho | TW` | -0.15 | 100 % |
 | `5 | p (Holm) | TW` | 1.0 | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
-| `5 | rho 2016-23 | TW` | -0.405 | 100 % |
+| `5 | rho 2016-23 | TW` | -0.214 | 100 % |
 | `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
 | `5 | rho | MR` | 0.418 | 100 % |
 | `5 | p (Holm) | MR` | 0.5345340197429737 | 100 % |
@@ -2137,71 +2849,314 @@ The value of every result in each replica of the three runs, with the number of 
 | `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
 | `5 | rho 2016-23 | MR` | -0.476 | 100 % |
 | `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
-| `5 | rho | TF` | 0.392 | 38 % |
-| `5 | p (Holm) | TF` | 0.8417449030891447 | 38 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 38 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 38 % |
-| `5 | rho 2016-23 | TF` | -0.5 | 38 % |
-| `5 | p 2016-23 (Holm) | TF` | 1.0 | 38 % |
-| `5 | rho | PTC` | 0.423 | 38 % |
-| `5 | p (Holm) | PTC` | 0.71735304701422 | 38 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 38 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 38 % |
-| `5 | rho 2016-23 | PTC` | -0.024 | 38 % |
-| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 38 % |
-| `5 | architectures tested` | SLC,TP,CVT,TW,HB,PFV,MR,DS | 100 % |
-| `6 | rho | propulsors on booms in CVT` | 0.16 | 100 % |
-| `6 | p (Holm) | propulsors on booms in CVT` | 0.4804172214789965 | 100 % |
+| `5 | rho | TF` | -0.007 | 37 % |
+| `5 | p (Holm) | TF` | 1.0 | 37 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 37 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 37 % |
+| `5 | rho 2016-23 | TF` | -0.31 | 37 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 37 % |
+| `5 | rho | PTC` | 0.472 | 40 % |
+| `5 | p (Holm) | PTC` | 0.5209168881038945 | 40 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 40 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 40 % |
+| `5 | rho 2016-23 | PTC` | 0.19 | 40 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 40 % |
+| `5 | architectures tested` | SLC,TP,CVT,HB,PFV,TW,MR,DS | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.14 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.530831361164269 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
 | `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
-| `6 | rho | ducted in CVT` | -0.14 | 100 % |
-| `6 | p (Holm) | ducted in CVT` | 0.4502157620578118 | 100 % |
+| `6 | rho | ducted in CVT` | -0.19 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 0.20448487752621866 | 100 % |
 | `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
 | `6 | sign | ducted in CVT` | -1 | 100 % |
-| `6 | rho | propulsors in TP` | 0.27 | 100 % |
-| `6 | p (Holm) | propulsors in TP` | 0.0087821744384061 | 100 % |
-| `6 | significant (Holm p < 0.05) | propulsors in TP` | True | 100 % |
+| `6 | rho | propulsors in TP` | 0.2 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 0.09343587474150736 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in TP` | False | 100 % |
 | `6 | sign | propulsors in TP` | 1 | 100 % |
-| `6 | rho | propulsors in CVT` | 0.1 | 100 % |
-| `6 | p (Holm) | propulsors in CVT` | 0.7347636606433923 | 100 % |
+| `6 | rho | propulsors in CVT` | 0.12 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.556836596240778 | 100 % |
 | `6 | significant (Holm p < 0.05) | propulsors in CVT` | False | 100 % |
 | `6 | sign | propulsors in CVT` | 1 | 100 % |
-| `7 | p | 2016-19` | 0.0973229348939697 | 100 % |
-| `7 | p without the largest assignee | 2016-19` | 0.9113211066556726 | 100 % |
+| `7 | p | 2016-19` | 0.12886472610955615 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.9200260230282765 | 100 % |
 | `7 | differ (p < 0.05) | 2016-19` | False | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
 | `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
-| `7 | p | 2020-23` | 0.0435912618287833 | 100 % |
-| `7 | p without the largest assignee | 2020-23` | 0.3050211995467272 | 100 % |
+| `7 | p | 2020-23` | 0.03573855179053557 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.25692062977107893 | 100 % |
 | `7 | differ (p < 0.05) | 2020-23` | True | 100 % |
 | `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
 | `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 66 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 61 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 100 % |
-| `5 | falls (rho < 0, Holm p < 0.05) | SRW` | False | 4 % |
-| `5 | p (Holm) | DS` | 1.0 | 66 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SRW` | False | 3 % |
+| `5 | p (Holm) | DS` | 1.0 | 61 % |
 | `5 | p (Holm) | HB` | 1.0 | 100 % |
 | `5 | p (Holm) | PFV` | 1.0 | 100 % |
-| `5 | p (Holm) | SRW` | 0.1519837902514126 | 4 % |
-| `5 | p 2016-23 (Holm) | DS` | 0.9562384491103408 | 66 % |
+| `5 | p (Holm) | SRW` | 1.0 | 3 % |
+| `5 | p 2016-23 (Holm) | DS` | 1.0 | 61 % |
 | `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
 | `5 | p 2016-23 (Holm) | PFV` | 1.0 | 100 % |
-| `5 | p 2016-23 (Holm) | SRW` | 1.0 | 4 % |
-| `5 | rho 2016-23 | DS` | 0.595 | 66 % |
-| `5 | rho 2016-23 | HB` | -0.381 | 100 % |
-| `5 | rho 2016-23 | PFV` | -0.143 | 100 % |
-| `5 | rho 2016-23 | SRW` | 0.262 | 4 % |
-| `5 | rho | DS` | 0.274 | 66 % |
-| `5 | rho | HB` | -0.102 | 100 % |
-| `5 | rho | PFV` | 0.073 | 100 % |
-| `5 | rho | SRW` | 0.568 | 4 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 66 % |
+| `5 | p 2016-23 (Holm) | SRW` | 1.0 | 3 % |
+| `5 | rho 2016-23 | DS` | 0.548 | 61 % |
+| `5 | rho 2016-23 | HB` | -0.071 | 100 % |
+| `5 | rho 2016-23 | PFV` | -0.347 | 100 % |
+| `5 | rho 2016-23 | SRW` | -0.084 | 3 % |
+| `5 | rho | DS` | 0.227 | 61 % |
+| `5 | rho | HB` | 0.013 | 100 % |
+| `5 | rho | PFV` | -0.173 | 100 % |
+| `5 | rho | SRW` | 0.163 | 3 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 61 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
 | `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 100 % |
-| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | False | 4 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | False | 3 % |
 
-##### `reliability_summary.csv` (22.8 KB)
+##### `reliability_replicas_20pc_1000perms.csv` (184.5 KB)
+
+
+
+120 rows · 234 columns
+
+| column | example | filled |
+|---|---|---|
+| `replica` | 0 | 100 % |
+| `codes changed` | 4497 | 100 % |
+| `designs changed` | 607 | 100 % |
+| `redraws` | 0 | 100 % |
+| `designs redrawn` | 0 | 100 % |
+| `designs kept after 20 redraws` | 0 | 100 % |
+| `values with no allowed alternative` | 215 | 100 % |
+| `architecture labels changed` | 116 | 100 % |
+| `designs` | 619 | 100 % |
+| `seconds` | 244.8 | 100 % |
+| `designs analysed` | 619 | 100 % |
+| `1 | top share | number of wings (winged designs)` | 0.58 | 100 % |
+| `1 | varies (under 80 %) | number of wings (winged designs)` | True | 100 % |
+| `1 | top share | tail type` | 0.26 | 100 % |
+| `1 | varies (under 80 %) | tail type` | True | 100 % |
+| `1 | top share | fuselage motion hover to cruise` | 0.7 | 100 % |
+| `1 | varies (under 80 %) | fuselage motion hover to cruise` | True | 100 % |
+| `1 | top share | wing configuration` | 0.7 | 100 % |
+| `1 | varies (under 80 %) | wing configuration` | True | 100 % |
+| `1 | top share | landing-gear type` | 0.56 | 100 % |
+| `1 | varies (under 80 %) | landing-gear type` | True | 100 % |
+| `1 | top share | left-right symmetry` | 0.76 | 100 % |
+| `1 | varies (under 80 %) | left-right symmetry` | True | 100 % |
+| `1 | top share | fuselage shape` | 0.55 | 100 % |
+| `1 | varies (under 80 %) | fuselage shape` | True | 100 % |
+| `1 | top share | booms present` | 0.54 | 100 % |
+| `1 | varies (under 80 %) | booms present` | True | 100 % |
+| `1 | top share | propulsor units per aircraft (band)` | 0.26 | 100 % |
+| `1 | varies (under 80 %) | propulsor units per aircraft (band)` | True | 100 % |
+| `1 | top share | places carrying propulsor units per aircraft` | 0.49 | 100 % |
+| `1 | varies (under 80 %) | places carrying propulsor units per aircraft` | True | 100 % |
+| `1 | top share | propulsor enclosure (any ducted)` | 0.6 | 100 % |
+| `1 | varies (under 80 %) | propulsor enclosure (any ducted)` | True | 100 % |
+| `1 | dimensions that vary (count)` | 11 | 100 % |
+| `1 | dimensions read (count)` | 11 | 100 % |
+| `1 | dimensions that vary, landing gear left out (count)` | 10 | 100 % |
+| `1 | dimensions read, landing gear left out (count)` | 10 | 100 % |
+| `1 | wing configuration fixed at 80 % (winged architectures)` | 1 | 100 % |
+| `1 | wing configuration, winged architectures read` | 7 | 100 % |
+| `2 | configurations | A` | 12 | 100 % |
+| `2 | effective number 1D | A` | 9.2 | 100 % |
+| `2 | effective number 2D | A` | 7.7 | 100 % |
+| `2 | largest share | A` | 0.202 | 100 % |
+| `2 | configurations | A·W·T` | 56 | 100 % |
+| `2 | effective number 1D | A·W·T` | 29.0 | 100 % |
+| `2 | effective number 2D | A·W·T` | 20.6 | 100 % |
+| `2 | largest share | A·W·T` | 0.104 | 100 % |
+| `2 | configurations | A·U` | 49 | 100 % |
+| `2 | effective number 1D | A·U` | 31.0 | 100 % |
+| `2 | effective number 2D | A·U` | 22.5 | 100 % |
+| `2 | largest share | A·U` | 0.089 | 100 % |
+| `3 | all designs | 1 share | A` | False | 100 % |
+| `3 | all designs | 1 share | A·W·T` | False | 100 % |
+| `3 | all designs | 1 share | A·U` | False | 100 % |
+| `4 | all designs | 1 share | F` | False | 100 % |
+| `3 | all designs | 2 balance | A` | True | 100 % |
+| `3 | all designs | 2 balance | A·W·T` | False | 100 % |
+| `3 | all designs | 2 balance | A·U` | False | 100 % |
+| `4 | all designs | 2 balance | F` | True | 100 % |
+| `3 | all designs | 3 disparity | A` | False | 100 % |
+| `3 | all designs | 3 disparity | A·W·T` | False | 100 % |
+| `3 | all designs | 3 disparity | A·U` | False | 100 % |
+| `4 | all designs | 3 disparity | F` | False | 100 % |
+| `3 | all designs | all three | A` | False | 100 % |
+| `3 | all designs | all three | A·W·T` | False | 100 % |
+| `3 | all designs | all three | A·U` | False | 100 % |
+| `4 | all designs | all three | F` | False | 100 % |
+| `3 | actively protected | 1 share | A` | False | 100 % |
+| `3 | actively protected | 1 share | A·W·T` | False | 100 % |
+| `3 | actively protected | 1 share | A·U` | False | 100 % |
+| `4 | actively protected | 1 share | F` | False | 100 % |
+| `3 | actively protected | 2 balance | A` | True | 100 % |
+| `3 | actively protected | 2 balance | A·W·T` | False | 100 % |
+| `3 | actively protected | 2 balance | A·U` | False | 100 % |
+| `4 | actively protected | 2 balance | F` | True | 100 % |
+| `3 | actively protected | 3 disparity | A` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·W·T` | False | 100 % |
+| `3 | actively protected | 3 disparity | A·U` | False | 100 % |
+| `4 | actively protected | 3 disparity | F` | False | 100 % |
+| `3 | actively protected | all three | A` | False | 100 % |
+| `3 | actively protected | all three | A·W·T` | False | 100 % |
+| `3 | actively protected | all three | A·U` | False | 100 % |
+| `4 | actively protected | all three | F` | False | 100 % |
+| `3 | all designs | largest share | A` | 0.304 | 100 % |
+| `3 | all designs | 2D 2020-23 | A` | 6.07 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A` | 6.19 | 100 % |
+| `3 | all designs | dQ 2020-23 | A` | 0.0034 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A` | -0.0134 | 100 % |
+| `3 | all designs | largest share | A·W·T` | 0.235 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·W·T` | 13.96 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·W·T` | 13.04 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·W·T` | 0.0059 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·W·T` | -0.014 | 100 % |
+| `3 | all designs | largest share | A·U` | 0.17600000000000002 | 100 % |
+| `3 | all designs | 2D 2020-23 | A·U` | 15.66 | 100 % |
+| `3 | all designs | 2D band low 2020-23 | A·U` | 13.87 | 100 % |
+| `3 | all designs | dQ 2020-23 | A·U` | 0.0059 | 100 % |
+| `3 | all designs | dQ band low 2020-23 | A·U` | -0.0135 | 100 % |
+| `4 | all designs | F share 2020` | 0.377 | 100 % |
+| `4 | all designs | F above 50 % in 2020` | False | 100 % |
+| `4 | all designs | F share 2021` | 0.444 | 100 % |
+| `4 | all designs | F above 50 % in 2021` | False | 100 % |
+| `4 | all designs | largest share | F` | 0.444 | 100 % |
+| `4 | all designs | 2D 2020-23 | F` | 4.99 | 100 % |
+| `4 | all designs | 2D band low 2020-23 | F` | 5.21 | 100 % |
+| `4 | all designs | dQ 2020-23 | F` | 0.0034 | 100 % |
+| `4 | all designs | dQ band low 2020-23 | F` | -0.0134 | 100 % |
+| `3 | actively protected | largest share | A` | 0.322 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A` | 6.04 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A` | 6.12 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A` | 0.0035 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A` | -0.0153 | 100 % |
+| `3 | actively protected | largest share | A·W·T` | 0.172 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·W·T` | 14.39 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·W·T` | 13.21 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·W·T` | 0.0056 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·W·T` | -0.0168 | 100 % |
+| `3 | actively protected | largest share | A·U` | 0.188 | 100 % |
+| `3 | actively protected | 2D 2020-23 | A·U` | 15.05 | 100 % |
+| `3 | actively protected | 2D band low 2020-23 | A·U` | 13.55 | 100 % |
+| `3 | actively protected | dQ 2020-23 | A·U` | 0.0056 | 100 % |
+| `3 | actively protected | dQ band low 2020-23 | A·U` | -0.0152 | 100 % |
+| `4 | actively protected | F share 2020` | 0.389 | 100 % |
+| `4 | actively protected | F above 50 % in 2020` | False | 100 % |
+| `4 | actively protected | F share 2021` | 0.45799999999999996 | 100 % |
+| `4 | actively protected | F above 50 % in 2021` | False | 100 % |
+| `4 | actively protected | largest share | F` | 0.45799999999999996 | 100 % |
+| `4 | actively protected | 2D 2020-23 | F` | 4.95 | 100 % |
+| `4 | actively protected | 2D band low 2020-23 | F` | 5.08 | 100 % |
+| `4 | actively protected | dQ 2020-23 | F` | 0.0035 | 100 % |
+| `4 | actively protected | dQ band low 2020-23 | F` | -0.0153 | 100 % |
+| `8 | F share 2020-23 | North America` | 0.3506 | 100 % |
+| `8 | F share 2020-23 | Europe` | 0.4286 | 100 % |
+| `8 | F share 2020-23 | Asia-Pacific` | 0.3478 | 100 % |
+| `8 | region x F 2020-23, p | all assignees` | 0.537 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | all assignees` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | all assignees` | False | 100 % |
+| `8 | region x F 2020-23, p | without the largest assignee` | 0.5963 | 100 % |
+| `8 | region x F 2020-23, p (Holm) | without the largest assignee` | 1.0 | 100 % |
+| `8 | regions differ 2020-23 (p < 0.05) | without the largest assignee` | False | 100 % |
+| `8 | largest assignee left out` | Bell / Textron | 100 % |
+| `5 | rho | SLC` | 0.529 | 100 % |
+| `5 | p (Holm) | SLC` | 0.2463631340431074 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SLC` | False | 100 % |
+| `5 | rho 2016-23 | SLC` | 0.407 | 100 % |
+| `5 | p 2016-23 (Holm) | SLC` | 1.0 | 100 % |
+| `5 | rho | TP` | -0.802 | 100 % |
+| `5 | p (Holm) | TP` | 0.0015002544794075307 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TP` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TP` | True | 100 % |
+| `5 | rho 2016-23 | TP` | -0.252 | 100 % |
+| `5 | p 2016-23 (Holm) | TP` | 1.0 | 100 % |
+| `5 | rho | CVT` | 0.516 | 100 % |
+| `5 | p (Holm) | CVT` | 0.2463631340431074 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | CVT` | False | 100 % |
+| `5 | rho 2016-23 | CVT` | 0.357 | 100 % |
+| `5 | p 2016-23 (Holm) | CVT` | 1.0 | 100 % |
+| `5 | rho | TW` | -0.15 | 100 % |
+| `5 | p (Holm) | TW` | 1.0 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TW` | False | 100 % |
+| `5 | rho 2016-23 | TW` | -0.214 | 100 % |
+| `5 | p 2016-23 (Holm) | TW` | 1.0 | 100 % |
+| `5 | rho | MR` | 0.418 | 100 % |
+| `5 | p (Holm) | MR` | 0.5345340197429737 | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | MR` | False | 100 % |
+| `5 | rho 2016-23 | MR` | -0.476 | 100 % |
+| `5 | p 2016-23 (Holm) | MR` | 1.0 | 100 % |
+| `5 | rho | TF` | -0.007 | 37 % |
+| `5 | p (Holm) | TF` | 1.0 | 37 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | TF` | False | 37 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | TF` | False | 37 % |
+| `5 | rho 2016-23 | TF` | -0.31 | 37 % |
+| `5 | p 2016-23 (Holm) | TF` | 1.0 | 37 % |
+| `5 | rho | PTC` | 0.472 | 40 % |
+| `5 | p (Holm) | PTC` | 0.5209168881038945 | 40 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PTC` | False | 40 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PTC` | False | 40 % |
+| `5 | rho 2016-23 | PTC` | 0.19 | 40 % |
+| `5 | p 2016-23 (Holm) | PTC` | 1.0 | 40 % |
+| `5 | architectures tested` | SLC,TP,CVT,HB,PFV,TW,MR,DS | 100 % |
+| `6 | rho | propulsors on booms in CVT` | 0.14 | 100 % |
+| `6 | p (Holm) | propulsors on booms in CVT` | 0.530831361164269 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors on booms in CVT` | False | 100 % |
+| `6 | sign | propulsors on booms in CVT` | 1 | 100 % |
+| `6 | rho | ducted in CVT` | -0.19 | 100 % |
+| `6 | p (Holm) | ducted in CVT` | 0.20448487752621866 | 100 % |
+| `6 | significant (Holm p < 0.05) | ducted in CVT` | False | 100 % |
+| `6 | sign | ducted in CVT` | -1 | 100 % |
+| `6 | rho | propulsors in TP` | 0.2 | 100 % |
+| `6 | p (Holm) | propulsors in TP` | 0.09343587474150736 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in TP` | False | 100 % |
+| `6 | sign | propulsors in TP` | 1 | 100 % |
+| `6 | rho | propulsors in CVT` | 0.12 | 100 % |
+| `6 | p (Holm) | propulsors in CVT` | 0.556836596240778 | 100 % |
+| `6 | significant (Holm p < 0.05) | propulsors in CVT` | False | 100 % |
+| `6 | sign | propulsors in CVT` | 1 | 100 % |
+| `7 | p | 2016-19` | 0.12886472610955615 | 100 % |
+| `7 | p without the largest assignee | 2016-19` | 0.9200260230282765 | 100 % |
+| `7 | differ (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2016-19` | False | 100 % |
+| `7 | largest returning assignee | 2016-19` | Bell / Textron | 100 % |
+| `7 | p | 2020-23` | 0.03573855179053557 | 100 % |
+| `7 | p without the largest assignee | 2020-23` | 0.25692062977107893 | 100 % |
+| `7 | differ (p < 0.05) | 2020-23` | True | 100 % |
+| `7 | differ without the largest (p < 0.05) | 2020-23` | False | 100 % |
+| `7 | largest returning assignee | 2020-23` | Bell / Textron | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | DS` | False | 61 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | PFV` | False | 100 % |
+| `5 | falls (rho < 0, Holm p < 0.05) | SRW` | False | 3 % |
+| `5 | p (Holm) | DS` | 1.0 | 61 % |
+| `5 | p (Holm) | HB` | 1.0 | 100 % |
+| `5 | p (Holm) | PFV` | 1.0 | 100 % |
+| `5 | p (Holm) | SRW` | 1.0 | 3 % |
+| `5 | p 2016-23 (Holm) | DS` | 1.0 | 61 % |
+| `5 | p 2016-23 (Holm) | HB` | 1.0 | 100 % |
+| `5 | p 2016-23 (Holm) | PFV` | 1.0 | 100 % |
+| `5 | p 2016-23 (Holm) | SRW` | 1.0 | 3 % |
+| `5 | rho 2016-23 | DS` | 0.548 | 61 % |
+| `5 | rho 2016-23 | HB` | -0.071 | 100 % |
+| `5 | rho 2016-23 | PFV` | -0.347 | 100 % |
+| `5 | rho 2016-23 | SRW` | -0.084 | 3 % |
+| `5 | rho | DS` | 0.227 | 61 % |
+| `5 | rho | HB` | 0.013 | 100 % |
+| `5 | rho | PFV` | -0.173 | 100 % |
+| `5 | rho | SRW` | 0.163 | 3 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | DS` | False | 61 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | HB` | False | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | PFV` | False | 100 % |
+| `5 | rises (rho > 0, Holm p < 0.05) | SRW` | False | 3 % |
+
+##### `reliability_summary.csv` (23.5 KB)
 
 For each result of the analysis: its original value and how it behaves when 15 % of the coded values are replaced by random errors (1 000 replicas, 1 000 permutations per band). Each replaced value is drawn at random from the values that break no coding lock given the other codes of the same aircraft; when no such value exists the original stays. Median, 5th and 95th percentile, share of replicas where it changes or holds, with Wilson 95 % intervals.
 
@@ -2224,20 +3179,16 @@ For each result of the analysis: its original value and how it behaves when 15 %
 | `95th percentile` | 619.0 | 62 % |
 | `share of replicas where it changes` | 0.0 | 38 % |
 | `share of replicas where it holds` | 1.0 | 36 % |
-| `holds, Wilson 95 % low` | 0.996173241454306 | 36 % |
+| `holds, Wilson 95 % low` | 0.9961732414543059 | 36 % |
 | `holds, Wilson 95 % high` | 1.0 | 36 % |
 | `share of replicas with the original verdict` | 1.0 | 36 % |
-| `original verdict, Wilson 95 % low` | 0.996173241454306 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9961732414543059 | 36 % |
 | `original verdict, Wilson 95 % high` | 1.0 | 36 % |
 | `share of replicas with the original value` | 1.0 | 2 % |
 
-##### `reliability_summary_15pc_10000perms.csv` (22.8 KB)
+##### `reliability_summary_05pc_10000perms.csv` (23.6 KB)
 
-The same table for 120 replicas with 10 000 permutations per band, at an error rate of 15 % and of 20 % per coded value.
 
-**One row per:** result of the analysis
-
-**Depends on:** files 42 (perturbed), 41, 31 and 44 (kept as they are)
 
 200 rows · 17 columns
 
@@ -2254,20 +3205,16 @@ The same table for 120 replicas with 10 000 permutations per band, at an error r
 | `95th percentile` | 619.0 | 62 % |
 | `share of replicas where it changes` | 0.0 | 38 % |
 | `share of replicas where it holds` | 1.0 | 36 % |
-| `holds, Wilson 95 % low` | 0.9689808331071252 | 36 % |
-| `holds, Wilson 95 % high` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
 | `share of replicas with the original verdict` | 1.0 | 36 % |
-| `original verdict, Wilson 95 % low` | 0.9689808331071252 | 36 % |
-| `original verdict, Wilson 95 % high` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
 | `share of replicas with the original value` | 1.0 | 2 % |
 
-##### `reliability_summary_20pc_10000perms.csv` (22.5 KB)
+##### `reliability_summary_10pc_10000perms.csv` (23.5 KB)
 
-The same table for 120 replicas with 10 000 permutations per band, at an error rate of 15 % and of 20 % per coded value.
 
-**One row per:** result of the analysis
-
-**Depends on:** files 42 (perturbed), 41, 31 and 44 (kept as they are)
 
 200 rows · 17 columns
 
@@ -2284,16 +3231,120 @@ The same table for 120 replicas with 10 000 permutations per band, at an error r
 | `95th percentile` | 619.0 | 62 % |
 | `share of replicas where it changes` | 0.0 | 38 % |
 | `share of replicas where it holds` | 1.0 | 36 % |
-| `holds, Wilson 95 % low` | 0.9689808331071252 | 36 % |
-| `holds, Wilson 95 % high` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
 | `share of replicas with the original verdict` | 1.0 | 36 % |
-| `original verdict, Wilson 95 % low` | 0.9689808331071252 | 36 % |
-| `original verdict, Wilson 95 % high` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original value` | 1.0 | 2 % |
+
+##### `reliability_summary_10pc_1000perms.csv` (23.5 KB)
+
+
+
+200 rows · 17 columns
+
+| column | example | filled |
+|---|---|---|
+| `result` | 0 | 100 % |
+| `key` | designs analysed | 100 % |
+| `original value` | 619 | 100 % |
+| `replicas` | 120 | 100 % |
+| `replicas where it is computed` | 120 | 100 % |
+| `kind` | number | 100 % |
+| `median` | 619.0 | 62 % |
+| `5th percentile` | 619.0 | 62 % |
+| `95th percentile` | 619.0 | 62 % |
+| `share of replicas where it changes` | 0.0 | 38 % |
+| `share of replicas where it holds` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original verdict` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original value` | 1.0 | 2 % |
+
+##### `reliability_summary_15pc_10000perms.csv` (24.2 KB)
+
+
+
+200 rows · 17 columns
+
+| column | example | filled |
+|---|---|---|
+| `result` | 0 | 100 % |
+| `key` | designs analysed | 100 % |
+| `original value` | 619 | 100 % |
+| `replicas` | 120 | 100 % |
+| `replicas where it is computed` | 120 | 100 % |
+| `kind` | number | 100 % |
+| `median` | 619.0 | 62 % |
+| `5th percentile` | 619.0 | 62 % |
+| `95th percentile` | 619.0 | 62 % |
+| `share of replicas where it changes` | 0.0 | 38 % |
+| `share of replicas where it holds` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original verdict` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original value` | 1.0 | 2 % |
+
+##### `reliability_summary_20pc_10000perms.csv` (23.5 KB)
+
+
+
+200 rows · 17 columns
+
+| column | example | filled |
+|---|---|---|
+| `result` | 0 | 100 % |
+| `key` | designs analysed | 100 % |
+| `original value` | 619 | 100 % |
+| `replicas` | 120 | 100 % |
+| `replicas where it is computed` | 120 | 100 % |
+| `kind` | number | 100 % |
+| `median` | 619.0 | 62 % |
+| `5th percentile` | 619.0 | 62 % |
+| `95th percentile` | 619.0 | 62 % |
+| `share of replicas where it changes` | 0.0 | 38 % |
+| `share of replicas where it holds` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original verdict` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original value` | 1.0 | 2 % |
+
+##### `reliability_summary_20pc_1000perms.csv` (23.5 KB)
+
+
+
+200 rows · 17 columns
+
+| column | example | filled |
+|---|---|---|
+| `result` | 0 | 100 % |
+| `key` | designs analysed | 100 % |
+| `original value` | 619 | 100 % |
+| `replicas` | 120 | 100 % |
+| `replicas where it is computed` | 120 | 100 % |
+| `kind` | number | 100 % |
+| `median` | 619.0 | 62 % |
+| `5th percentile` | 619.0 | 62 % |
+| `95th percentile` | 619.0 | 62 % |
+| `share of replicas where it changes` | 0.0 | 38 % |
+| `share of replicas where it holds` | 1.0 | 36 % |
+| `holds, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `holds, Wilson 95 % high` | 0.9999999999999999 | 36 % |
+| `share of replicas with the original verdict` | 1.0 | 36 % |
+| `original verdict, Wilson 95 % low` | 0.9689808331071251 | 36 % |
+| `original verdict, Wilson 95 % high` | 0.9999999999999999 | 36 % |
 | `share of replicas with the original value` | 1.0 | 2 % |
 
 #### `07_results/72_weight_sensitivity/`
 
-Sensitivity of the dominant-design test to the weights of its third condition: the 1 000 weight draws (`weight_draws_1000.csv`), test 1 (`test1_*`, with its figure) and test 2 (`test2_*`). `test2_architecture_kept.csv` gives family F against its two earliest cohorts with the architecture weight kept and with it set to 0 (the setting of test 2). Each summary table states the number of designs used. The analyses use 619 of the 621 designs of file 45. The two left out, `CN109263914A_ad1` and `CN109263949A_ad1` (Shenfeng Aviation), have no architecture code in file 42.
+Sensitivity of the dominant-design test to the weights of its third condition: the 1 000 weight draws (`weight_draws_1000.csv`), test 1 (`test1_*`, with its figure) and test 2 (`test2_*`). `test2_architecture_kept.csv` gives family F against its two earliest cohorts with the architecture weight kept and with it set to 0 (the setting of test 2). Each summary table states the number of designs used. The analyses use the 619 designs of file 45.
 
 ##### `test1_draws.csv` (1.7 MB)
 
@@ -2548,6 +3599,107 @@ How far the architecture of the 97 designs that carry a public aircraft name agr
 | `95 % interval` | 0.83–0.94 | 100 % |
 | `Cohen's kappa` | 0.87 | 100 % |
 | `the disagreements` | the patent describes another architecture than the one the firm built… | 100 % |
+
+#### `07_results/74_parameter_sweep/`
+
+
+
+##### `balance_by_rarefaction_size.csv` (7.0 KB)
+
+Effective number of configurations and the lower edge of its permutation band (10 000 permutations) when each period is rarefied to 30, 40 or 50 designs, for every level, base and period.
+
+**One row per:** level, base, period and size
+
+**Depends on:** files 42, 41 and 31
+
+120 rows · 7 columns
+
+| column | example | filled |
+|---|---|---|
+| `level` | A | 100 % |
+| `base` | all designs | 100 % |
+| `period` | 2012-15 | 100 % |
+| `rarefied to designs` | 30 | 100 % |
+| `effective number of configurations (2D)` | 4.82 | 100 % |
+| `lower edge of the 95 % permutation band` | 4.02 | 100 % |
+| `below the band` | False | 100 % |
+
+##### `levels_of_description_compared.csv` (661 B)
+
+The nine levels of description compared: configurations, configurations with one design, effective number, largest share and the number of the four screens passed. Initials: A architecture, W number of wings, T whether any propulsor tilts, U propulsor number interval, B presence of booms, Bn number of booms, E tail type.
+
+**One row per:** level
+
+**Depends on:** files 42, 41 and 31
+
+9 rows · 9 columns
+
+| column | example | filled |
+|---|---|---|
+| `level` | A | 100 % |
+| `kept` | True | 100 % |
+| `designs` | 619 | 100 % |
+| `configurations` | 12 | 100 % |
+| `configurations with one design` | 0 | 100 % |
+| `effective number of configurations (2D, not rarefied)` | 5.7 | 100 % |
+| `share of the largest configuration` | 0.258 | 100 % |
+| `share of designs in configurations of five or more` | 0.994 | 100 % |
+| `screens passed` | 3 of 4 | 100 % |
+
+##### `share_by_window_length.csv` (1.1 KB)
+
+The share condition when it asks for two, three or four consecutive years above 50 %, per level and base.
+
+**One row per:** level, base and window length
+
+**Depends on:** files 42, 41 and 31
+
+24 rows · 7 columns
+
+| column | example | filled |
+|---|---|---|
+| `level` | A | 100 % |
+| `base` | all designs | 100 % |
+| `consecutive years required` | 2 | 100 % |
+| `years read` | 9 | 100 % |
+| `years above 50 %` | 2021 | 25 % |
+| `years in which condition 1 is met` | 2020, 2021 | 4 % |
+| `condition 1 met` | False | 100 % |
+
+##### `variety_by_threshold.csv` (609 B)
+
+The ten dimensions answered for at least 500 designs, with the share of their most common option and whether each varies at a variety threshold of 70, 80 or 90 %; and the number of winged architectures with 20 or more designs in which the wing configuration is fixed at each threshold.
+
+**One row per:** dimension; threshold
+
+**Depends on:** files 42, 41 and 31
+
+10 rows · 6 columns
+
+| column | example | filled |
+|---|---|---|
+| `dimension` | number of wings (winged designs) | 100 % |
+| `designs answering` | 540 | 100 % |
+| `share of the most common option` | 0.65 | 100 % |
+| `varies at 70 %` | True | 100 % |
+| `varies at 80 %` | True | 100 % |
+| `varies at 90 %` | True | 100 % |
+
+##### `wing_configuration_fixed_by_threshold.csv` (123 B)
+
+The ten dimensions answered for at least 500 designs, with the share of their most common option and whether each varies at a variety threshold of 70, 80 or 90 %; and the number of winged architectures with 20 or more designs in which the wing configuration is fixed at each threshold.
+
+**One row per:** dimension; threshold
+
+**Depends on:** files 42, 41 and 31
+
+3 rows · 3 columns
+
+| column | example | filled |
+|---|---|---|
+| `variety threshold` | 0.7 | 100 % |
+| `winged architectures read` | 6 | 100 % |
+| `winged architectures with the wing configuration fixed` | 6 | 100 % |
 
 ### `data_dictionary.csv` (91.7 KB)
 

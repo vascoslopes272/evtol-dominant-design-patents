@@ -32,7 +32,7 @@ CSV = NUM / "pending_csv"
 CSV.mkdir(parents=True, exist_ok=True)
 SCRIPT = "2_analysis/scripts/40_pending_block_A.py"
 RUNS = {"allowed-values rule, 15 %, 10 000 perms": REPO / "results/31_label_reliability/d619_r15_p10000/replicas.jsonl",
-        "allowed-values rule, 20 %, 10 000 perms": REPO / "results/31_label_reliability/allowed_r20_p10000/replicas.jsonl",
+        "allowed-values rule, 20 %, 10 000 perms": REPO / "results/31_label_reliability/d619_r20_p10000/replicas.jsonl",
         "first version (redraw whole design), 15 %, 10 000 perms": REPO / "results/31_label_reliability/r15_p10000/replicas.jsonl"}
 REFJ = REPO / "results/31_label_reliability/d619_r15_p1000_n1000/replicas.jsonl"      # 1 000 replicas, allowed-values rule, 1 000 permutations
 W1 = DS / "07_results/72_weight_sensitivity/test1_summary.csv"

@@ -61,3 +61,27 @@ Values from 120 replicas with 10 000 permutations (`results/31_label_reliability
 Unchanged: no level shows the three conditions together in any copy; no configuration of A, A·W·T or A·U holds more than half; 49 % and 57 % in 2020 and 2021.
 
 Supplementary S5: refill its coding-error values from the two new `summary.csv` files (120 × 10 000 and `d619_r15_p1000_n1000`).
+
+## Supplementary, after the rerun on the 619 designs
+
+Source: `results/2_analysis/pending_numbers/pending_csv/`.
+
+| Where (CSV) | Before | Now |
+|---|---|---|
+| Table S1, answering designs (D13a) | number of wings 542; tail type 594; fuselage motion 596; wing configuration 537; landing gear 596; symmetry 621; fuselage shape 597; booms 621 | 540; 593; 595; 536; 595; 619; 596; 619 |
+| Table S1, most common fuselage shape share (D13a) | 0.64 | 0.65 |
+| Table S1, answer rate of Wing Architecture and Empennage Type (D13b) | 0.86; 0.95 | 0.87; 0.96 |
+| Asia-Pacific share 2016-19 (D11a) | 38 of 213 | 36 of 211 |
+| Level step of 2016, patents (D12a) | 3.30 | 3.29 (still "3.3-fold") |
+| Jump at the 2016 turning point (D12b) | 3.45 | 3.43 |
+| Share of patent families that carry an approved aircraft (D2_17) | 32.95 % | 32.82 % |
+| Two regional Spearman rows, S3.4 (D20) | n 130, rho ∓0.044, p 0.62 | n 129, rho ∓0.051, p 0.56 |
+| Coding error, 15 %, 10 000 permutations (A1 to A4) | earlier run | take the new values from the CSVs |
+
+Unchanged: weight sensitivity, family F tables and trends inside F, rarefaction 30/40/50, share window, entrants.
+
+## Coding-error rates 5, 10, 15 and 20 %
+
+Runs: 5 % `allowed_r05_p10000`; 10 % `d619_r10_p1000`; 15 % `d619_r15_p10000`; 20 % `d619_r20_p1000` (10 % and 20 % at 10 000 permutations still running). At every rate no level of A, A·W·T or A·U meets the share condition or all three conditions in any copy.
+
+Section 4.4, last paragraph: it lists "runs of the coding simulation at lower rates" as future work. Remove that if 5 % and 10 % are reported.

@@ -1,12 +1,12 @@
 {
  "ap_1619": {
-  "num": 38,
-  "den": 213,
-  "share": 0.1784037558685446
+  "num": 36,
+  "den": 211,
+  "share": 0.17061611374407584
  },
  "ap_1619_three_regions_den": {
-  "den": 206,
-  "share": 0.18446601941747573
+  "den": 204,
+  "share": 0.17647058823529413
  },
  "ap_1619_with_architecture": {
   "num": 36,
@@ -14,7 +14,7 @@
  },
  "p90_lag_unrounded": 3.0,
  "p90_lag_yaml": 3,
- "lag_patents_n": 540,
+ "lag_patents_n": 538,
  "lag_by_region": [
   {
    "region": "North America",
@@ -24,7 +24,7 @@
   },
   {
    "region": "Asia-Pacific",
-   "patents": 164,
+   "patents": 162,
    "median lag": 1.0,
    "90th percentile": 3.0
   },
@@ -70,12 +70,12 @@
  "snapshot_fraction": 0.43561643835616437,
  "lag_distribution_2016_21": {
   "0": 42,
-  "1": 140,
+  "1": 138,
   "2": 107,
   "3": 47,
   "4": 9
  },
- "ref_n": 345,
+ "ref_n": 343,
  "freeze_lag_corrected_2023": [
   {
    "priority year": 2023,
@@ -83,7 +83,7 @@
    "visible at the snapshot (%)": 88.9,
    "estimated not yet published": 6.0,
    "designs expected after correction": 54.0,
-   "check: sum of per-region corrections": 55.6
+   "check: sum of per-region corrections": 55.7
   }
  ],
  "level_step": [
@@ -94,9 +94,9 @@
    "break year": 2016.0,
    "break low": 2016.0,
    "break high": 2017.0,
-   "level step (factor)": 3.3,
+   "level step (factor)": 3.29,
    "step low": 2.12,
-   "step high": 4.89
+   "step high": 4.84
   },
   {
    "series": "aeronautics (CPC B64)",
@@ -138,9 +138,9 @@
    "break year": 2016.0,
    "break low": 2016.0,
    "break high": 2016.0,
-   "level step (factor)": 3.52,
-   "step low": 2.39,
-   "step high": 5.26
+   "level step (factor)": 3.5,
+   "step low": 2.37,
+   "step high": 5.2
   },
   {
    "series": "aeronautics (CPC B64)",
@@ -180,24 +180,24 @@
   {
    "series": "representative patents",
    "break": 2016,
-   "jump factor (unrounded)": 3.4462627925077807,
-   "share of resampled fits": 0.914,
+   "jump factor (unrounded)": 3.428543630731179,
+   "share of resampled fits": 0.9135,
    "low": 2015,
    "high": 2018
   },
   {
    "series": "unique aircraft",
    "break": 2017,
-   "jump factor (unrounded)": 1.8344615973286387,
-   "share of resampled fits": 0.226,
+   "jump factor (unrounded)": 1.8150068801944168,
+   "share of resampled fits": 0.225,
    "low": 2010,
    "high": 2020
   },
   {
    "series": "aircraft per 1 000 B64",
    "break": 2013,
-   "jump factor (unrounded)": 0.4877706190851463,
-   "share of resampled fits": 0.184,
+   "jump factor (unrounded)": 0.48641443668298623,
+   "share of resampled fits": 0.1855,
    "low": 2009,
    "high": 2020
   }

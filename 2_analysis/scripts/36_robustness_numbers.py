@@ -34,7 +34,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "3_robustness" / "31_label_reliability" / "src"))
 DS_ROOT = Path(os.environ.get("EVTOL_DATASET", _DS))
 OUT = Path(os.environ.get("SUPP_OUT", _SUPP)) / "supplementary_csv"
-JSONL = REPO / "results" / "31_label_reliability" / os.environ.get("RUN_TAG", "allowed_r15_p10000") / "replicas.jsonl"
+JSONL = REPO / "results" / "31_label_reliability" / os.environ.get("RUN_TAG", "d619_r15_p10000") / "replicas.jsonl"
 REF = DS_ROOT / "07_results" / "71_label_reliability" / "reliability_replicas.csv"
 SEED = 20261118
 LEVELS = ["A", "A·W·T", "A·U", "F"]

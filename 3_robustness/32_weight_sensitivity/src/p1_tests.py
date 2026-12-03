@@ -48,6 +48,11 @@ def weight_draws() -> pd.DataFrame:
     """The 1 000 x 15 factors exp(N(0, 0.35^2)), made once with seed 42 and saved; read back afterwards. A file that exists is
     never overwritten; its log must name the same seed, sigma and count."""
     log = DRAWS_FILE.with_suffix(".json")
+    if DRAWS_FILE.exists() and not log.exists():    # the public dataset has the draws without their log: check them against the seed
+        t = pd.read_csv(DRAWS_FILE, index_col="draw")
+        f = np.exp(np.random.default_rng(DRAW_SEED).normal(0.0, DRAW_SIGMA, size=(N_DRAWS, len(ws.DIMS))))
+        assert t.shape == f.shape and np.allclose(t[ws.DIMS].to_numpy(), f), f"{DRAWS_FILE} does not hold the draws of seed {DRAW_SEED}"
+        return t
     if DRAWS_FILE.exists():
         meta = json.loads(log.read_text(encoding="utf-8"))
         assert (meta["seed"], meta["sigma"], meta["draws"]) == (DRAW_SEED, DRAW_SIGMA, N_DRAWS), f"{DRAWS_FILE} was made with {meta}"

@@ -48,3 +48,16 @@ Macros do Overleaf: `\Ndesigns` de 621 para 619 em `P1_main.tex` e `Supplementar
 ## 5. Ainda em aberto
 
 Rerun do 71 (limpa o "designs 621" nas tabelas de `07_results` do dataset; não altera nenhum número do artigo).
+
+## Section 4.4, after the label-reliability rerun on the 619 designs
+
+Values from 120 replicas with 10 000 permutations (`results/31_label_reliability/d619_r15_p10000`).
+
+| Page | Now | Change to |
+|---|---|---|
+| 18 | "Δ𝑄 falls below its chance band in 14 to 23 % of the copies" | 13 to 26 % |
+| 18 | "shows all three conditions on the protected designs in only 0.8 % of them" | "in none of them" (0 of 120; 0 of 1 000 in the check run) |
+
+Unchanged: no level shows the three conditions together in any copy; no configuration of A, A·W·T or A·U holds more than half; 49 % and 57 % in 2020 and 2021.
+
+Supplementary S5: refill its coding-error values from the two new `summary.csv` files (120 × 10 000 and `d619_r15_p1000_n1000`).

@@ -10,7 +10,7 @@ REPO = Path(__file__).resolve().parents[2]
 SUPP = Path(os.environ.get("SUPP_OUT", REPO / "results/2_analysis/numbers")) / "supplementary_csv"
 OUT = Path(os.environ.get("EVTOL_DATASET", REPO.parent / "eVTOL_dataset")) / "07_results/74_parameter_sweep"
 OUT.mkdir(parents=True, exist_ok=True)
-FAMILY = "fixed-wing distributed-propulsion family"
+FAMILY = "fixed-wing family with distributed propulsors"
 LEVEL = {"L1": "A", "L2": "A·W·T", "L3": "A·U", "F": FAMILY}
 ORDER = list(LEVEL.values())
 

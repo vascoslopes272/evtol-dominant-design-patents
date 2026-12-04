@@ -3344,7 +3344,7 @@ For each result of the analysis: its original value and how it behaves when 15 %
 
 #### `07_results/72_weight_sensitivity/`
 
-Sensitivity of the dominant-design test to the weights of its third condition: the 1 000 weight draws (`weight_draws_1000.csv`), test 1 (`test1_*`, with its figure) and test 2 (`test2_*`). `test2_architecture_kept.csv` gives family F against its two earliest cohorts with the architecture weight kept and with it set to 0 (the setting of test 2). Each summary table states the number of designs used. The analyses use the 619 designs of file 45.
+Sensitivity of the dominant-design test to the weights of its third condition: the 1 000 weight draws (`weight_draws_1000.csv`), test 1 (`test1_*`, with its figure) and test 2 (`test2_*`). `test2_architecture_kept.csv` gives the fixed-wing family with distributed propulsors (every Separate Lift + Cruise design, and the Combined Vectored Thrust designs with a tilting propulsor and no tilting wing; written F in the result files) against its two earliest cohorts with the architecture weight kept and with it set to 0 (the setting of test 2). Each summary table states the number of designs used. The analyses use the 619 designs of file 45.
 
 ##### `test1_draws.csv` (1.7 MB)
 
@@ -3604,7 +3604,7 @@ How far the architecture of the 97 designs that carry a public aircraft name agr
 
 
 
-##### `balance_by_rarefaction_size.csv` (7.0 KB)
+##### `balance_by_rarefaction_size.csv` (7.1 KB)
 
 Effective number of configurations and the lower edge of its permutation band (10 000 permutations) when each period is rarefied to 30, 40 or 50 designs, for every level, base and period.
 
@@ -3646,7 +3646,7 @@ The nine levels of description compared: configurations, configurations with one
 | `share of designs in configurations of five or more` | 0.994 | 100 % |
 | `screens passed` | 3 of 4 | 100 % |
 
-##### `share_by_window_length.csv` (1.1 KB)
+##### `share_by_window_length.csv` (1.2 KB)
 
 The share condition when it asks for two, three or four consecutive years above 50 %, per level and base.
 

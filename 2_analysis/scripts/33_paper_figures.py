@@ -404,7 +404,7 @@ def fig7(ctx, bal, dis):
     ax.set_xticklabels([str(y) if (y - yrs[0]) % 2 == 0 else "" for y in yrs])
     ax.set_ylim(0, 75)
     ax.set_yticks([0, 20, 40, 60])
-    ax.set_ylabel("share of designs in the fixed-wing\ndistributed-propulsion family (%)")
+    ax.set_ylabel("share of designs in the fixed-wing family\nwith distributed propulsors (%)")
     ax.set_xlabel("priority year")
     ax.grid(axis="y", color=GRID, linewidth=0.5)
     ax.set_axisbelow(True)
@@ -417,9 +417,9 @@ def fig7(ctx, bal, dis):
     LOG.append("fig7a: red ring = protected designs in a pair of consecutive priority years above 50 % (years " + ", ".join(map(str, met_p)) + "). "
                + ("The all-designs series does not meet the condition (no two consecutive years above 50 %), so it has no ring." if not met_a else
                   "CHECK: the all-designs series also meets the condition in " + ", ".join(map(str, met_a)) + "."))
-    finish(fig, "fig7a_fixed_wing_distributed_propulsion_share.pdf")
-    f[["priority year", "F share", "F share in force"]].to_csv(OUT / "fig7a_fixed_wing_distributed_propulsion_share.csv", index=False)
-    balance_panel(bal, "family_b", "fig7b_fixed_wing_distributed_propulsion_balance.pdf", "Effective number of configurations, ²D", legend=True, legend_loc="lower center")
+    finish(fig, "fig7a_fixed_wing_family_with_distributed_propulsors_share.pdf")
+    f[["priority year", "F share", "F share in force"]].to_csv(OUT / "fig7a_fixed_wing_family_with_distributed_propulsors_share.csv", index=False)
+    balance_panel(bal, "family_b", "fig7b_fixed_wing_family_with_distributed_propulsors_balance.pdf", "Effective number of configurations, ²D", legend=True, legend_loc="lower center")
 
 
 def fig7c(dataset_root: Path):
@@ -462,7 +462,7 @@ def fig7c(dataset_root: Path):
     assert not missing, f"fig7c: no paper label for {missing}"
     ax_d.set_yticklabels([DIM_LABELS[d] for d in t["dimension"]])
     ax_d.set_ylim(-0.7, n - 0.3)
-    ax_d.set_xlabel("ΔQ inside the fixed-wing distributed-propulsion family,\narchitecture weight 0")
+    ax_d.set_xlabel("ΔQ inside the fixed-wing family with distributed propulsors,\narchitecture weight 0")
     for a_ in (ax_c, ax_d):
         a_.axvline(0, color=REF, linewidth=0.5, zorder=1)
         a_.grid(axis="x", color=GRID, linewidth=0.5)
@@ -478,9 +478,9 @@ def fig7c(dataset_root: Path):
                "(test2_summary.csv), bottom panel = per dimension (test2_explore_per_dimension.csv); circle 2016-19, square 2020-23, grey tick = lower band edge. "
                + ("It shows no convergence inside F: both cohorts (and every dimension) sit above the lower band edge." if above else
                   "CHECK: some point is not above the lower band edge."))
-    finish(fig, "supplementary/figS_exploratory_check_dQ_inside_fixed_wing_distributed_propulsion_family.pdf")
-    t.assign(**{"figure label": t["dimension"].map(DIM_LABELS)}).to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_wing_distributed_propulsion_family.csv", index=False)
-    sm[["baseline (architecture 0): dQ", "baseline: band edge"]].to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_wing_distributed_propulsion_family_by_period.csv")
+    finish(fig, "supplementary/figS_exploratory_check_dQ_inside_fixed_wing_family_with_distributed_propulsors.pdf")
+    t.assign(**{"figure label": t["dimension"].map(DIM_LABELS)}).to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_wing_family_with_distributed_propulsors.csv", index=False)
+    sm[["baseline (architecture 0): dQ", "baseline: band edge"]].to_csv(SUPP / "figS_exploratory_check_dQ_inside_fixed_wing_family_with_distributed_propulsors_by_period.csv")
     return True
 
 

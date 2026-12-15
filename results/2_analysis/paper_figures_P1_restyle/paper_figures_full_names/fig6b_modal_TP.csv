@@ -1,0 +1,21 @@
+period,layout,share of the architecture's designs (fraction),designs of the architecture
+≤ 2011,"2+ tilting sets, 2+ places",0.2,20
+2012–2015,"2+ tilting sets, 2+ places",0.3,20
+2016–2019,"2+ tilting sets, 2+ places",0.3137254901960784,51
+2020–2023,"2+ tilting sets, 2+ places",0.3877551020408163,49
+2024–2026,"2+ tilting sets, 2+ places",0.8333333333333334,12
+≤ 2011,one tilting set,0.75,20
+2012–2015,one tilting set,0.5,20
+2016–2019,one tilting set,0.3333333333333333,51
+2020–2023,one tilting set,0.30612244897959184,49
+2024–2026,one tilting set,0.0,12
+≤ 2011,"2+ tilting sets, one place",0.05,20
+2012–2015,"2+ tilting sets, one place",0.2,20
+2016–2019,"2+ tilting sets, one place",0.35294117647058826,51
+2020–2023,"2+ tilting sets, one place",0.2857142857142857,49
+2024–2026,"2+ tilting sets, one place",0.16666666666666666,12
+≤ 2011,no tilting set recorded,0.0,20
+2012–2015,no tilting set recorded,0.0,20
+2016–2019,no tilting set recorded,0.0,51
+2020–2023,no tilting set recorded,0.02040816326530612,49
+2024–2026,no tilting set recorded,0.0,12

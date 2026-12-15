@@ -1,0 +1,21 @@
+period,layout,share of the architecture's designs (fraction),designs of the architecture
+≤ 2011,"tilt, fixed on booms",0.2,5
+2012–2015,"tilt, fixed on booms",0.0,10
+2016–2019,"tilt, fixed on booms",0.39285714285714285,28
+2020–2023,"tilt, fixed on booms",0.5283018867924528,53
+2024–2026,"tilt, fixed on booms",0.3,10
+≤ 2011,"tilt, fixed elsewhere",0.8,5
+2012–2015,"tilt, fixed elsewhere",0.5,10
+2016–2019,"tilt, fixed elsewhere",0.4642857142857143,28
+2020–2023,"tilt, fixed elsewhere",0.2830188679245283,53
+2024–2026,"tilt, fixed elsewhere",0.4,10
+≤ 2011,"wing tilts, fixed elsewhere",0.0,5
+2012–2015,"wing tilts, fixed elsewhere",0.3,10
+2016–2019,"wing tilts, fixed elsewhere",0.03571428571428571,28
+2020–2023,"wing tilts, fixed elsewhere",0.07547169811320754,53
+2024–2026,"wing tilts, fixed elsewhere",0.1,10
+≤ 2011,other,0.0,5
+2012–2015,other,0.2,10
+2016–2019,other,0.10714285714285714,28
+2020–2023,other,0.11320754716981132,53
+2024–2026,other,0.2,10

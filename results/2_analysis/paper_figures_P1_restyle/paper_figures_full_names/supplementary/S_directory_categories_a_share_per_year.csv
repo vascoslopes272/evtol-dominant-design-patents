@@ -1,0 +1,33 @@
+panel,base,priority_year,designs,vectored_thrust_share_percent,tested
+S3a,designs under protection,2008,3,100.0,False
+S3a,designs under protection,2009,3,100.0,False
+S3a,designs under protection,2010,3,66.67,False
+S3a,designs under protection,2011,4,50.0,False
+S3a,designs under protection,2012,9,88.89,False
+S3a,designs under protection,2013,4,100.0,False
+S3a,designs under protection,2014,5,100.0,False
+S3a,designs under protection,2015,14,50.0,False
+S3a,designs under protection,2016,24,54.17,True
+S3a,designs under protection,2017,33,72.73,True
+S3a,designs under protection,2018,37,54.05,True
+S3a,designs under protection,2019,44,59.09,True
+S3a,designs under protection,2020,54,46.3,True
+S3a,designs under protection,2021,59,67.8,True
+S3a,designs under protection,2022,35,65.71,True
+S3a,designs under protection,2023,44,59.09,True
+S3a,all designs,2008,6,100.0,False
+S3a,all designs,2009,7,57.14,False
+S3a,all designs,2010,6,66.67,False
+S3a,all designs,2011,14,42.86,False
+S3a,all designs,2012,14,78.57,False
+S3a,all designs,2013,11,90.91,False
+S3a,all designs,2014,11,90.91,False
+S3a,all designs,2015,21,42.86,True
+S3a,all designs,2016,34,61.76,True
+S3a,all designs,2017,52,69.23,True
+S3a,all designs,2018,66,50.0,True
+S3a,all designs,2019,59,61.02,True
+S3a,all designs,2020,69,44.93,True
+S3a,all designs,2021,72,66.67,True
+S3a,all designs,2022,48,64.58,True
+S3a,all designs,2023,48,58.33,True

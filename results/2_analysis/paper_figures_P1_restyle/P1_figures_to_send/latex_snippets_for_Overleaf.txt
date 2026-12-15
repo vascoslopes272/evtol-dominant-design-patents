@@ -1,0 +1,20 @@
+=== 1. FIG 5: add the legend (file P1_Section_Sources/04_results_discussion.tex, after line 71 "\end{subfigure}" of panel d, before \caption) ===
+
+  \\[6pt]
+  \includegraphics[width=\linewidth]{fig5_legend.pdf}
+
+
+=== 2. FIG 5 CAPTION: replace the whole \caption{...} of Fig 5 (line 72) with ===
+
+  \caption{Concentration ($^2D$, a to c, at the three levels of description) and disparity ($\Delta Q$, d) per priority-year period against the range expected by chance (95\,\% permutation band). All designs are black circles joined by a solid line, with their range shaded grey. Designs under protection are dark grey hollow squares joined by a dashed line, with their own range outlined by dotted lines, and in d their value is read against the range of all designs. A larger black ring marks a value below its range. The two earliest periods are the baseline, and the 2024--2026 period (grey, hollow markers, incomplete) is not tested. A point below the range lies clear of chance at the strict 95\,\% level, and a point inside it can still be a real change. The black vertical bars (a to c, all designs only) are the interval that holds 95\,\% of the effective number of configurations obtained from 1000 random subsamples of 40 designs of the period, from the 2.5th to the 97.5th percentile, and the dot is their mean. The two series are drawn slightly apart sideways (about 1.9 mm) so that their markers do not touch, each with its own range; both belong to the same period.}
+
+
+=== 3. FIG 6 CAPTION: in the caption (line 111) change only the last sentence ===
+
+  OLD:  The 2024--2026 period (faded) is incomplete and not tested.
+  NEW:  The 2024--2026 period (dashed outline) is incomplete and not tested.
+
+
+=== 4. FIG 7 CAPTION: replace the whole \caption{...} of Fig 7 (line 129) with ===
+
+  \caption{Share and concentration conditions on fixed-wing family with distributed propulsors. (a) Share of new designs per priority year against the 50\,\% threshold (dashed line); the ring marks the two consecutive years in which the designs under protection are above 50\,\%. (b) Concentration per period against the range expected by chance (95\,\% permutation band): the grey band is the range for all designs, the dotted lines are the range for designs under protection, and a larger ring marks a value below its range. All designs are black circles joined by a solid line, and designs under protection are dark grey hollow squares joined by a dashed line. In (b) the black vertical bars are the interval that holds 95\,\% of the effective number of configurations obtained from 1000 random subsamples of 40 designs of the period, from the 2.5th to the 97.5th percentile, and the dot is their mean. In both panels the two series are drawn slightly apart sideways (about 1.9 mm) so that their markers do not touch. The disparity of the whole period is the one of Fig.~\ref{fig:conditions}d.}

@@ -1,0 +1,6 @@
+panel,period,window,aircraft,top archetype,top share,D2,D2 low,D2 high,D2 permutation low,D2 permutation high,below band
+S3b,≤ 2011,<= 2011,59,VT,0.525,2.81,2.33,3.29,1.77,2.83,False
+S3b,2012–2015,2012-15,57,VT,0.702,1.92,1.61,2.26,1.81,2.82,False
+S3b,2016–2019,2016-19,211,VT,0.597,2.34,1.77,3.04,2.05,2.54,False
+S3b,2020–2023,2020-23,237,VT,0.582,2.18,1.73,2.64,2.08,2.51,False
+S3b,2024–2026,2024-26 (partial),55,VT,0.564,2.37,2.05,2.71,1.83,2.87,False

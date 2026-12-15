@@ -381,12 +381,13 @@ def _tick_n(ax, ns) -> None:
 
 def fig_architecture_shares_by_cohort(ctx):
     """Fig 4.9: each architecture's share of the cohort's designs, one line per architecture in its ts.ARCH colour (SLC, TP, CVT thick,
-    the rest thin and lighter); the JOIN_N smallest categories joined into "Other"; 2024-26 hollow, not joined; direct labels at the right."""
+    the rest thin and lighter); the JOIN_N smallest categories joined into "Other"; two baseline cohorts and 2024-26 hollow, one line through all five; direct labels at the right."""
     d = q6._data(ctx)
     n_win = d["n_win"]
     share, joined, _ = joined_shares(ctx)
     codes = list(share.columns)
     big = ("SLC", "TR", "CVT")
+    mk = {"SLC": "o", "TR": "s", "CVT": "^", "TW": "D", "MR": "v", "PTC": "o", "TB": "s", "Other": "^"}      # marker shapes as in the extended abstract (2026-12-15)
     with mpl.rc_context(ts.RC):
         fig, ax = plt.subplots(figsize=(ts.TEXTWIDTH, 2.5), layout="constrained")
         n = len(share)
@@ -406,9 +407,13 @@ def fig_architecture_shares_by_cohort(ctx):
             col = ts.ARCH[TS_CODE.get(c, c)]
             y = share[c].to_numpy(dtype=float) * 100
             main = c in big
-            ax.plot(x[:-1], y[:-1], marker="o", color=col, linewidth=2.0 if main else 0.9, markersize=4.0 if main else 2.6,
-                    alpha=1.0 if main else 0.6, zorder=4 if main else 3)
-            ts.incomplete_point(ax, x[-1] + dodge[c], y[-1], col, markersize=4.0 if main else 2.8, zorder=4)
+            xx = x.astype(float).copy()
+            xx[-1] += dodge[c]
+            ax.plot(xx, y, color=col, linewidth=2.0 if main else 0.9, alpha=1.0 if main else 0.6, zorder=4 if main else 3)     # one line through all five cohorts
+            for j in (2, 3):                                    # filled: the two tested cohorts
+                ax.plot([xx[j]], [y[j]], marker=mk[c], color=col, markersize=4.0 if main else 2.6, alpha=1.0 if main else 0.6, linestyle="none", zorder=4 if main else 3)
+            for j in (0, 1, n - 1):                             # hollow, all three the same: the two baseline cohorts and the incomplete 2024-26 (2026-12-15)
+                ax.plot([xx[j]], [y[j]], mk[c], mfc="white", mec=col, mew=0.8, markersize=4.0 if main else 2.6, alpha=1.0 if main else 0.6, linestyle="none", zorder=4 if main else 3)
         top = float(np.ceil(share.to_numpy().max() * 100 / 5) * 5 + 2)
         ax.set_ylim(0, top)
         ax.set_xlim(-0.3, n + 1.55)
@@ -421,7 +426,7 @@ def fig_architecture_shares_by_cohort(ctx):
         n_none = int(ctx.v["topType"].isna().sum())
         note = "n counts every design of the cohort" + (f", including {n_none} in 2016–19 with no architecture recorded" if n_none else "")
         assert ctx.v.loc[ctx.v["topType"].isna(), "window"].eq("2016-19").all(), "the base note names 2016-19 only"
-        leg = ts.bottom_legend(fig, [ts.incomplete_handle(), Line2D([], [], linestyle="none")], [ts.INCOMPLETE_LABEL, note], ncol=1)
+        leg = ts.bottom_legend(fig, [ts.incomplete_handle(), Line2D([], [], linestyle="none")], ["hollow: baseline cohorts and * incomplete cohort, not tested", note], ncol=1)
         leg.get_texts()[1].set_color(p2.NOTE)               # base of the shares, one grey line under the entry (author 2026-10-24)
         fig.canvas.draw()
         gap = abs(ax.transData.inverted().transform((0, 0))[1] - ax.transData.inverted().transform((0, 10.2 * fig.dpi / 72))[1])

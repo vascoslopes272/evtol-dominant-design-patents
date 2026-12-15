@@ -1,0 +1,21 @@
+period,layout,share of the architecture's designs (fraction),designs of the architecture
+≤ 2011,lift propulsors on booms,0.6153846153846154,13
+2012–2015,lift propulsors on booms,0.5555555555555556,9
+2016–2019,lift propulsors on booms,0.4375,48
+2020–2023,lift propulsors on booms,0.48,75
+2024–2026,lift propulsors on booms,0.6666666666666666,15
+≤ 2011,lift propulsors on the wing,0.15384615384615385,13
+2012–2015,lift propulsors on the wing,0.2222222222222222,9
+2016–2019,lift propulsors on the wing,0.22916666666666666,48
+2020–2023,lift propulsors on the wing,0.25333333333333335,75
+2024–2026,lift propulsors on the wing,0.2,15
+≤ 2011,lift propulsors on the body,0.23076923076923078,13
+2012–2015,lift propulsors on the body,0.1111111111111111,9
+2016–2019,lift propulsors on the body,0.20833333333333334,48
+2020–2023,lift propulsors on the body,0.2,75
+2024–2026,lift propulsors on the body,0.0,15
+≤ 2011,other (stowed in cruise),0.0,13
+2012–2015,other (stowed in cruise),0.1111111111111111,9
+2016–2019,other (stowed in cruise),0.125,48
+2020–2023,other (stowed in cruise),0.06666666666666667,75
+2024–2026,other (stowed in cruise),0.13333333333333333,15

@@ -1,0 +1,7 @@
+Note for the captions of Figs. 5 and 7 (one note, written without hyphens)
+
+Where it applies: Figs. 5a to 5c and 7b (bars); Figs. 5a to 5d, 7a and 7b (sideways offset). Fig. 5d has no bars.
+
+Text:
+
+The black vertical bars show the interval that holds 95 % of the effective number of configurations obtained from 1000 random subsamples of 40 designs of the period, from the 2.5th to the 97.5th percentile, and the dot is the mean of those 1000 values. They are shown for all designs only. In these figures the series for all designs and for designs under protection are drawn slightly apart sideways (about 1.9 mm) so that their markers do not touch; both series belong to the same period or priority year.

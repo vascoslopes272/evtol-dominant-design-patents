@@ -1,0 +1,51 @@
+panel,category,period,source,designs_or_entries,period_total,share_percent
+S2a,Separate Lift + Cruise,≤ 2011,patent dataset,13,,22.0
+S2a,Separate Lift + Cruise,2012–2015,patent dataset,9,,15.8
+S2a,Separate Lift + Cruise,2016–2019,patent dataset,51,,24.2
+S2a,Separate Lift + Cruise,2020–2023,patent dataset,78,,32.9
+S2a,Separate Lift + Cruise,2024–2026,patent dataset,17,,30.9
+S2a,Separate Lift + Cruise,≤ 2011,directory,2,,4.4
+S2a,Separate Lift + Cruise,2012–2015,directory,9,,10.0
+S2a,Separate Lift + Cruise,2016–2019,directory,49,,16.0
+S2a,Separate Lift + Cruise,2020–2023,directory,53,,19.6
+S2a,Separate Lift + Cruise,2024–2026,directory,23,,33.3
+S2b,Vectored thrust,≤ 2011,patent dataset,31,,52.5
+S2b,Vectored thrust,2012–2015,patent dataset,40,,70.2
+S2b,Vectored thrust,2016–2019,patent dataset,126,,59.7
+S2b,Vectored thrust,2020–2023,patent dataset,138,,58.2
+S2b,Vectored thrust,2024–2026,patent dataset,31,,56.4
+S2b,Vectored thrust,≤ 2011,directory,12,,26.7
+S2b,Vectored thrust,2012–2015,directory,32,,35.6
+S2b,Vectored thrust,2016–2019,directory,97,,31.6
+S2b,Vectored thrust,2020–2023,directory,96,,35.4
+S2b,Vectored thrust,2024–2026,directory,16,,23.2
+S2c,Multicopter,≤ 2011,patent dataset,9,,15.3
+S2c,Multicopter,2012–2015,patent dataset,3,,5.3
+S2c,Multicopter,2016–2019,patent dataset,16,,7.6
+S2c,Multicopter,2020–2023,patent dataset,15,,6.3
+S2c,Multicopter,2024–2026,patent dataset,4,,7.3
+S2c,Multicopter,≤ 2011,directory,13,,28.9
+S2c,Multicopter,2012–2015,directory,21,,23.3
+S2c,Multicopter,2016–2019,directory,94,,30.6
+S2c,Multicopter,2020–2023,directory,83,,30.6
+S2c,Multicopter,2024–2026,directory,23,,33.3
+S2d,Rotorcraft,≤ 2011,patent dataset,2,,3.4
+S2d,Rotorcraft,2012–2015,patent dataset,1,,1.8
+S2d,Rotorcraft,2016–2019,patent dataset,4,,1.9
+S2d,Rotorcraft,2020–2023,patent dataset,1,,0.4
+S2d,Rotorcraft,2024–2026,patent dataset,1,,1.8
+S2d,Rotorcraft,≤ 2011,directory,9,,20.0
+S2d,Rotorcraft,2012–2015,directory,6,,6.7
+S2d,Rotorcraft,2016–2019,directory,13,,4.2
+S2d,Rotorcraft,2020–2023,directory,24,,8.9
+S2d,Rotorcraft,2024–2026,directory,2,,2.9
+S2e,Hoverbike / personal flying vehicle,≤ 2011,patent dataset,4,,6.8
+S2e,Hoverbike / personal flying vehicle,2012–2015,patent dataset,4,,7.0
+S2e,Hoverbike / personal flying vehicle,2016–2019,patent dataset,14,,6.6
+S2e,Hoverbike / personal flying vehicle,2020–2023,patent dataset,5,,2.1
+S2e,Hoverbike / personal flying vehicle,2024–2026,patent dataset,2,,3.6
+S2e,Hoverbike / personal flying vehicle,≤ 2011,directory,9,,20.0
+S2e,Hoverbike / personal flying vehicle,2012–2015,directory,22,,24.4
+S2e,Hoverbike / personal flying vehicle,2016–2019,directory,54,,17.6
+S2e,Hoverbike / personal flying vehicle,2020–2023,directory,15,,5.5
+S2e,Hoverbike / personal flying vehicle,2024–2026,directory,5,,7.2
